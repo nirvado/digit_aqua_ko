@@ -37,7 +37,7 @@ class Fish {
     this.vx = this.dir * sp.speed * rand(25, 40) * this.z;
     this.vy = 0;
     this.phase = rand(0, TAU);
-    this.len = clamp(18 + sp.lengthCm * 1.1, 16, 140) * this.z;
+    this.len = clamp(18 + sp.lengthCm * 1.1, 16, 140) * this.z * aq.sizeScale;
   }
 
   update(dt, aq, mates) {
@@ -187,6 +187,7 @@ export class Aquarium {
     this.g = canvas.getContext('2d');
     this.fish = [];
     this.groups = new Map();
+    this.sizeScale = 1; // 종이 많을 때 물고기를 작게
     this.habitat = null;
     this.camera = { depth: 0, span: 120, target: null }; // depth = 화면 맨 위의 수심(m), span = 화면에 보이는 수심 폭
     this.mode = 'section'; // section = 해역 단면 전체를 한 화면에 / camera = 카메라가 실제 수심을 따라감

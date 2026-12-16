@@ -7,7 +7,9 @@ import { CanvasRecorder, download } from './recorder.js';
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 
-const data = await fetch('src/data/fish.json').then((r) => r.json());
+// ?data=catalog 이면 도감 분류에서 만든 파일(src/data/fish.catalog.json)로
+const dataName = new URLSearchParams(location.search).get('data') === 'catalog' ? 'fish.catalog.json' : 'fish.json';
+const data = await fetch(`src/data/${dataName}`).then((r) => r.json());
 const species = data.species;
 const byId = new Map(species.map((s) => [s.id, s]));
 for (const s of species) if (s.sheet) loadSprite(s.id, s.sheet);
@@ -136,7 +138,9 @@ $('record').onclick = async () => {
 // 처음 화면: 전체 바다에 모든 물고기
 seaButtons();
 habitatFilter();
-for (const s of species) aq.release(s, defaultCount(s));
+const crowd = species.length > 40 ? 0.25 : 1;
+if (species.length > 40) aq.sizeScale = 0.5;
+for (const s of species) aq.release(s, Math.max(1, Math.round(defaultCount(s) * crowd)));
 refreshCounts();
 let hudT = 0;
 aq.start((dt) => { player.tick(dt); if ((hudT += dt) > 0.5) { hudT = 0; hud(); } });

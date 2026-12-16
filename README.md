@@ -43,6 +43,14 @@ npm test           # 도감·장면 명세 검사
 | `sheet` | 3D 물고기 시트(옆모습, 투명 배경) 경로 예: `assets/fish/mackerel.png` — 있으면 그 그림으로 헤엄침 |
 | `notes` | 특징(도감 카드, 4단계 개별 콘텐츠에 활용) |
 
+### 도감 분류에서 가져오기
+
+```bash
+python3 tools/import_catalog.py <1단계 fish_catalog.json>   # → src/data/fish.catalog.json
+```
+
+`index.html?data=catalog` 로 열면 그 데이터로 봅니다. 이름·해역·수심·크기·서식 메모는 도감 그대로 옮기고, 도감에 없는 몸 모양·색·무리 여부·빠르기는 목·과와 서식 유형으로 어림합니다(3D 시트가 들어오면 모양·색은 쓰이지 않음). 검토가 끝나면 이 파일을 `fish.json` 으로 바꿉니다.
+
 ## 영상 파이프라인 (`video/aqua_video.py`)
 
 ```bash
