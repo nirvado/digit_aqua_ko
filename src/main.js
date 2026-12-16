@@ -1,4 +1,4 @@
-import { HABITATS, habitatMeta, filterSpecies, defaultCount } from './catalog.js';
+import { HABITATS, DEPTH_ZONES, habitatMeta, filterSpecies, defaultCount } from './catalog.js';
 import { Aquarium, loadSprite } from './aquarium.js';
 import { buildScene, MODES } from './scene.js';
 import { ScenePlayer } from './player.js';
@@ -7,9 +7,7 @@ import { CanvasRecorder, download } from './recorder.js';
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 
-// ?data=catalog 이면 도감 분류에서 만든 파일(src/data/fish.catalog.json)로
-const dataName = new URLSearchParams(location.search).get('data') === 'catalog' ? 'fish.catalog.json' : 'fish.json';
-const data = await fetch(`src/data/${dataName}`).then((r) => r.json());
+const data = await fetch('src/data/fish.json').then((r) => r.json());
 const species = data.species;
 const byId = new Map(species.map((s) => [s.id, s]));
 for (const s of species) if (s.sheet) loadSprite(s.id, s.sheet);
@@ -17,10 +15,29 @@ for (const s of species) if (s.sheet) loadSprite(s.id, s.sheet);
 const aq = new Aquarium($('tank'));
 const recorder = new CanvasRecorder($('tank'));
 const player = new ScenePlayer(aq, byId, {
-  onSegment: (seg, i, n) => { $('sceneInfo').textContent = `${i + 1}/${n} · ${seg.habitatKo}${seg.zoneKo ? ' · ' + seg.zoneKo : ''} · ${seg.durationSec}초`; refreshCounts(); },
+  onSegment: (seg, i, n) => { $('sceneInfo').textContent = `${i + 1}/${n} · ${seg.habitatKo}${seg.zoneKo ? ' · ' + seg.zoneKo : ''} · ${seg.durationSec}초`; refresh(); },
 });
 
-const state = { filter: [], query: '' };
+// 고른 바다(aq.habitat)가 목록의 해역 거르기를 겸해요. zones = 고른 수심 구간(비면 전부).
+const state = { zones: [], repOnly: false, query: '', mix: false };
+const seaFilter = () => (aq.habitat ? [aq.habitat] : []);
+
+// 조건에 맞는 종: 해역 + 수심 구간 (+ 대표 어종만)
+const pool = (repOnly) => filterSpecies(species, { habitats: seaFilter(), zones: state.zones, repOnly });
+
+function visibleSpecies() {
+  const q = state.query.trim().toLowerCase();
+  return pool(state.repOnly).filter((s) => !q || s.ko.includes(q) || s.en.toLowerCase().includes(q) || s.sci.toLowerCase().includes(q));
+}
+
+// 여러 종을 한꺼번에 풀기: 종이 많을수록 종마다 마릿수를 줄여요
+function releaseMany(list) {
+  player.stop();
+  aq.clear();
+  const k = list.length > 100 ? 0.2 : list.length > 40 ? 0.35 : 1;
+  for (const s of list) aq.release(s, Math.max(1, Math.round(defaultCount(s) * k)));
+  refresh();
+}
 
 // ── 바다 고르기 ──
 function seaButtons() {
@@ -28,72 +45,78 @@ function seaButtons() {
   box.innerHTML = '';
   for (const code of [null, ...Object.keys(HABITATS)]) {
     const b = el('button', { textContent: habitatMeta(code).ko, className: aq.habitat === code ? 'on' : '' });
-    b.onclick = () => { player.stop(); aq.setHabitat(code); aq.section(); seaButtons(); hud(); };
+    b.onclick = () => { aq.setHabitat(code); releaseMany(pool(true)); aq.section(); seaButtons(); };
     box.append(b);
   }
 }
+
+// ── 수심 구간 ──
+function zoneFilter() {
+  const box = $('zoneFilter');
+  box.innerHTML = '';
+  for (const z of DEPTH_ZONES) {
+    const on = state.zones.includes(z.id);
+    const b = el('button', { textContent: `${z.ko} ${z.range[0]}m~`, className: on ? 'on' : 'ghost', title: `${z.range[0]}–${z.range[1]}m` });
+    b.onclick = () => { state.zones = on ? state.zones.filter((id) => id !== z.id) : [...state.zones, z.id]; zoneFilter(); refresh(); };
+    box.append(b);
+  }
+}
+
+function mixButtons() {
+  $('byDepth').className = state.mix ? 'ghost' : 'on';
+  $('mixed').className = state.mix ? 'on' : 'ghost';
+}
+const setMix = (on) => { state.mix = on; player.stop(); aq.setMix(on); mixButtons(); };
+$('byDepth').onclick = () => setMix(false);
+$('mixed').onclick = () => setMix(true);
 
 // ── 물고기 목록 ──
-function habitatFilter() {
-  const box = $('habitatFilter');
-  box.innerHTML = '';
-  for (const [code, m] of Object.entries(HABITATS)) {
-    const b = el('button', { textContent: m.ko, className: state.filter.includes(code) ? 'on' : 'ghost' });
-    b.onclick = () => {
-      state.filter = state.filter.includes(code) ? state.filter.filter((c) => c !== code) : [...state.filter, code];
-      habitatFilter();
-      speciesList();
-    };
-    box.append(b);
-  }
-}
-
-function visibleSpecies() {
-  const q = state.query.trim();
-  return filterSpecies(species, { habitats: state.filter })
-    .filter((s) => !q || s.ko.includes(q) || s.en.toLowerCase().includes(q.toLowerCase()));
-}
-
 function speciesList() {
   const ul = $('speciesList');
   ul.innerHTML = '';
   const counts = aq.counts();
+  const sea = aq.habitat;
   for (const s of visibleSpecies()) {
-    const name = el('div', { className: 'name', innerHTML: `${s.ko}<small>${s.habitats.map((h) => HABITATS[h].ko).join('·')} · ${s.depth[0]}–${s.depth[1]}m</small>` });
+    const isRep = sea ? (s.rep || []).includes(sea) : (s.rep || []).length > 0;
+    const name = el('div', { className: 'name', innerHTML: `${isRep ? '<span class="rep" title="대표 어종">★</span>' : ''}${s.ko}<small>${s.habitats.map((h) => HABITATS[h].ko).join('·')} · ${s.depth[0]}–${s.depth[1]}m</small>` });
     name.onclick = () => showCard(s);
     const count = el('span', { className: 'count', textContent: counts[s.id] || '' });
-    const add = el('button', { textContent: '+', title: '풀어놓기' });
-    add.onclick = () => { player.stop(); aq.release(s, s.school ? 3 : 1); refreshCounts(); };
+    const add = el('button', { textContent: '+', title: '풀어놓기 (오른쪽 클릭: 빼기)' });
+    add.onclick = () => { player.stop(); aq.release(s, s.school ? 3 : 1); refresh(); };
     const li = el('li', {}, name, count, add);
-    li.oncontextmenu = (e) => { e.preventDefault(); aq.remove(s.id); refreshCounts(); };
+    li.oncontextmenu = (e) => { e.preventDefault(); aq.remove(s.id); refresh(); };
     ul.append(li);
   }
 }
 
-function refreshCounts() { speciesList(); hud(); }
+function refresh() {
+  speciesList();
+  hud();
+  $('poolInfo').textContent = `${habitatMeta(aq.habitat).ko}${state.zones.length ? ' · 고른 수심 구간' : ''}: 전체 ${pool(false).length}종 · 대표 ${pool(true).length}종`;
+}
 
 function hud() {
-  const total = aq.fish.length;
-  const sea = habitatMeta(aq.habitat).ko;
-  $('hud').textContent = `${sea} · 물고기 ${total}마리${aq.mode === 'camera' ? ` · 수심 ${Math.round(aq.camera.depth + aq.camera.span / 2)}m` : ''}`;
+  $('hud').textContent = `${habitatMeta(aq.habitat).ko} · ${aq.groups.size}종 ${aq.fish.length}마리 · ${aq.mixDepth ? '섞어서' : '수심대로'}${aq.mode === 'camera' ? ` · 수심 ${Math.round(aq.camera.depth + aq.camera.span / 2)}m` : ''}`;
 }
 
 function showCard(s) {
   const c = $('card');
   c.hidden = false;
-  c.innerHTML = `<h3>${s.ko}</h3><div class="muted">${s.en} · <i>${s.sci}</i></div>
+  c.innerHTML = `<h3>${s.ko}</h3><div class="muted">${s.en !== s.sci ? s.en + ' · ' : ''}<i>${s.sci}</i></div>
     <dl><dt>서식지</dt><dd>${s.habitats.map((h) => HABITATS[h].ko).join(', ')}</dd>
-    <dt>수심</dt><dd>${s.depth[0]}–${s.depth[1]} m</dd>
+    <dt>수심</dt><dd>${s.depth[0]}–${s.depth[1]} m${s.depthEstimated ? ' (추정)' : ''}</dd>
     <dt>몸길이</dt><dd>약 ${s.lengthCm} cm</dd>
-    <dt>무리</dt><dd>${s.school ? '무리 지어 다님' : '혼자 또는 소수'}</dd>
+    ${s.familyKo ? `<dt>분류</dt><dd>${s.familyKo}</dd>` : ''}
     ${s.notes ? `<dt>특징</dt><dd>${s.notes}</dd>` : ''}</dl>`;
   clearTimeout(showCard.t);
   showCard.t = setTimeout(() => (c.hidden = true), 8000);
 }
 
 $('search').oninput = (e) => { state.query = e.target.value; speciesList(); };
-$('releaseAll').onclick = () => { player.stop(); for (const s of visibleSpecies()) if (!aq.groups.has(s.id)) aq.release(s, defaultCount(s)); refreshCounts(); };
-$('clearTank').onclick = () => { player.stop(); aq.clear(); refreshCounts(); };
+$('repOnly').onchange = (e) => { state.repOnly = e.target.checked; speciesList(); };
+$('releaseRep').onclick = () => releaseMany(pool(true));
+$('releaseAll').onclick = () => releaseMany(pool(false));
+$('clearTank').onclick = () => { player.stop(); aq.clear(); refresh(); };
 $('tank').onclick = (e) => {
   const r = e.target.getBoundingClientRect();
   const s = aq.fishAt(e.clientX - r.left, e.clientY - r.top);
@@ -102,7 +125,7 @@ $('tank').onclick = (e) => {
 
 // ── 장면(3단계) ──
 for (const [k, v] of Object.entries(MODES)) $('mode').append(el('option', { value: k, textContent: v }));
-for (const [k, v] of Object.entries(HABITATS)) $('depthHabitat').append(el('option', { value: k, textContent: v.ko }));
+for (const [k, v] of Object.entries(HABITATS)) $('depthHabitat').append(el('option', { value: k, textContent: v.ko, selected: k === 'jeju' }));
 const syncModeUI = () => {
   $('depthHabitatWrap').hidden = $('mode').value !== 'depth';
   $('totalWrap').hidden = $('mode').value !== 'longform';
@@ -111,20 +134,21 @@ $('mode').onchange = syncModeUI;
 syncModeUI();
 
 function currentScene() {
-  // 수조에 물고기가 있으면 그 물고기들로, 비어 있으면 보이는 목록 전체로
+  // 수조에 있는 물고기들로 만들어요(비어 있으면 지금 조건의 대표 어종)
   const inTank = Object.keys(aq.counts());
   return buildScene({
     mode: $('mode').value,
     species,
-    selected: inTank.length ? inTank : visibleSpecies().map((s) => s.id),
+    selected: inTank.length ? inTank : pool(true).map((s) => s.id),
     habitat: $('depthHabitat').value,
     segmentSec: Number($('segSec').value) || 20,
     totalSec: (Number($('totalMin').value) || 120) * 60,
+    mixDepth: state.mix,
   });
 }
 
 $('playScene').onclick = () => player.play(currentScene());
-$('stopScene').onclick = () => { player.stop(); $('sceneInfo').textContent = ''; };
+$('stopScene').onclick = () => { player.stop(); aq.mixDepth = state.mix; aq.section(); $('sceneInfo').textContent = ''; refresh(); };
 $('exportScene').onclick = () => {
   const scene = currentScene();
   download(new Blob([JSON.stringify(scene, null, 2)], { type: 'application/json' }), `scene_${scene.mode}.json`);
@@ -135,12 +159,15 @@ $('record').onclick = async () => {
   else { recorder.start(30); b.textContent = '■ 녹화 멈추고 저장'; b.className = 'rec'; }
 };
 
-// 처음 화면: 전체 바다에 모든 물고기
+// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all 로 바꿔 열 수 있어요)
+const q = new URLSearchParams(location.search);
+const sea0 = q.get('sea') || 'jeju';
+aq.setHabitat(HABITATS[sea0] ? sea0 : null);
+state.mix = q.get('mix') === '1';
+aq.mixDepth = state.mix;
 seaButtons();
-habitatFilter();
-const crowd = species.length > 40 ? 0.25 : 1;
-if (species.length > 40) aq.sizeScale = 0.5;
-for (const s of species) aq.release(s, Math.max(1, Math.round(defaultCount(s) * crowd)));
-refreshCounts();
+zoneFilter();
+mixButtons();
+releaseMany(pool(q.get('fill') !== 'all'));
 let hudT = 0;
 aq.start((dt) => { player.tick(dt); if ((hudT += dt) > 0.5) { hudT = 0; hud(); } });

@@ -30,8 +30,9 @@ export class ScenePlayer {
     const aq = this.aq;
     aq.clear();
     aq.setHabitat(seg.habitat);
+    aq.mixDepth = !!this.scene.mixDepth && seg.camera.type !== 'descend';
     aq.section();
-    const crowd = seg.species.length > 40 ? 0.25 : 1; // 종이 많은 구간은 마릿수를 줄여 화면이 메워지지 않게
+    const crowd = seg.species.length > 100 ? 0.2 : seg.species.length > 40 ? 0.35 : 1; // 종이 많은 구간은 마릿수를 줄여 화면이 메워지지 않게
     for (const { id, count } of seg.species) {
       const sp = this.byId.get(id);
       if (sp) aq.release(sp, Math.max(1, Math.round(count * crowd)));

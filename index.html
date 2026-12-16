@@ -16,14 +16,25 @@
     </section>
 
     <section>
-      <h2>물고기 고르기</h2>
-      <div class="row" id="habitatFilter"></div>
-      <input id="search" placeholder="이름으로 찾기" />
-      <ul id="speciesList"></ul>
+      <h2>풀어놓기</h2>
       <div class="row">
-        <button id="releaseAll">보이는 물고기 모두 풀어놓기</button>
+        <button id="releaseRep">대표 어종만 넣기</button>
+        <button id="releaseAll">모두 넣기</button>
         <button id="clearTank" class="ghost">수조 비우기</button>
       </div>
+      <div class="row seg">
+        <button id="byDepth">수심대로</button>
+        <button id="mixed">섞어서</button>
+      </div>
+      <p id="poolInfo" class="muted"></p>
+    </section>
+
+    <section>
+      <h2>물고기 고르기</h2>
+      <div class="row" id="zoneFilter"></div>
+      <label class="check"><input type="checkbox" id="repOnly" /> 대표 어종만 보기</label>
+      <input id="search" placeholder="이름으로 찾기" />
+      <ul id="speciesList"></ul>
     </section>
 
     <section>

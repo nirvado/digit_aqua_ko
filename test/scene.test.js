@@ -21,6 +21,10 @@ test('해역·수심 거르기', () => {
   assert.ok(deep.every((s) => s.depth[1] >= 300));
   assert.equal(Object.keys(groupByHabitat(species)).length, 4);
   assert.ok(groupByDepth(species, 'east').length >= 2);
+  const rep = filterSpecies(species, { habitats: ['jeju'], repOnly: true });
+  assert.ok(rep.length > 0 && rep.length < filterSpecies(species, { habitats: ['jeju'] }).length);
+  assert.ok(rep.every((s) => s.rep.includes('jeju')));
+  assert.ok(filterSpecies(species, { zones: ['D4'] }).every((s) => s.depth[1] >= 200));
 });
 
 test('모드별 장면 명세', () => {
@@ -45,6 +49,9 @@ test('모드별 장면 명세', () => {
 });
 
 test('고른 물고기만', () => {
-  const sc = buildScene({ mode: 'all', species, selected: ['mackerel', 'red_seabream'] });
-  assert.deepEqual(sc.segments[0].species.map((s) => s.id), ['mackerel', 'red_seabream']);
+  const two = [species[3].id, species[40].id];
+  const sc = buildScene({ mode: 'all', species, selected: two, mixDepth: true });
+  assert.deepEqual(sc.segments[0].species.map((s) => s.id), two);
+  assert.equal(sc.mixDepth, true);
+  assert.equal(buildScene({ mode: 'depth', species, habitat: 'jeju', mixDepth: true }).mixDepth, false, '수심 하강은 섞지 않음');
 });

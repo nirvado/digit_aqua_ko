@@ -32,3 +32,7 @@ main { position: relative; overflow: hidden; }
 #card dt { color: var(--muted); }
 #card dd { margin: 0; }
 @media (max-width: 760px) { body { grid-template-columns: 1fr; grid-template-rows: 55vh auto; } main { grid-row: 1; } #panel { grid-row: 2; } }
+.seg button { flex: 1; }
+label.check { justify-content: flex-start; }
+label.check input { width: auto; }
+#speciesList .rep { color: #f2c84b; margin-right: 4px; }

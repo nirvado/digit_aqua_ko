@@ -20,36 +20,34 @@ npm test           # 도감·장면 명세 검사
 
 ## 앱에서 할 수 있는 것
 
-- **바다 고르기**: 전체 · 동해 · 서해 · 남해 · 제주 (물빛·밝기·최대 수심이 달라짐)
-- **물고기 고르기**: 해역으로 거르고 이름으로 찾아 `+`로 풀어놓기, 오른쪽 클릭으로 빼기, 「모두 풀어놓기」
-- 물고기는 자기 **서식 수심**에 머물고, 무리 짓는 종은 무리를 이룸. 물고기를 누르면 도감 카드
-- **영상 장면**: 네 가지 모드를 화면에서 바로 재생·녹화(webm)하거나 JSON으로 내보냄
+- **바다 고르기**: 전체 · 동해 · 서해 · 남해 · 제주 (물빛·밝기·최대 수심이 달라짐). 처음 화면은 제주 + 제주 대표 어종
+- **풀어놓기**: 「대표 어종만 넣기」 또는 「모두 넣기」 — 고른 바다와 수심 구간에 맞는 종을 한 번에
+- **수심대로 / 섞어서**: 수심 구간(D1 표층·얕은 연안 0–30m, D2 연안 중층 30–100m, D3 대륙붕 저층 100–200m, D4 심해 200m~)은 데이터에 모두 남기고, 화면에서는 종마다 자기 서식 수심에 머물게 하거나 수심과 상관없이 섞어서 헤엄치게 고름
+- **물고기 고르기**: 수심 구간으로 거르고 이름으로 찾아 `+`로 풀어놓기, 오른쪽 클릭으로 빼기. ★ = 대표 어종. 물고기를 누르면 도감 카드
+- **영상 장면**: 수조에 있는 물고기로 네 가지 모드를 화면에서 바로 재생·녹화(webm)하거나 JSON으로 내보냄
   1. 모든 물고기를 하나의 바다에
   2. 서식지(해역)별
-  3. 한 해역에서 수심을 따라 카메라가 내려가기
+  3. 한 해역에서 수심을 따라 카메라가 내려가기 (이 모드는 늘 수심대로)
   4. 롱폼 물멍(기본 120분): 위 셋을 한 바퀴로 묶어 길이만큼 되풀이, 음악은 사용자가 고름
+- 주소로 바로 열기: `?sea=jeju|east|west|south|all` · `?mix=1` · `?fill=all`
 
 ## 도감 데이터 (`src/data/fish.json`)
 
-지금은 **자리표시 16종**입니다. 1단계 분류가 끝나면 같은 형식으로 바꿔 넣으면 앱·영상이 그대로 따라옵니다.
+1단계 도감 분류(「한국 연근해 유용어류도감 제3판」, 초안 272종)에서 만든 파일입니다. 손으로 고치지 말고 변환 도구를 다시 돌립니다.
+
+```bash
+python3 tools/import_catalog.py <1단계 fish_catalog.json>   # → src/data/fish.json
+```
 
 | 필드 | 뜻 |
 |---|---|
-| `id` `ko` `en` `sci` | 식별자 · 이름 · 학명 |
+| `id` `ko` `en` `sci` `family` `familyKo` | 식별자(학명 기반) · 이름 · 학명 · 과 |
 | `habitats` | `east` 동해 · `west` 서해 · `south` 남해 · `jeju` 제주 (여러 개) |
-| `depth` | 서식 수심 m `[최소, 최대]` |
-| `lengthCm` `school` `speed` `bottom` | 크기 · 무리 여부 · 빠르기 · 바닥에 붙어 사는지 |
-| `body` `colors` `pattern` | 시트가 없을 때 그리는 모양 |
-| `sheet` | 3D 물고기 시트(옆모습, 투명 배경) 경로 예: `assets/fish/mackerel.png` — 있으면 그 그림으로 헤엄침 |
-| `notes` | 특징(도감 카드, 4단계 개별 콘텐츠에 활용) |
-
-### 도감 분류에서 가져오기
-
-```bash
-python3 tools/import_catalog.py <1단계 fish_catalog.json>   # → src/data/fish.catalog.json
-```
-
-`index.html?data=catalog` 로 열면 그 데이터로 봅니다. 이름·해역·수심·크기·서식 메모는 도감 그대로 옮기고, 도감에 없는 몸 모양·색·무리 여부·빠르기는 목·과와 서식 유형으로 어림합니다(3D 시트가 들어오면 모양·색은 쓰이지 않음). 검토가 끝나면 이 파일을 `fish.json` 으로 바꿉니다.
+| `rep` | 이 종이 대표 어종인 해역들 — `tools/representatives.json` 의 해역별 목록에서 옴(고쳐서 다시 변환) |
+| `depth` `depthBand` `depthEstimated` | 서식 수심 m `[최소, 최대]` · 주 수심 구간 · 도감에 수치가 없어 추정한 값인지 |
+| `lengthCm` `notes` | 최대 크기(도감에 없으면 30) · 서식 메모 |
+| `school` `speed` `bottom` `body` `colors` `pattern` | 도감에 없어 목·과와 서식 유형으로 **어림한 값** (무리 여부 · 빠르기 · 바닥 생활 · 시트가 없을 때 그리는 모양) |
+| `sheet` | 3D 물고기 시트(옆모습, 투명 배경) 경로 예: `assets/fish/<id>.png` — 있으면 그 그림으로 헤엄침. 제주 어종부터 만듦 |
 
 ## 영상 파이프라인 (`video/aqua_video.py`)
 
@@ -70,5 +68,5 @@ python3 video/aqua_video.py assemble out/longform --music bgm.mp3      # 이어 
 
 ```
 index.html  src/{main,aquarium,catalog,scene,player,recorder}.js  src/data/fish.json
-video/aqua_video.py   test/scene.test.js   assets/{fish,concepts}/
+tools/{import_catalog.py,representatives.json}   video/aqua_video.py   test/scene.test.js   assets/{fish,concepts}/
 ```

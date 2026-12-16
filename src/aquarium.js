@@ -32,20 +32,23 @@ class Fish {
     this.group = group;
     this.z = rand(0.55, 1.15);           // 깊이감(앞뒤): 크기·속도·흐림
     this.x = rand(0, aq.w);
-    this.y = aq.depthToY(rand(sp.depth[0], Math.min(sp.depth[1], aq.seaDepth)));
+    this.y = aq.homeY(sp);
     this.dir = Math.random() < 0.5 ? -1 : 1;
     this.vx = this.dir * sp.speed * rand(25, 40) * this.z;
     this.vy = 0;
     this.phase = rand(0, TAU);
-    this.len = clamp(18 + sp.lengthCm * 1.1, 16, 140) * this.z * aq.sizeScale;
+    this.baseLen = clamp(18 + sp.lengthCm * 1.1, 16, 140) * this.z;
+    this.len = this.baseLen * aq.sizeScale;
   }
 
   update(dt, aq, mates) {
     const sp = this.sp;
-    // 목표 수심대 안에 머물기
-    const top = aq.depthToY(sp.depth[0]);
-    const bot = aq.depthToY(Math.min(sp.depth[1], aq.seaDepth));
-    const bottomFish = sp.bottom ? aq.depthToY(Math.min(sp.depth[1], aq.seaDepth)) - 10 : null;
+    this.len = this.baseLen * aq.sizeScale;
+    // 목표 수심대 안에 머물기 (섞어 풀기면 바다 전체가 범위)
+    const [d0, d1] = aq.rangeOf(sp);
+    const top = aq.depthToY(d0);
+    const bot = aq.depthToY(d1);
+    const bottomFish = sp.bottom ? aq.depthToY(aq.mixDepth ? aq.seaDepth : d1) - 10 : null;
     let ay = 0;
     if (bottomFish != null) ay += (bottomFish - this.y) * 0.8;
     else if (this.y < top) ay += (top - this.y) * 0.6;
@@ -188,6 +191,7 @@ export class Aquarium {
     this.fish = [];
     this.groups = new Map();
     this.sizeScale = 1; // 종이 많을 때 물고기를 작게
+    this.mixDepth = false; // true = 서식 수심과 상관없이 섞어서 헤엄침
     this.habitat = null;
     this.camera = { depth: 0, span: 120, target: null }; // depth = 화면 맨 위의 수심(m), span = 화면에 보이는 수심 폭
     this.mode = 'section'; // section = 해역 단면 전체를 한 화면에 / camera = 카메라가 실제 수심을 따라감
@@ -210,6 +214,24 @@ export class Aquarium {
   }
 
   get meta() { return habitatMeta(this.habitat); }
+
+  /** 이 종이 머무는 수심 범위 [m, m] */
+  rangeOf(sp) {
+    if (this.mixDepth) return [2, this.seaDepth * 0.97];
+    const d1 = Math.min(sp.depth[1], this.seaDepth);
+    return [Math.min(sp.depth[0], d1), d1];
+  }
+
+  homeY(sp) {
+    const [a, b] = this.rangeOf(sp);
+    return this.depthToY(rand(a, b));
+  }
+
+  /** 수심대로 ↔ 섞어서 */
+  setMix(on) {
+    this.mixDepth = !!on;
+    for (const f of this.fish) f.y = this.homeY(f.sp);
+  }
   get seaDepth() { return this.meta.maxDepth; }
 
   // 수심(m) ↔ 화면 y
@@ -255,11 +277,19 @@ export class Aquarium {
     }
     this.groups.set(sp.id, list);
     this.fish.sort((a, b) => a.z - b.z);
+    this.fit();
+  }
+
+  // 물고기가 많을수록 작게 그려 화면이 메워지지 않게
+  fit() {
+    const n = this.fish.length;
+    this.sizeScale = n > 300 ? 0.45 : n > 150 ? 0.6 : n > 80 ? 0.8 : 1;
   }
 
   remove(id) {
     this.fish = this.fish.filter((f) => f.sp.id !== id);
     this.groups.delete(id);
+    this.fit();
   }
 
   counts() {
@@ -278,13 +308,13 @@ export class Aquarium {
     this.mode = 'camera';
     this.camera = { depth: from - span / 2, span, target: { from, to, sec, t: 0 } };
     // 물고기를 새 좌표계에 다시 놓기
-    for (const f of this.fish) f.y = this.depthToY(rand(f.sp.depth[0], Math.min(f.sp.depth[1], this.seaDepth)));
+    for (const f of this.fish) f.y = this.homeY(f.sp);
   }
 
   section() {
     this.mode = 'section';
     this.camera.target = null;
-    for (const f of this.fish) f.y = this.depthToY(rand(f.sp.depth[0], Math.min(f.sp.depth[1], this.seaDepth)));
+    for (const f of this.fish) f.y = this.homeY(f.sp);
   }
 
   step(dt) {

@@ -9,24 +9,35 @@ export const HABITATS = {
 
 export const ALL_SEA = { ko: '한국 연근해 전체', en: 'All Korean seas', water: ['#0f5c80', '#020f1f'], light: 0.85, maxDepth: 500 };
 
-// 수심대: 카메라가 내려가며 따라갈 층
+// 수심 구간(도감 분류의 D1~D4 그대로): 고르기·카메라 하강의 층
 export const DEPTH_ZONES = [
-  { id: 'surface', ko: '표층', range: [0, 30] },
-  { id: 'shallow', ko: '연안 중층', range: [30, 100] },
-  { id: 'mid',     ko: '중층', range: [100, 250] },
-  { id: 'deep',    ko: '심층', range: [250, 600] },
+  { id: 'D1', ko: '표층·얕은 연안', range: [0, 30] },
+  { id: 'D2', ko: '연안 중층', range: [30, 100] },
+  { id: 'D3', ko: '대륙붕 저층', range: [100, 200] },
+  { id: 'D4', ko: '심해', range: [200, 2000] },
 ];
 
 export function habitatMeta(code) {
   return code && HABITATS[code] ? HABITATS[code] : ALL_SEA;
 }
 
-/** 해역·수심 조건으로 거르기. habitats 가 비면 모든 해역. depth 는 [최소,최대] 와 겹치면 통과. */
-export function filterSpecies(species, { habitats = [], depth = null, ids = null } = {}) {
+/**
+ * 해역·수심 구간·대표 어종 조건으로 거르기.
+ * habitats 가 비면 모든 해역. zones = 수심 구간 id들(비면 전부, 하나라도 겹치면 통과). depth = [최소,최대] 와 겹치면 통과.
+ * repOnly = 대표 어종만(해역을 골랐으면 그 해역의 대표, 아니면 어느 해역이든 대표인 종).
+ */
+export function filterSpecies(species, { habitats = [], depth = null, ids = null, zones = [], repOnly = false } = {}) {
+  const overlap = (s, r) => s.depth[0] <= r[1] && s.depth[1] >= r[0];
+  const zoneRanges = DEPTH_ZONES.filter((z) => zones.includes(z.id)).map((z) => z.range);
   return species.filter((s) => {
     if (ids && ids.length && !ids.includes(s.id)) return false;
     if (habitats.length && !s.habitats.some((h) => habitats.includes(h))) return false;
-    if (depth && !(s.depth[0] <= depth[1] && s.depth[1] >= depth[0])) return false;
+    if (depth && !overlap(s, depth)) return false;
+    if (zoneRanges.length && !zoneRanges.some((r) => overlap(s, r))) return false;
+    if (repOnly) {
+      const rep = s.rep || [];
+      if (!(habitats.length ? rep.some((h) => habitats.includes(h)) : rep.length)) return false;
+    }
     return true;
   });
 }

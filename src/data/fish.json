@@ -1,22 +1,9690 @@
 {
-  "_note": "자리표시 데이터입니다. 1단계 도감 분류가 끝나면 같은 형식으로 바꿔 넣어요. habitats: east(동해) west(서해) south(남해) jeju(제주). depth: 서식 수심 m [최소, 최대]. sheet: 3D 물고기 시트 이미지(assets/fish/<id>.png) — 없으면 앱이 모양을 그려요.",
-  "version": 1,
-  "species": [
-    { "id": "mackerel", "ko": "고등어", "en": "Chub mackerel", "sci": "Scomber japonicus", "habitats": ["south", "east", "jeju"], "depth": [0, 300], "lengthCm": 40, "school": true, "body": "torpedo", "colors": ["#2f6f8f", "#cfe3ea"], "pattern": "bars", "speed": 1.4 },
-    { "id": "anchovy", "ko": "멸치", "en": "Japanese anchovy", "sci": "Engraulis japonicus", "habitats": ["south", "west", "east"], "depth": [0, 200], "lengthCm": 12, "school": true, "body": "slim", "colors": ["#7a9fb0", "#e8f1f4"], "pattern": "stripe", "speed": 1.6 },
-    { "id": "pollock", "ko": "명태", "en": "Alaska pollock", "sci": "Gadus chalcogrammus", "habitats": ["east"], "depth": [50, 500], "lengthCm": 60, "school": true, "body": "torpedo", "colors": ["#6b6a55", "#d9d4bf"], "pattern": "mottled", "speed": 0.9 },
-    { "id": "herring", "ko": "청어", "en": "Pacific herring", "sci": "Clupea pallasii", "habitats": ["east", "west"], "depth": [0, 250], "lengthCm": 30, "school": true, "body": "slim", "colors": ["#3d6a86", "#e3edf1"], "pattern": "plain", "speed": 1.3 },
-    { "id": "yellow_croaker", "ko": "참조기", "en": "Small yellow croaker", "sci": "Larimichthys polyactis", "habitats": ["west", "south"], "depth": [20, 120], "lengthCm": 30, "school": true, "body": "oval", "colors": ["#a89a5a", "#f2d65c"], "pattern": "plain", "speed": 0.9 },
-    { "id": "olive_flounder", "ko": "넙치(광어)", "en": "Olive flounder", "sci": "Paralichthys olivaceus", "habitats": ["west", "south", "east", "jeju"], "depth": [10, 200], "lengthCm": 80, "school": false, "body": "flat", "colors": ["#6e5f47", "#d8ccb4"], "pattern": "spots", "speed": 0.4, "bottom": true },
-    { "id": "black_porgy", "ko": "감성돔", "en": "Blackhead seabream", "sci": "Acanthopagrus schlegelii", "habitats": ["south", "west", "jeju"], "depth": [0, 50], "lengthCm": 45, "school": false, "body": "deep", "colors": ["#3b4248", "#a7b1b8"], "pattern": "bars", "speed": 0.8 },
-    { "id": "red_seabream", "ko": "참돔", "en": "Red seabream", "sci": "Pagrus major", "habitats": ["south", "jeju", "east"], "depth": [10, 200], "lengthCm": 70, "school": false, "body": "deep", "colors": ["#d65a6a", "#f6c7c4"], "pattern": "spots", "speed": 0.8 },
-    { "id": "rockfish", "ko": "조피볼락(우럭)", "en": "Korean rockfish", "sci": "Sebastes schlegelii", "habitats": ["west", "south", "east"], "depth": [10, 100], "lengthCm": 45, "school": false, "body": "chunky", "colors": ["#4b4a46", "#9c968a"], "pattern": "mottled", "speed": 0.5 },
-    { "id": "rock_bream", "ko": "돌돔", "en": "Barred knifejaw", "sci": "Oplegnathus fasciatus", "habitats": ["south", "jeju", "east"], "depth": [1, 30], "lengthCm": 50, "school": false, "body": "deep", "colors": ["#2c2c2c", "#e9e4d6"], "pattern": "bars", "speed": 0.7 },
-    { "id": "damselfish", "ko": "자리돔", "en": "Pearl-spot chromis", "sci": "Chromis notata", "habitats": ["jeju", "south"], "depth": [2, 40], "lengthCm": 15, "school": true, "body": "oval", "colors": ["#4f5f6e", "#c8d4dc"], "pattern": "plain", "speed": 1.1 },
-    { "id": "butterflyfish", "ko": "나비고기", "en": "Butterflyfish", "sci": "Chaetodon auripes", "habitats": ["jeju"], "depth": [1, 30], "lengthCm": 18, "school": false, "body": "disc", "colors": ["#f2c230", "#3a3a3a"], "pattern": "stripe", "speed": 0.7 },
-    { "id": "horse_mackerel", "ko": "전갱이", "en": "Japanese jack mackerel", "sci": "Trachurus japonicus", "habitats": ["south", "jeju", "east"], "depth": [0, 275], "lengthCm": 35, "school": true, "body": "torpedo", "colors": ["#56788a", "#dde7ea"], "pattern": "plain", "speed": 1.3 },
-    { "id": "hairtail", "ko": "갈치", "en": "Largehead hairtail", "sci": "Trichiurus lepturus", "habitats": ["jeju", "south", "west"], "depth": [50, 350], "lengthCm": 100, "school": false, "body": "ribbon", "colors": ["#c9d3da", "#ffffff"], "pattern": "plain", "speed": 0.6 },
-    { "id": "monkfish", "ko": "아귀", "en": "Yellow goosefish", "sci": "Lophius litulon", "habitats": ["west", "south", "east"], "depth": [25, 560], "lengthCm": 100, "school": false, "body": "flat", "colors": ["#5a4a3c", "#b19e86"], "pattern": "mottled", "speed": 0.3, "bottom": true },
-    { "id": "sandfish", "ko": "도루묵", "en": "Japanese sandfish", "sci": "Arctoscopus japonicus", "habitats": ["east"], "depth": [100, 400], "lengthCm": 25, "school": true, "body": "slim", "colors": ["#a79b78", "#efe6d0"], "pattern": "mottled", "speed": 0.8 }
-  ]
+ "_note": "도감 분류(draft-1)에서 tools/import_catalog.py 로 만든 파일. 몸 모양·색·무리·빠르기는 어림값.",
+ "version": 1,
+ "source": "국립수산과학원 「한국 연근해 유용어류도감 제3판」(2024)",
+ "species": [
+  {
+   "id": "eptatretus_burgeri",
+   "catalogId": "F001",
+   "page": 28,
+   "ko": "먹장어",
+   "en": "Eptatretus burgeri",
+   "sci": "Eptatretus burgeri",
+   "order": "Myxiniformes",
+   "family": "Myxinidae",
+   "familyKo": "꾀장어과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    270
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 60.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#7a5f58",
+    "#b79c94"
+   ],
+   "pattern": "plain",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "꾀장어과 · 저서(바닥) · 진흙 바닥 속"
+  },
+  {
+   "id": "eptatretus_walkeri",
+   "catalogId": "F002",
+   "page": 29,
+   "ko": "묵꾀장어",
+   "en": "Eptatretus walkeri",
+   "sci": "Eptatretus walkeri",
+   "order": "Myxiniformes",
+   "family": "Myxinidae",
+   "familyKo": "꾀장어과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    120
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 63.7,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#7a5f58",
+    "#b79c94"
+   ],
+   "pattern": "plain",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "꾀장어과 · 저서(바닥) · 진흙 바닥 속"
+  },
+  {
+   "id": "alopias_vulpinus",
+   "catalogId": "F003",
+   "page": 30,
+   "ko": "흰배환도상어",
+   "en": "Alopias vulpinus",
+   "sci": "Alopias vulpinus",
+   "order": "Lamniformes",
+   "family": "Alopiidae",
+   "familyKo": "환도상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 573.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#4a5864",
+    "#e2e6e8"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "환도상어과 · 표층·회유 · 연근해·외해 표층"
+  },
+  {
+   "id": "isurus_oxyrinchus",
+   "catalogId": "F004",
+   "page": 31,
+   "ko": "청상아리",
+   "en": "Shortfin mako",
+   "sci": "Isurus oxyrinchus",
+   "order": "Lamniformes",
+   "family": "Lamnidae",
+   "familyKo": "악상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 445.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#4a5864",
+    "#e2e6e8"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "악상어과 · 표층·회유 · 외해 표층(일부 연안)"
+  },
+  {
+   "id": "cephaloscyllium_umbratile",
+   "catalogId": "F005",
+   "page": 32,
+   "ko": "복상어",
+   "en": "Blotchy swell shark",
+   "sci": "Cephaloscyllium umbratile",
+   "order": "Carcharhiniformes",
+   "family": "Scyliorhinidae",
+   "familyKo": "두툽상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    500
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 120.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#5c6670",
+    "#d5dade"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "두툽상어과 · 암초 · 암초 지대 바닥"
+  },
+  {
+   "id": "scyliorhinus_torazame",
+   "catalogId": "F006",
+   "page": 33,
+   "ko": "두툽상어",
+   "en": "Cloudy catshark",
+   "sci": "Scyliorhinus torazame",
+   "order": "Carcharhiniformes",
+   "family": "Scyliorhinidae",
+   "familyKo": "두툽상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 78.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#5c6670",
+    "#d5dade"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "두툽상어과 · 저서(바닥) · 대륙붕 저층(최대 300m), 중부 이남"
+  },
+  {
+   "id": "mustelus_manazo",
+   "catalogId": "F007",
+   "page": 34,
+   "ko": "별상어",
+   "en": "Starspotted smooth-hound",
+   "sci": "Mustelus manazo",
+   "order": "Carcharhiniformes",
+   "family": "Triakidae",
+   "familyKo": "까치상어과",
+   "habitats": [
+    "south",
+    "east",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    360
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 220.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#5c6670",
+    "#d5dade"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "까치상어과 · 저서(바닥) · 조간대~모래·뻘 바닥, 동해는 남부"
+  },
+  {
+   "id": "triakis_scyllium",
+   "catalogId": "F008",
+   "page": 35,
+   "ko": "까치상어",
+   "en": "Triakis scyllium",
+   "sci": "Triakis scyllium",
+   "order": "Carcharhiniformes",
+   "family": "Triakidae",
+   "familyKo": "까치상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    30,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 150.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#5c6670",
+    "#d5dade"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "까치상어과 · 저서(바닥) · 연안 바닥"
+  },
+  {
+   "id": "carcharhinus_brachyurus",
+   "catalogId": "F009",
+   "page": 36,
+   "ko": "무태상어",
+   "en": "Copper shark",
+   "sci": "Carcharhinus brachyurus",
+   "order": "Carcharhiniformes",
+   "family": "Carcharhinidae",
+   "familyKo": "흉상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 325.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#5c6670",
+    "#d5dade"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "흉상어과 · 저서(바닥) · 연안 가까운 대륙붕 주변부"
+  },
+  {
+   "id": "sphyrna_zygaena",
+   "catalogId": "F010",
+   "page": 37,
+   "ko": "귀상어",
+   "en": "Sphyrna zygaena",
+   "sci": "Sphyrna zygaena",
+   "order": "Carcharhiniformes",
+   "family": "Sphyrnidae",
+   "familyKo": "귀상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 500.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#5c6670",
+    "#d5dade"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "귀상어과 · 표층·회유 · 연근해 표층"
+  },
+  {
+   "id": "squalus_mitsukurii",
+   "catalogId": "F011",
+   "page": 38,
+   "ko": "돔발상어",
+   "en": "Shortspine spurdog",
+   "sci": "Squalus mitsukurii",
+   "order": "Squaliformes",
+   "family": "Squalidae",
+   "familyKo": "돔발상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    700
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 94.3,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#5e5a55",
+    "#cfc9c0"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "돔발상어과 · 저서(바닥) · 대륙붕·대륙사면·해산 바닥"
+  },
+  {
+   "id": "squalus_suckleyi",
+   "catalogId": "F012",
+   "page": 39,
+   "ko": "곱상어",
+   "en": "Piked dogfish",
+   "sci": "Squalus suckleyi",
+   "order": "Squaliformes",
+   "family": "Squalidae",
+   "familyKo": "돔발상어과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#5e5a55",
+    "#cfc9c0"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "돔발상어과 · 저서(바닥) · 바닥, 남동 연안"
+  },
+  {
+   "id": "beringraja_pulchra",
+   "catalogId": "F013",
+   "page": 40,
+   "ko": "참홍어",
+   "en": "Mottled skate",
+   "sci": "Beringraja pulchra",
+   "order": "Rajiformes",
+   "family": "Rajidae",
+   "familyKo": "홍어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    30,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 115.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6b5b4a",
+    "#cbbfa8"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "홍어과 · 중층·기타 · 서식수온 5~15℃"
+  },
+  {
+   "id": "dipturus_kwangtungensis",
+   "catalogId": "F014",
+   "page": 41,
+   "ko": "광동홍어",
+   "en": "Kwangtung skate",
+   "sci": "Dipturus kwangtungensis",
+   "order": "Rajiformes",
+   "family": "Rajidae",
+   "familyKo": "홍어과",
+   "habitats": [
+    "east",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    240
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 75.7,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6b5b4a",
+    "#cbbfa8"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "홍어과 · 저서(바닥) · 모래 진흙 바닥, 서해는 중부 이남"
+  },
+  {
+   "id": "hongeo_koreanus",
+   "catalogId": "F015",
+   "page": 42,
+   "ko": "고려홍어",
+   "en": "Korean skate",
+   "sci": "Hongeo koreanus",
+   "order": "Rajiformes",
+   "family": "Rajidae",
+   "familyKo": "홍어과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    30,
+    180
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 76.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6b5b4a",
+    "#cbbfa8"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "홍어과 · 저서(바닥) · 대륙붕~대륙사면, 제주해협(목포~제주 북부)"
+  },
+  {
+   "id": "okamejei_acutispina",
+   "catalogId": "F016",
+   "page": 43,
+   "ko": "무늬홍어",
+   "en": "Sharpspine skate",
+   "sci": "Okamejei acutispina",
+   "order": "Rajiformes",
+   "family": "Rajidae",
+   "familyKo": "홍어과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    25,
+    120
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 45.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6b5b4a",
+    "#cbbfa8"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "홍어과 · 저서(바닥) · 모래 진흙 바닥"
+  },
+  {
+   "id": "okamejei_kenojei",
+   "catalogId": "F017",
+   "page": 44,
+   "ko": "홍어",
+   "en": "Ocellate spot skate",
+   "sci": "Okamejei kenojei",
+   "order": "Rajiformes",
+   "family": "Rajidae",
+   "familyKo": "홍어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    20,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 57.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6b5b4a",
+    "#cbbfa8"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "홍어과 · 저서(바닥) · 모래 바닥"
+  },
+  {
+   "id": "urolophus_aurantiacus",
+   "catalogId": "F018",
+   "page": 45,
+   "ko": "흰가오리",
+   "en": "Urolophus aurantiacus",
+   "sci": "Urolophus aurantiacus",
+   "order": "Rajiformes",
+   "family": "Urolophidae",
+   "familyKo": "흰가오리과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    90,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6b5b4a",
+    "#cbbfa8"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "흰가오리과 · 저서(바닥) · 대륙붕 위(90m 이상)"
+  },
+  {
+   "id": "bathytoshia_brevicaudata",
+   "catalogId": "F019",
+   "page": 46,
+   "ko": "흑가오리",
+   "en": "Pitted stingray",
+   "sci": "Bathytoshia brevicaudata",
+   "order": "Rajiformes",
+   "family": "Dasyatidae",
+   "familyKo": "색가오리과",
+   "habitats": [
+    "east",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 430.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6b5b4a",
+    "#cbbfa8"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "색가오리과 · 저서(바닥) · 근해, 얕은 연안·항구·만의 모래 바닥"
+  },
+  {
+   "id": "hemitrygon_akajei",
+   "catalogId": "F020",
+   "page": 47,
+   "ko": "노랑가오리",
+   "en": "Red stingray",
+   "sci": "Hemitrygon akajei",
+   "order": "Rajiformes",
+   "family": "Dasyatidae",
+   "familyKo": "색가오리과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6b5b4a",
+    "#cbbfa8"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "색가오리과 · 저서(바닥) · 연안·내만 얕은 바다 모래 바닥"
+  },
+  {
+   "id": "anguilla_japonica",
+   "catalogId": "F021",
+   "page": 48,
+   "ko": "뱀장어",
+   "en": "Anguilla japonica",
+   "sci": "Anguilla japonica",
+   "order": "Anguilliformes",
+   "family": "Anguillidae",
+   "familyKo": "뱀장어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    400
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "회유(강↔바다)",
+   "lengthCm": 150.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#5b5a4a",
+    "#c9c3a8"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "뱀장어과 · 중층·기타 · 강·저수지 등 담수, 바다 400m 이내(회유)"
+  },
+  {
+   "id": "anguilla_marmorata",
+   "catalogId": "F022",
+   "page": 49,
+   "ko": "무태장어",
+   "en": "Giant long finned eel",
+   "sci": "Anguilla marmorata",
+   "order": "Anguilliformes",
+   "family": "Anguillidae",
+   "familyKo": "뱀장어과",
+   "habitats": [
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "담수·기수",
+   "lengthCm": 200.0,
+   "school": true,
+   "body": "ribbon",
+   "colors": [
+    "#5b5a4a",
+    "#c9c3a8"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "뱀장어과 · 표층·회유 · 어릴 때 하구·바다, 성어는 담수"
+  },
+  {
+   "id": "muraenesox_bagio",
+   "catalogId": "F023",
+   "page": 50,
+   "ko": "갈창갯장어",
+   "en": "Common pike conger",
+   "sci": "Muraenesox bagio",
+   "order": "Anguilliformes",
+   "family": "Muraenesocidae",
+   "familyKo": "갯장어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 200.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#5b5a4a",
+    "#c9c3a8"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "갯장어과 · 중층·기타"
+  },
+  {
+   "id": "muraenesox_cinereus",
+   "catalogId": "F024",
+   "page": 51,
+   "ko": "갯장어",
+   "en": "Daggertooth pike conger",
+   "sci": "Muraenesox cinereus",
+   "order": "Anguilliformes",
+   "family": "Muraenesocidae",
+   "familyKo": "갯장어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 220.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#5b5a4a",
+    "#c9c3a8"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "갯장어과 · 중층·기타 · 서식수온 10~25℃"
+  },
+  {
+   "id": "conger_japonicus",
+   "catalogId": "F025",
+   "page": 52,
+   "ko": "검붕장어",
+   "en": "Beach congor",
+   "sci": "Conger japonicus",
+   "order": "Anguilliformes",
+   "family": "Congridae",
+   "familyKo": "붕장어과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    140
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 140.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#5b5a4a",
+    "#c9c3a8"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "붕장어과 · 암초 · 연안 암반 지대"
+  },
+  {
+   "id": "conger_myriaster",
+   "catalogId": "F026",
+   "page": 53,
+   "ko": "붕장어",
+   "en": "Whitespotted conger",
+   "sci": "Conger myriaster",
+   "order": "Anguilliformes",
+   "family": "Congridae",
+   "familyKo": "붕장어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    0,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#5b5a4a",
+    "#c9c3a8"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "붕장어과 · 중층·기타 · 최대 10~800m, 서식수온 11~28℃"
+  },
+  {
+   "id": "gnathophis_heterognathos",
+   "catalogId": "F027",
+   "page": 54,
+   "ko": "은붕장어",
+   "en": "Gnathophis heterognathos",
+   "sci": "Gnathophis heterognathos",
+   "order": "Anguilliformes",
+   "family": "Congridae",
+   "familyKo": "붕장어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#5b5a4a",
+    "#c9c3a8"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "붕장어과 · 중층·기타"
+  },
+  {
+   "id": "ilisha_elongata",
+   "catalogId": "F028",
+   "page": 55,
+   "ko": "준치",
+   "en": "Elongate ilisha",
+   "sci": "Ilisha elongata",
+   "order": "Clupeiformes",
+   "family": "Pristigasteridae",
+   "familyKo": "준치과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 60.0,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#3d6a86",
+    "#e3edf1"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "준치과 · 중층·기타 · 연안·내만"
+  },
+  {
+   "id": "coilia_mystus",
+   "catalogId": "F029",
+   "page": 56,
+   "ko": "싱어",
+   "en": "Coilia mystus",
+   "sci": "Coilia mystus",
+   "order": "Clupeiformes",
+   "family": "Engraulidae",
+   "familyKo": "멸치과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 21.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#7a9fb0",
+    "#e8f1f4"
+   ],
+   "pattern": "stripe",
+   "speed": 1.3,
+   "notes": "멸치과 · 표층·회유 · 반폐쇄 만·하구역, 남해는 서부"
+  },
+  {
+   "id": "coilia_nasus",
+   "catalogId": "F030",
+   "page": 57,
+   "ko": "웅어",
+   "en": "Favevzy",
+   "sci": "Coilia nasus",
+   "order": "Clupeiformes",
+   "family": "Engraulidae",
+   "familyKo": "멸치과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 41.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#7a9fb0",
+    "#e8f1f4"
+   ],
+   "pattern": "stripe",
+   "speed": 1.3,
+   "notes": "멸치과 · 표층·회유 · 담수 영향 받는 내만·하구역"
+  },
+  {
+   "id": "engraulis_japonicus",
+   "catalogId": "F031",
+   "page": 58,
+   "ko": "멸치",
+   "en": "Pacific anchovy",
+   "sci": "Engraulis japonicus",
+   "order": "Clupeiformes",
+   "family": "Engraulidae",
+   "familyKo": "멸치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "jeju",
+    "west"
+   ],
+   "depth": [
+    0,
+    400
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 18.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#7a9fb0",
+    "#e8f1f4"
+   ],
+   "pattern": "stripe",
+   "speed": 0.9,
+   "notes": "멸치과 · 중층·기타 · 서식수온 8~30℃"
+  },
+  {
+   "id": "setipinna_tenuifilis",
+   "catalogId": "F032",
+   "page": 59,
+   "ko": "반지",
+   "en": "Common hairfin anchovy",
+   "sci": "Setipinna tenuifilis",
+   "order": "Clupeiformes",
+   "family": "Engraulidae",
+   "familyKo": "멸치과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 22.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#7a9fb0",
+    "#e8f1f4"
+   ],
+   "pattern": "stripe",
+   "speed": 0.9,
+   "notes": "멸치과 · 중층·기타 · 연안"
+  },
+  {
+   "id": "thryssa_adelae",
+   "catalogId": "F033",
+   "page": 60,
+   "ko": "풀반댕이",
+   "en": "Thryssa adelae",
+   "sci": "Thryssa adelae",
+   "order": "Clupeiformes",
+   "family": "Engraulidae",
+   "familyKo": "멸치과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 13.6,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#7a9fb0",
+    "#e8f1f4"
+   ],
+   "pattern": "stripe",
+   "speed": 0.9,
+   "notes": "멸치과 · 중층·기타 · 연안, 무리 생활"
+  },
+  {
+   "id": "thryssa_kammalensis",
+   "catalogId": "F034",
+   "page": 61,
+   "ko": "청멸",
+   "en": "Kammal thryssa",
+   "sci": "Thryssa kammalensis",
+   "order": "Clupeiformes",
+   "family": "Engraulidae",
+   "familyKo": "멸치과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 18.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#7a9fb0",
+    "#e8f1f4"
+   ],
+   "pattern": "stripe",
+   "speed": 1.3,
+   "notes": "멸치과 · 표층·회유 · 연안 표층, 무리 생활"
+  },
+  {
+   "id": "clupea_pallasii",
+   "catalogId": "F035",
+   "page": 62,
+   "ko": "청어",
+   "en": "Pacific herring",
+   "sci": "Clupea pallasii",
+   "order": "Clupeiformes",
+   "family": "Clupeidae",
+   "familyKo": "청어과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [
+    "south",
+    "east"
+   ],
+   "depth": [
+    60,
+    90
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3d6a86",
+    "#e3edf1"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "청어과 · 중층·기타 · 산란기 10m 이내 해조장, 남해는 동부"
+  },
+  {
+   "id": "etrumeus_micropus",
+   "catalogId": "F036",
+   "page": 63,
+   "ko": "눈퉁멸",
+   "en": "Round herring",
+   "sci": "Etrumeus micropus",
+   "order": "Clupeiformes",
+   "family": "Clupeidae",
+   "familyKo": "청어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    120
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 28.3,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3d6a86",
+    "#e3edf1"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "청어과 · 저서(바닥) · 대륙붕 가장자리 따뜻한 물"
+  },
+  {
+   "id": "konosirus_punctatus",
+   "catalogId": "F037",
+   "page": 64,
+   "ko": "전어",
+   "en": "Gizzard shad",
+   "sci": "Konosirus punctatus",
+   "order": "Clupeiformes",
+   "family": "Clupeidae",
+   "familyKo": "청어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    25,
+    90
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 32.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3d6a86",
+    "#e3edf1"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "청어과 · 중층·기타 · 어획수심 기준, 서식수온 14~27℃"
+  },
+  {
+   "id": "sardinella_zunasi",
+   "catalogId": "F038",
+   "page": 65,
+   "ko": "밴댕이",
+   "en": "Scaled sardine",
+   "sci": "Sardinella zunasi",
+   "order": "Clupeiformes",
+   "family": "Clupeidae",
+   "familyKo": "청어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 18.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3d6a86",
+    "#e3edf1"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "청어과 · 저서(바닥) · 가까운 연안·내만 모랫바닥, 강 하구"
+  },
+  {
+   "id": "sardinops_melanostictus",
+   "catalogId": "F039",
+   "page": 66,
+   "ko": "정어리",
+   "en": "Spotted sardine",
+   "sci": "Sardinops melanostictus",
+   "order": "Clupeiformes",
+   "family": "Clupeidae",
+   "familyKo": "청어과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 22.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3d6a86",
+    "#e3edf1"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "청어과 · 저서(바닥) · 연안성, 대륙붕"
+  },
+  {
+   "id": "spratelloides_gracilis",
+   "catalogId": "F040",
+   "page": 67,
+   "ko": "샛줄멸",
+   "en": "Spratelloides gracilis",
+   "sci": "Spratelloides gracilis",
+   "order": "Clupeiformes",
+   "family": "Clupeidae",
+   "familyKo": "청어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 10.5,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3d6a86",
+    "#e3edf1"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "청어과 · 표층·회유 · 따뜻한 물 영향 받는 연안"
+  },
+  {
+   "id": "pseudaspius_hakonensis",
+   "catalogId": "F041",
+   "page": 68,
+   "ko": "황어",
+   "en": "big-scaled",
+   "sci": "Pseudaspius hakonensis",
+   "order": "Cypriniformes",
+   "family": "Cyprinidae",
+   "familyKo": "잉어과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "회유(강↔바다)",
+   "lengthCm": 50.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "잉어과 · 표층·회유 · 하천과 바다(회유), 동해·남해로 흐르는 하천"
+  },
+  {
+   "id": "glossanodon_semifasciatus",
+   "catalogId": "F042",
+   "page": 69,
+   "ko": "샛멸",
+   "en": "Deepsea smelt",
+   "sci": "Glossanodon semifasciatus",
+   "order": "Argentiniformes",
+   "family": "Argentinidae",
+   "familyKo": "샛멸과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    70,
+    1017
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 22.7,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#9aa7ad",
+    "#f0f3f4"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "샛멸과 · 저서(바닥) · 모래·진흙 대륙붕 가장자리, 동해는 남부"
+  },
+  {
+   "id": "hypomesus_nipponensis",
+   "catalogId": "F043",
+   "page": 70,
+   "ko": "빙어",
+   "en": "Hypomesus nipponensis",
+   "sci": "Hypomesus nipponensis",
+   "order": "Osmeriformes",
+   "family": "Osmeridae",
+   "familyKo": "바다빙어과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "담수",
+   "lengthCm": 17.6,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#8a9a86",
+    "#eef0e2"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "바다빙어과 · 표층·회유 · 저수지 등(담수), 동해 북부 하천"
+  },
+  {
+   "id": "plecoglossus_altivelis",
+   "catalogId": "F044",
+   "page": 71,
+   "ko": "은어",
+   "en": "Ayu sweetfish",
+   "sci": "Plecoglossus altivelis",
+   "order": "Osmeriformes",
+   "family": "Plecoglossidae",
+   "familyKo": "은어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "회유(강↔바다)",
+   "lengthCm": 30,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a9a86",
+    "#eef0e2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "은어과 · 저서(바닥) · 강 중류 돌·자갈 바닥, 하천 및 하구(회유)"
+  },
+  {
+   "id": "oncorhynchus_keta",
+   "catalogId": "F045",
+   "page": 72,
+   "ko": "연어",
+   "en": "Chum salmon",
+   "sci": "Oncorhynchus keta",
+   "order": "Salmoniformes",
+   "family": "Salmonidae",
+   "familyKo": "연어과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "회유(강↔바다)",
+   "lengthCm": 30,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#52707e",
+    "#dfe6e6"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "연어과 · 중층·기타 · 바다에서 성장 후 강 상류로 소상(회유)"
+  },
+  {
+   "id": "oncorhynchus_masou",
+   "catalogId": "F046",
+   "page": 73,
+   "ko": "산천어/송어",
+   "en": "Cherry salmon",
+   "sci": "Oncorhynchus masou",
+   "order": "Salmoniformes",
+   "family": "Salmonidae",
+   "familyKo": "연어과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "회유(강↔바다)",
+   "lengthCm": 79.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#52707e",
+    "#dfe6e6"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "연어과 · 중층·기타 · 강해형(송어)은 바다, 육봉형(산천어)은 상류"
+  },
+  {
+   "id": "saurida_microlepis",
+   "catalogId": "F047",
+   "page": 74,
+   "ko": "잔비늘매퉁이",
+   "en": "Shortfin lizardfish",
+   "sci": "Saurida microlepis",
+   "order": "Aulopiformes",
+   "family": "Synodontidae",
+   "familyKo": "매퉁이과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 45.0,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7a5c",
+    "#e4dcc4"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "매퉁이과 · 저서(바닥) · 천해~심해 모래·진흙 바닥"
+  },
+  {
+   "id": "saurida_wanieso",
+   "catalogId": "F048",
+   "page": 75,
+   "ko": "툼빌매퉁이",
+   "en": "Wanieso lizardfish",
+   "sci": "Saurida wanieso",
+   "order": "Aulopiformes",
+   "family": "Synodontidae",
+   "familyKo": "매퉁이과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 65.0,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7a5c",
+    "#e4dcc4"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "매퉁이과 · 저서(바닥) · 얕은 수심 모랫바닥"
+  },
+  {
+   "id": "gadus_chalcogrammus",
+   "catalogId": "F049",
+   "page": 76,
+   "ko": "명태",
+   "en": "Alaska pollack",
+   "sci": "Gadus chalcogrammus",
+   "order": "Gadiformes",
+   "family": "Gadidae",
+   "familyKo": "대구과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    200,
+    350
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 91.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#6b6a55",
+    "#d9d4bf"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "대구과 · 중층·기타 · 냉수성, 서식수온 2~10℃, 산란장 수심 30~60m"
+  },
+  {
+   "id": "gadus_macrocephalus",
+   "catalogId": "F050",
+   "page": 77,
+   "ko": "대구",
+   "en": "Gadus macrocephalus",
+   "sci": "Gadus macrocephalus",
+   "order": "Gadiformes",
+   "family": "Gadidae",
+   "familyKo": "대구과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east"
+   ],
+   "depth": [
+    45,
+    450
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 119.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#6b6a55",
+    "#d9d4bf"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "대구과 · 중층·기타 · 주로 100~300m, 서식수온 0.8~14℃"
+  },
+  {
+   "id": "hoplobrotula_armata",
+   "catalogId": "F051",
+   "page": 78,
+   "ko": "붉은메기",
+   "en": "Armored brotula",
+   "sci": "Hoplobrotula armata",
+   "order": "Ophidiiformes",
+   "family": "Ophidiidae",
+   "familyKo": "첨치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    200,
+    350
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 70.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "첨치과 · 저서(바닥) · 저층부 모래·진흙, 동해는 남부"
+  },
+  {
+   "id": "neobythites_sivicola",
+   "catalogId": "F052",
+   "page": 79,
+   "ko": "그물메기",
+   "en": "White spotted brotula",
+   "sci": "Neobythites sivicola",
+   "order": "Ophidiiformes",
+   "family": "Ophidiidae",
+   "familyKo": "첨치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    200,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 27.6,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "첨치과 · 저서(바닥) · 수심 200m 모래·진흙"
+  },
+  {
+   "id": "lophiomus_setigerus",
+   "catalogId": "F053",
+   "page": 80,
+   "ko": "아귀",
+   "en": "Beckmouth angler",
+   "sci": "Lophiomus setigerus",
+   "order": "Lophiiformes",
+   "family": "Lophiidae",
+   "familyKo": "아귀과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    30,
+    800
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#5a4a3c",
+    "#b19e86"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "아귀과 · 저서(바닥) · 모래·진흙 바닥(수심 수치는 재확인 필요)"
+  },
+  {
+   "id": "lophius_litulon",
+   "catalogId": "F054",
+   "page": 81,
+   "ko": "황아귀",
+   "en": "Yellow goosefish",
+   "sci": "Lophius litulon",
+   "order": "Lophiiformes",
+   "family": "Lophiidae",
+   "familyKo": "아귀과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    25,
+    560
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 150.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#5a4a3c",
+    "#b19e86"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "아귀과 · 저서(바닥) · 저서성, 모래·진흙 바닥"
+  },
+  {
+   "id": "mugil_cephalus",
+   "catalogId": "F055",
+   "page": 82,
+   "ko": "숭어",
+   "en": "Flathead mullet",
+   "sci": "Mugil cephalus",
+   "order": "Mugiliformes",
+   "family": "Mugilidae",
+   "familyKo": "숭어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east",
+    "west"
+   ],
+   "depth": [
+    0,
+    12
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#5d6f78",
+    "#dce4e6"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "숭어과 · 표층·회유 · 서식수온 8~24℃"
+  },
+  {
+   "id": "planiliza_affinis",
+   "catalogId": "F056",
+   "page": 83,
+   "ko": "등줄숭어",
+   "en": "Eastern keelback mullet",
+   "sci": "Planiliza affinis",
+   "order": "Mugiliformes",
+   "family": "Mugilidae",
+   "familyKo": "숭어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "갯벌",
+   "water": "기수·연안",
+   "lengthCm": 39.4,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#5d6f78",
+    "#dce4e6"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "숭어과 · 갯벌 · 내만 얕은 곳·갯벌·기수, 도감에 해역 미특정"
+  },
+  {
+   "id": "planiliza_haematocheilus",
+   "catalogId": "F057",
+   "page": 84,
+   "ko": "가숭어",
+   "en": "Planiliza haematocheilus",
+   "sci": "Planiliza haematocheilus",
+   "order": "Mugiliformes",
+   "family": "Mugilidae",
+   "familyKo": "숭어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "기수·연안",
+   "lengthCm": 80.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#5d6f78",
+    "#dce4e6"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "숭어과 · 표층·회유 · 연안·담수·기수 표층"
+  },
+  {
+   "id": "cypselurus_hiraii",
+   "catalogId": "F058",
+   "page": 85,
+   "ko": "제비날치",
+   "en": "Fyinetsh",
+   "sci": "Cypselurus hiraii",
+   "order": "Beloniformes",
+   "family": "Exocoetidae",
+   "familyKo": "날치과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 15.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3f7f9a",
+    "#e6f0f3"
+   ],
+   "pattern": "stripe",
+   "speed": 1.3,
+   "notes": "날치과 · 표층·회유 · 표층"
+  },
+  {
+   "id": "hyporhamphus_sajori",
+   "catalogId": "F059",
+   "page": 86,
+   "ko": "학공치",
+   "en": "Halfbeak",
+   "sci": "Hyporhamphus sajori",
+   "order": "Beloniformes",
+   "family": "Hemiramphidae",
+   "familyKo": "학공치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south"
+   ],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3f7f9a",
+    "#e6f0f3"
+   ],
+   "pattern": "stripe",
+   "speed": 1.3,
+   "notes": "학공치과 · 표층·회유 · 표층"
+  },
+  {
+   "id": "strongylura_anastomella",
+   "catalogId": "F060",
+   "page": 87,
+   "ko": "동갈치",
+   "en": "Needle fish",
+   "sci": "Strongylura anastomella",
+   "order": "Beloniformes",
+   "family": "Belonidae",
+   "familyKo": "동갈치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3f7f9a",
+    "#e6f0f3"
+   ],
+   "pattern": "stripe",
+   "speed": 1.3,
+   "notes": "동갈치과 · 표층·회유 · 연안 표층"
+  },
+  {
+   "id": "cololabis_saira",
+   "catalogId": "F061",
+   "page": 88,
+   "ko": "꽁치",
+   "en": "Pacific saury",
+   "sci": "Cololabis saira",
+   "order": "Beloniformes",
+   "family": "Scomberesocidae",
+   "familyKo": "꽁치과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#3f7f9a",
+    "#e6f0f3"
+   ],
+   "pattern": "stripe",
+   "speed": 1.3,
+   "notes": "꽁치과 · 표층·회유 · 서식수온 7~24℃"
+  },
+  {
+   "id": "beryx_decadactylus",
+   "catalogId": "F062",
+   "page": 89,
+   "ko": "금눈돔",
+   "en": "Alfonsino",
+   "sci": "Beryx decadactylus",
+   "order": "Beryciformes",
+   "family": "Berycidae",
+   "familyKo": "금눈돔과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    300,
+    500
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#c2473f",
+    "#f0b7a8"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "금눈돔과 · 암초 · 바위 부근"
+  },
+  {
+   "id": "ostichthys_japonicus",
+   "catalogId": "F063",
+   "page": 90,
+   "ko": "도화돔",
+   "en": "Brocade perch",
+   "sci": "Ostichthys japonicus",
+   "order": "Beryciformes",
+   "family": "Holocentridae",
+   "familyKo": "얼게돔과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    100,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 45.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#c2473f",
+    "#f0b7a8"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "얼게돔과 · 암초 · 연안 수심 100m 부근 암초 주변"
+  },
+  {
+   "id": "zenopsis_nebulosa",
+   "catalogId": "F064",
+   "page": 91,
+   "ko": "민달고기",
+   "en": "Mirror dory",
+   "sci": "Zenopsis nebulosa",
+   "order": "Zeiformes",
+   "family": "Zeidae",
+   "familyKo": "달고기과",
+   "habitats": [
+    "south",
+    "east",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    30,
+    800
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 70.0,
+   "school": false,
+   "body": "disc",
+   "colors": [
+    "#7c7a66",
+    "#d8d4bc"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "달고기과 · 중층·기타 · 주로 50~600m, 서해는 남부"
+  },
+  {
+   "id": "zeus_faber",
+   "catalogId": "F065",
+   "page": 92,
+   "ko": "달고기",
+   "en": "John dory",
+   "sci": "Zeus faber",
+   "order": "Zeiformes",
+   "family": "Zeidae",
+   "familyKo": "달고기과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    5,
+    400
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 90.0,
+   "school": false,
+   "body": "disc",
+   "colors": [
+    "#7c7a66",
+    "#d8d4bc"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "달고기과 · 중층·기타 · 주로 50~150m"
+  },
+  {
+   "id": "hypoptychus_dybowskii",
+   "catalogId": "F066",
+   "page": 93,
+   "ko": "양미리",
+   "en": "Hypoptychus dybowskii",
+   "sci": "Hypoptychus dybowskii",
+   "order": "Gasterosteiformes",
+   "family": "Hypoptychidae",
+   "familyKo": "양미리과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    10,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 10.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "양미리과 · 중층·기타 · 연안에서 떨어진 약간 깊은 곳"
+  },
+  {
+   "id": "fistularia_petimba",
+   "catalogId": "F067",
+   "page": 94,
+   "ko": "청대치",
+   "en": "Red cornetfish",
+   "sci": "Fistularia petimba",
+   "order": "Gasterosteiformes",
+   "family": "Fistulariidae",
+   "familyKo": "대치과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    10,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 200.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "대치과 · 저서(바닥) · 주로 18~57m, 연안·기수역 진흙 바닥"
+  },
+  {
+   "id": "helicolenus_hilgendorfii",
+   "catalogId": "F068",
+   "page": 95,
+   "ko": "홍감펭",
+   "en": "Hilgendorf saucord",
+   "sci": "Helicolenus hilgendorfii",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    150,
+    500
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 27.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "볼락과 · 저서(바닥) · 저서성, 모래·진흙 바닥, 동해는 남부"
+  },
+  {
+   "id": "sebastes_hubbsi",
+   "catalogId": "F069",
+   "page": 96,
+   "ko": "우럭볼락",
+   "en": "Amorclad rockfish",
+   "sci": "Sebastes hubbsi",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 16.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 얕은 연안 암초"
+  },
+  {
+   "id": "sebastes_inermis",
+   "catalogId": "F070",
+   "page": 97,
+   "ko": "볼락",
+   "en": "Dark-banded rockfish",
+   "sci": "Sebastes inermis",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 36.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 얕은 연안 암초, 수심 50m 내외"
+  },
+  {
+   "id": "sebastes_joyneri",
+   "catalogId": "F071",
+   "page": 98,
+   "ko": "도화볼락",
+   "en": "Joyner stingfish",
+   "sci": "Sebastes joyneri",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    40,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 25.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 암초 지역"
+  },
+  {
+   "id": "sebastes_koreanus",
+   "catalogId": "F072",
+   "page": 99,
+   "ko": "황해볼락",
+   "en": "Sebastes koreanus",
+   "sci": "Sebastes koreanus",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 20.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 얕은 연안 암초, 남해는 서부(여수)"
+  },
+  {
+   "id": "sebastes_longispinis",
+   "catalogId": "F073",
+   "page": 100,
+   "ko": "흰꼬리볼락",
+   "en": "Sebastes longispinis",
+   "sci": "Sebastes longispinis",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 19.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 얕은 연안 암초, 동해는 남부"
+  },
+  {
+   "id": "sebastes_minor",
+   "catalogId": "F074",
+   "page": 101,
+   "ko": "좀볼락",
+   "en": "Sebastes minor",
+   "sci": "Sebastes minor",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    100,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 20.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 수심 100m 내외 암초, 동해 중부 이북"
+  },
+  {
+   "id": "sebastes_nudus",
+   "catalogId": "F075",
+   "page": 102,
+   "ko": "황점개볼락",
+   "en": "Sebastes nudus",
+   "sci": "Sebastes nudus",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 24.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 얕은 연안 암초 바위틈, 정착성"
+  },
+  {
+   "id": "sebastes_oblongus",
+   "catalogId": "F076",
+   "page": 103,
+   "ko": "황점볼락",
+   "en": "Oblong rockfish",
+   "sci": "Sebastes oblongus",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 35.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 얕은 연안 암초, 동해는 남부"
+  },
+  {
+   "id": "sebastes_owstoni",
+   "catalogId": "F077",
+   "page": 104,
+   "ko": "황볼락",
+   "en": "Sebastes owstoni",
+   "sci": "Sebastes owstoni",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    100,
+    300
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 25.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 비교적 깊은 암초"
+  },
+  {
+   "id": "sebastes_pachycephalus",
+   "catalogId": "F078",
+   "page": 105,
+   "ko": "개볼락",
+   "en": "Blass bloched rockfish",
+   "sci": "Sebastes pachycephalus",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 42.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 얕은 연안 바위틈·암초 사이"
+  },
+  {
+   "id": "sebastes_schlegelii",
+   "catalogId": "F079",
+   "page": 106,
+   "ko": "조피볼락",
+   "en": "Sebastes schlegelii",
+   "sci": "Sebastes schlegelii",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east",
+    "west"
+   ],
+   "depth": [
+    10,
+    90
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 65.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 연안 암초"
+  },
+  {
+   "id": "sebastes_steindachneri",
+   "catalogId": "F080",
+   "page": 107,
+   "ko": "노랑볼락",
+   "en": "Sebastes steindachneri",
+   "sci": "Sebastes steindachneri",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    300
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 37.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 비교적 깊은 암초(300m 미만)"
+  },
+  {
+   "id": "sebastes_taczanowskii",
+   "catalogId": "F081",
+   "page": 108,
+   "ko": "탁자볼락",
+   "en": "Sebastes taczanowskii",
+   "sci": "Sebastes taczanowskii",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 32.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 연안 암초"
+  },
+  {
+   "id": "sebastes_thompsoni",
+   "catalogId": "F082",
+   "page": 109,
+   "ko": "불볼락",
+   "en": "Goldeye rockfish",
+   "sci": "Sebastes thompsoni",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    40,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 암초 지역, 정착성"
+  },
+  {
+   "id": "sebastes_trivittatus",
+   "catalogId": "F083",
+   "page": 110,
+   "ko": "세줄볼락",
+   "en": "Threespine rockfish",
+   "sci": "Sebastes trivittatus",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    1,
+    120
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 62.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 암초 지역"
+  },
+  {
+   "id": "sebastes_vulpes",
+   "catalogId": "F084",
+   "page": 111,
+   "ko": "누루시볼락",
+   "en": "Fox jacopever",
+   "sci": "Sebastes vulpes",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 43.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 암초 지역"
+  },
+  {
+   "id": "sebastes_zonatus",
+   "catalogId": "F085",
+   "page": 112,
+   "ko": "띠볼락",
+   "en": "Sebastes zonatus",
+   "sci": "Sebastes zonatus",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    170
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 37.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 암초 지역"
+  },
+  {
+   "id": "sebastiscus_albofasciatus",
+   "catalogId": "F086",
+   "page": 113,
+   "ko": "붉감펭",
+   "en": "Sebastiscus albofasciatus",
+   "sci": "Sebastiscus albofasciatus",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    30,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 25.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 암초 지역"
+  },
+  {
+   "id": "sebastiscus_marmoratus",
+   "catalogId": "F087",
+   "page": 114,
+   "ko": "쏨뱅이",
+   "en": "Marbled rockfish",
+   "sci": "Sebastiscus marmoratus",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 36.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 연안 암초"
+  },
+  {
+   "id": "sebastiscus_tertius",
+   "catalogId": "F088",
+   "page": 115,
+   "ko": "붉은쏨뱅이",
+   "en": "Sebastiscus tertius",
+   "sci": "Sebastiscus tertius",
+   "order": "Scorpaeniformes",
+   "family": "Sebastidae",
+   "familyKo": "볼락과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    100,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 37.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#5a4a44",
+    "#a8968a"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "볼락과 · 암초 · 저서성, 수심 100m 내외 암초"
+  },
+  {
+   "id": "pterois_lunulata",
+   "catalogId": "F089",
+   "page": 116,
+   "ko": "쏠배감펭",
+   "en": "Luna lionfish",
+   "sci": "Pterois lunulata",
+   "order": "Scorpaeniformes",
+   "family": "Scorpaenidae",
+   "familyKo": "양볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 35.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#a8463c",
+    "#e0a090"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "양볼락과 · 암초 · 얕은 암초·모래 연안, 동해는 남부"
+  },
+  {
+   "id": "scorpaena_neglecta",
+   "catalogId": "F090",
+   "page": 117,
+   "ko": "살살치",
+   "en": "Izu scorpion fish",
+   "sci": "Scorpaena neglecta",
+   "order": "Scorpaeniformes",
+   "family": "Scorpaenidae",
+   "familyKo": "양볼락과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    100,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 38.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#a8463c",
+    "#e0a090"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "양볼락과 · 저서(바닥) · 대륙붕·대륙사면 모래 진흙 바닥, 동해는 남부"
+  },
+  {
+   "id": "scorpaena_onaria",
+   "catalogId": "F091",
+   "page": 118,
+   "ko": "점감펭",
+   "en": "Western scorpionfish",
+   "sci": "Scorpaena onaria",
+   "order": "Scorpaeniformes",
+   "family": "Scorpaenidae",
+   "familyKo": "양볼락과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    200,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#a8463c",
+    "#e0a090"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "양볼락과 · 암초 · 수심 200m 내외 대륙붕·대륙사면 암반"
+  },
+  {
+   "id": "scorpaenopsis_cirrosa",
+   "catalogId": "F092",
+   "page": 119,
+   "ko": "쑥감펭",
+   "en": "Hairy stingfish",
+   "sci": "Scorpaenopsis cirrosa",
+   "order": "Scorpaeniformes",
+   "family": "Scorpaenidae",
+   "familyKo": "양볼락과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    4,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 21.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#a8463c",
+    "#e0a090"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "양볼락과 · 암초 · 연안 암초"
+  },
+  {
+   "id": "inimicus_japonicus",
+   "catalogId": "F093",
+   "page": 120,
+   "ko": "쑤기미",
+   "en": "Inimicus japonicus",
+   "sci": "Inimicus japonicus",
+   "order": "Scorpaeniformes",
+   "family": "Synanceiidae",
+   "familyKo": "쑤기미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 29.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "쑤기미과 · 저서(바닥) · 연안 모래·진흙 바닥(200m 미만)"
+  },
+  {
+   "id": "chelidonichthys_spinosus",
+   "catalogId": "F094",
+   "page": 121,
+   "ko": "성대",
+   "en": "Red gurnard",
+   "sci": "Chelidonichthys spinosus",
+   "order": "Scorpaeniformes",
+   "family": "Triglidae",
+   "familyKo": "성대과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south"
+   ],
+   "depth": [
+    100,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "성대과 · 저서(바닥) · 수심 100m 내외 모래·진흙 바닥"
+  },
+  {
+   "id": "lepidotrigla_microptera",
+   "catalogId": "F095",
+   "page": 122,
+   "ko": "달강어",
+   "en": "Redwing sea robin",
+   "sci": "Lepidotrigla microptera",
+   "order": "Scorpaeniformes",
+   "family": "Triglidae",
+   "familyKo": "성대과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    40,
+    340
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "성대과 · 저서(바닥) · 모래·진흙 바닥"
+  },
+  {
+   "id": "cociella_crocodilus",
+   "catalogId": "F096",
+   "page": 123,
+   "ko": "까지양태",
+   "en": "Crocodile flathead",
+   "sci": "Cociella crocodilus",
+   "order": "Scorpaeniformes",
+   "family": "Platycephalidae",
+   "familyKo": "양태과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "양태과 · 저서(바닥) · 연안 모래·진흙 바닥"
+  },
+  {
+   "id": "platycephalus_indicus",
+   "catalogId": "F097",
+   "page": 124,
+   "ko": "양태",
+   "en": "Bartail flathead",
+   "sci": "Platycephalus indicus",
+   "order": "Scorpaeniformes",
+   "family": "Platycephalidae",
+   "familyKo": "양태과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    20,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "양태과 · 저서(바닥) · 연안 모래·진흙 바닥"
+  },
+  {
+   "id": "hexagrammos_agrammus",
+   "catalogId": "F098",
+   "page": 125,
+   "ko": "노래미",
+   "en": "Spotty belly greenling",
+   "sci": "Hexagrammos agrammus",
+   "order": "Scorpaeniformes",
+   "family": "Hexagrammidae",
+   "familyKo": "쥐노래미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#7a6a3e",
+    "#d6c890"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "쥐노래미과 · 암초 · 연안 바위·해조류 많은 얕은 곳"
+  },
+  {
+   "id": "hexagrammos_otakii",
+   "catalogId": "F099",
+   "page": 126,
+   "ko": "쥐노래미",
+   "en": "Greenling",
+   "sci": "Hexagrammos otakii",
+   "order": "Scorpaeniformes",
+   "family": "Hexagrammidae",
+   "familyKo": "쥐노래미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east",
+    "west"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#7a6a3e",
+    "#d6c890"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "쥐노래미과 · 암초 · 얕은 연안 바위·해조류 지역, 산란장 수심 2~30m"
+  },
+  {
+   "id": "pleurogrammus_azonus",
+   "catalogId": "F100",
+   "page": 127,
+   "ko": "임연수어",
+   "en": "Arabesque greenling",
+   "sci": "Pleurogrammus azonus",
+   "order": "Scorpaeniformes",
+   "family": "Hexagrammidae",
+   "familyKo": "쥐노래미과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    20,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 62.0,
+   "school": false,
+   "body": "torpedo",
+   "colors": [
+    "#7a6a3e",
+    "#d6c890"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "쥐노래미과 · 암초 · 암초 지역"
+  },
+  {
+   "id": "alcichthys_elongatus",
+   "catalogId": "F101",
+   "page": 128,
+   "ko": "빨간횟대",
+   "en": "Elongated sculpin",
+   "sci": "Alcichthys elongatus",
+   "order": "Scorpaeniformes",
+   "family": "Cottidae",
+   "familyKo": "둑중개과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    50,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 44.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "둑중개과 · 암초 · 수심 50m 내외 암초, 여름엔 200m 이상 깊은 곳으로 이동"
+  },
+  {
+   "id": "gymnocanthus_herzensteini",
+   "catalogId": "F102",
+   "page": 129,
+   "ko": "대구횟대",
+   "en": "Black Edged Sculpin",
+   "sci": "Gymnocanthus herzensteini",
+   "order": "Scorpaeniformes",
+   "family": "Cottidae",
+   "familyKo": "둑중개과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    50,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 42.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "둑중개과 · 암초 · 모래와 바위 지역"
+  },
+  {
+   "id": "gymnocanthus_intermedius",
+   "catalogId": "F103",
+   "page": 130,
+   "ko": "가시횟대",
+   "en": "Gymnocanthus intermedius",
+   "sci": "Gymnocanthus intermedius",
+   "order": "Scorpaeniformes",
+   "family": "Cottidae",
+   "familyKo": "둑중개과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 28.6,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "둑중개과 · 암초 · 암초 지역"
+  },
+  {
+   "id": "myoxocephalus_polyacanthocephalus",
+   "catalogId": "F104",
+   "page": 131,
+   "ko": "살꺽정이",
+   "en": "Great Sculpin",
+   "sci": "Myoxocephalus polyacanthocephalus",
+   "order": "Scorpaeniformes",
+   "family": "Cottidae",
+   "familyKo": "둑중개과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    240,
+    240
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 80.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "둑중개과 · 암초 · 수심 240m 내외 바위·모랫바닥"
+  },
+  {
+   "id": "myoxocephalus_stelleri",
+   "catalogId": "F105",
+   "page": 132,
+   "ko": "개구리꺽정이",
+   "en": "Myoxocephalus stelleri",
+   "sci": "Myoxocephalus stelleri",
+   "order": "Scorpaeniformes",
+   "family": "Cottidae",
+   "familyKo": "둑중개과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 62.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "둑중개과 · 암초 · 연안 해조류 있는 암초"
+  },
+  {
+   "id": "blepsias_cirrhosus",
+   "catalogId": "F106",
+   "page": 133,
+   "ko": "날개횟대",
+   "en": "Little dragon sculpin",
+   "sci": "Blepsias cirrhosus",
+   "order": "Scorpaeniformes",
+   "family": "Hemitripteridae",
+   "familyKo": "삼세기과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 20.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "삼세기과 · 암초 · 연안 해조류 있는 암초"
+  },
+  {
+   "id": "hemitripterus_villosus",
+   "catalogId": "F107",
+   "page": 134,
+   "ko": "삼세기",
+   "en": "Shaggy sea raven",
+   "sci": "Hemitripterus villosus",
+   "order": "Scorpaeniformes",
+   "family": "Hemitripteridae",
+   "familyKo": "삼세기과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    550
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 35.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "삼세기과 · 암초 · 바위 많은 곳"
+  },
+  {
+   "id": "dasycottus_setiger",
+   "catalogId": "F108",
+   "page": 135,
+   "ko": "고무꺽정이",
+   "en": "Spinyhead sculpin",
+   "sci": "Dasycottus setiger",
+   "order": "Scorpaeniformes",
+   "family": "Psychrolutidae",
+   "familyKo": "물수배기과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    15,
+    850
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 73.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "물수배기과 · 저서(바닥) · 냉수성, 바닥"
+  },
+  {
+   "id": "malacocottus_gibber",
+   "catalogId": "F109",
+   "page": 136,
+   "ko": "주먹물수배기",
+   "en": "Malacocottus gibber",
+   "sci": "Malacocottus gibber",
+   "order": "Scorpaeniformes",
+   "family": "Psychrolutidae",
+   "familyKo": "물수배기과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    250,
+    1200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "물수배기과 · 중층·기타 · 서식수온 0.1~2.6℃"
+  },
+  {
+   "id": "aptocyclus_ventricosus",
+   "catalogId": "F110",
+   "page": 137,
+   "ko": "뚝지",
+   "en": "Smooth lumpsucker",
+   "sci": "Aptocyclus ventricosus",
+   "order": "Scorpaeniformes",
+   "family": "Cyclopteridae",
+   "familyKo": "도치과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    0,
+    940
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "도치과 · 암초 · 한류성, 주로 400~800m, 산란기 수심 10m 이내 암반"
+  },
+  {
+   "id": "liparis_agassizii",
+   "catalogId": "F111",
+   "page": 138,
+   "ko": "아가씨물메기",
+   "en": "Agassiz",
+   "sci": "Liparis agassizii",
+   "order": "Scorpaeniformes",
+   "family": "Liparidae",
+   "familyKo": "꼼치과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 44.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "꼼치과 · 중층·기타"
+  },
+  {
+   "id": "liparis_ochotensis",
+   "catalogId": "F112",
+   "page": 139,
+   "ko": "미거지",
+   "en": "Okhotsk snailfish",
+   "sci": "Liparis ochotensis",
+   "order": "Scorpaeniformes",
+   "family": "Liparidae",
+   "familyKo": "꼼치과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    0,
+    761
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 82.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "꼼치과 · 중층·기타 · 주로 50~200m"
+  },
+  {
+   "id": "liparis_tanakae",
+   "catalogId": "F113",
+   "page": 140,
+   "ko": "꼼치",
+   "en": "Liparis tanakae",
+   "sci": "Liparis tanakae",
+   "order": "Scorpaeniformes",
+   "family": "Liparidae",
+   "familyKo": "꼼치과",
+   "habitats": [
+    "south",
+    "east",
+    "west"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    50,
+    121
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 56.3,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#6a4a40",
+    "#b99684"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "꼼치과 · 저서(바닥) · 진흙 바닥"
+  },
+  {
+   "id": "lateolabrax_japonicus",
+   "catalogId": "F114",
+   "page": 141,
+   "ko": "농어",
+   "en": "Tempearte sea bass",
+   "sci": "Lateolabrax japonicus",
+   "order": "Perciformes",
+   "family": "Lateolabracidae",
+   "familyKo": "농어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 102.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "농어과 · 중층·기타 · 주로 연안(주로 남해·서해), 서식수온 17~27℃"
+  },
+  {
+   "id": "lateolabrax_maculatus",
+   "catalogId": "F115",
+   "page": 142,
+   "ko": "점농어",
+   "en": "Spotted sea bass",
+   "sci": "Lateolabrax maculatus",
+   "order": "Perciformes",
+   "family": "Lateolabracidae",
+   "familyKo": "농어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "농어과 · 중층·기타 · 주로 연안(주로 남해·서해), 여름엔 기수·담수로 거슬러 오름"
+  },
+  {
+   "id": "doederleinia_berycoides",
+   "catalogId": "F116",
+   "page": 143,
+   "ko": "눈볼대",
+   "en": "Black throat sea perch",
+   "sci": "Doederleinia berycoides",
+   "order": "Perciformes",
+   "family": "Acropomatidae",
+   "familyKo": "반딧불게르치과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    100,
+    600
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "반딧불게르치과 · 중층·기타"
+  },
+  {
+   "id": "stereolepis_doederleini",
+   "catalogId": "F117",
+   "page": 144,
+   "ko": "돗돔",
+   "en": "Striped jewfish",
+   "sci": "Stereolepis doederleini",
+   "order": "Perciformes",
+   "family": "Polyprionidae",
+   "familyKo": "",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    400,
+    600
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 200.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "암초 · 암반 지대"
+  },
+  {
+   "id": "caprodon_schlegelii",
+   "catalogId": "F118",
+   "page": 145,
+   "ko": "붉벤자리",
+   "en": "Caprodon schlegelii",
+   "sci": "Caprodon schlegelii",
+   "order": "Perciformes",
+   "family": "Serranidae",
+   "familyKo": "바리과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 35.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#7a5a3e",
+    "#cdb596"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "바리과 · 암초 · 도감에 수심 기재 없음(암초성)"
+  },
+  {
+   "id": "epinephelus_akaara",
+   "catalogId": "F119",
+   "page": 146,
+   "ko": "붉바리",
+   "en": "Epinephelus akaara",
+   "sci": "Epinephelus akaara",
+   "order": "Perciformes",
+   "family": "Serranidae",
+   "familyKo": "바리과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [
+    "south"
+   ],
+   "depth": [
+    1,
+    55
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 58.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#7a5a3e",
+    "#cdb596"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "바리과 · 암초 · 바위 구멍·바위틈"
+  },
+  {
+   "id": "epinephelus_awoara",
+   "catalogId": "F120",
+   "page": 147,
+   "ko": "도도바리",
+   "en": "Yellow grouper",
+   "sci": "Epinephelus awoara",
+   "order": "Perciformes",
+   "family": "Serranidae",
+   "familyKo": "바리과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    10,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 60.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#7a5a3e",
+    "#cdb596"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "바리과 · 암초 · 대륙붕 암반 또는 모래·진흙 바닥"
+  },
+  {
+   "id": "epinephelus_bruneus",
+   "catalogId": "F121",
+   "page": 148,
+   "ko": "자바리",
+   "en": "Longtooth grouper",
+   "sci": "Epinephelus bruneus",
+   "order": "Perciformes",
+   "family": "Serranidae",
+   "familyKo": "바리과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 136.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#7a5a3e",
+    "#cdb596"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "바리과 · 암초 · 바위 발달한 곳 또는 진흙, 제주에서 다금바리로 부름"
+  },
+  {
+   "id": "hyporthodus_septemfasciatus",
+   "catalogId": "F122",
+   "page": 149,
+   "ko": "능성어",
+   "en": "Convict grouper",
+   "sci": "Hyporthodus septemfasciatus",
+   "order": "Perciformes",
+   "family": "Serranidae",
+   "familyKo": "바리과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    20,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 155.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#7a5a3e",
+    "#cdb596"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "바리과 · 중층·기타"
+  },
+  {
+   "id": "niphon_spinosus",
+   "catalogId": "F123",
+   "page": 150,
+   "ko": "다금바리",
+   "en": "Sawedged perch",
+   "sci": "Niphon spinosus",
+   "order": "Perciformes",
+   "family": "Serranidae",
+   "familyKo": "바리과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    100,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#7a5a3e",
+    "#cdb596"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "바리과 · 암초 · 대륙붕, 패각·모래 섞인 암초 지대"
+  },
+  {
+   "id": "callanthias_japonicus",
+   "catalogId": "F124",
+   "page": 151,
+   "ko": "노랑벤자리",
+   "en": "Yellowtail red bass",
+   "sci": "Callanthias japonicus",
+   "order": "Perciformes",
+   "family": "Callanthiidae",
+   "familyKo": "",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    70,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 23.3,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "암초 · 모래 자갈 바닥·암반"
+  },
+  {
+   "id": "banjos_banjos",
+   "catalogId": "F125",
+   "page": 152,
+   "ko": "독돔",
+   "en": "Banjos banjos",
+   "sci": "Banjos banjos",
+   "order": "Perciformes",
+   "family": "Banjosidae",
+   "familyKo": "독돔과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    400
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 20.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "독돔과 · 저서(바닥) · 모래·진흙 바닥, 도감 표기 '우리나라 남부'"
+  },
+  {
+   "id": "cookeolus_japonicus",
+   "catalogId": "F126",
+   "page": 153,
+   "ko": "뿔돔",
+   "en": "Longfinned bullseye",
+   "sci": "Cookeolus japonicus",
+   "order": "Perciformes",
+   "family": "Priacanthidae",
+   "familyKo": "뿔돔과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    165,
+    260
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "뿔돔과 · 암초 · 해면·연산호 자라는 곳, 동해는 남부"
+  },
+  {
+   "id": "priacanthus_macracanthus",
+   "catalogId": "F127",
+   "page": 154,
+   "ko": "홍치",
+   "en": "Red bigeye",
+   "sci": "Priacanthus macracanthus",
+   "order": "Perciformes",
+   "family": "Priacanthidae",
+   "familyKo": "뿔돔과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    400
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "뿔돔과 · 중층·기타"
+  },
+  {
+   "id": "sillago_japonica",
+   "catalogId": "F128",
+   "page": 155,
+   "ko": "청보리멸",
+   "en": "Sillago japonica",
+   "sci": "Sillago japonica",
+   "order": "Perciformes",
+   "family": "Sillaginidae",
+   "familyKo": "보리멸과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "보리멸과 · 저서(바닥) · 얕은 모래바닥"
+  },
+  {
+   "id": "branchiostegus_albus",
+   "catalogId": "F129",
+   "page": 156,
+   "ko": "옥두어",
+   "en": "White horsehead",
+   "sci": "Branchiostegus albus",
+   "order": "Perciformes",
+   "family": "Malacanthidae",
+   "familyKo": "옥돔과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    30,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 45.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#d0705e",
+    "#f4d3c4"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "옥돔과 · 저서(바닥) · 모래·진흙 바닥 주변, 동해는 남부"
+  },
+  {
+   "id": "branchiostegus_auratus",
+   "catalogId": "F130",
+   "page": 157,
+   "ko": "황옥돔",
+   "en": "Yellow horsehead",
+   "sci": "Branchiostegus auratus",
+   "order": "Perciformes",
+   "family": "Malacanthidae",
+   "familyKo": "옥돔과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    30,
+    300
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#d0705e",
+    "#f4d3c4"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "옥돔과 · 저서(바닥) · 모래·진흙 바닥 주변"
+  },
+  {
+   "id": "branchiostegus_japonicus",
+   "catalogId": "F131",
+   "page": 158,
+   "ko": "옥돔",
+   "en": "Red tilefish",
+   "sci": "Branchiostegus japonicus",
+   "order": "Perciformes",
+   "family": "Malacanthidae",
+   "familyKo": "옥돔과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    30,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 46.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#d0705e",
+    "#f4d3c4"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "옥돔과 · 저서(바닥) · 모래·진흙 바닥 주변"
+  },
+  {
+   "id": "scombrops_boops",
+   "catalogId": "F132",
+   "page": 159,
+   "ko": "게르치",
+   "en": "Scombrops boops",
+   "sci": "Scombrops boops",
+   "order": "Perciformes",
+   "family": "Scombropidae",
+   "familyKo": "게르치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    200,
+    700
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 150.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "게르치과 · 암초 · 유어는 연안 표층, 성어는 깊은 모래바닥·암초, 도감 표기 '우리나라 연안'"
+  },
+  {
+   "id": "coryphaena_hippurus",
+   "catalogId": "F133",
+   "page": 160,
+   "ko": "만새기",
+   "en": "Coryphaena hippurus",
+   "sci": "Coryphaena hippurus",
+   "order": "Perciformes",
+   "family": "Coryphaenidae",
+   "familyKo": "만새기과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 210.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "만새기과 · 표층·회유 · 난류성, 표층~중층"
+  },
+  {
+   "id": "rachycentron_canadum",
+   "catalogId": "F134",
+   "page": 161,
+   "ko": "날쌔기",
+   "en": "Cobia",
+   "sci": "Rachycentron canadum",
+   "order": "Perciformes",
+   "family": "Rachycentridae",
+   "familyKo": "날쌔기과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    1200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "날쌔기과 · 암초 · 연안~1,200m(암반·진흙·모래·자갈·산호초), 서식수온 17~32℃"
+  },
+  {
+   "id": "alectis_ciliaris",
+   "catalogId": "F135",
+   "page": 162,
+   "ko": "실전갱이",
+   "en": "African pompano",
+   "sci": "Alectis ciliaris",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    60,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 150.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "전갱이과 · 표층·회유 · 유어기엔 표층 부근"
+  },
+  {
+   "id": "kaiwarinus_equula",
+   "catalogId": "F136",
+   "page": 163,
+   "ko": "갈전갱이",
+   "en": "Whitefin trevally",
+   "sci": "Kaiwarinus equula",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    60,
+    226
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 저서(바닥) · 대륙붕과 대륙사면"
+  },
+  {
+   "id": "decapterus_maruadsi",
+   "catalogId": "F137",
+   "page": 164,
+   "ko": "가라지",
+   "en": "Decapterus maruadsi",
+   "sci": "Decapterus maruadsi",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 중층·기타 · 도감에 서식 수심 기재 없음(산란장 수심 10~30m)"
+  },
+  {
+   "id": "parastromateus_niger",
+   "catalogId": "F138",
+   "page": 165,
+   "ko": "병치매가리",
+   "en": "Black pomfret",
+   "sci": "Parastromateus niger",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    15,
+    105
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 75.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 중층·기타 · 주로 15~40m"
+  },
+  {
+   "id": "pseudocaranx_dentex",
+   "catalogId": "F139",
+   "page": 166,
+   "ko": "흑점줄전갱이",
+   "en": "White trevally",
+   "sci": "Pseudocaranx dentex",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    10,
+    238
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 122.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 중층·기타 · 주로 10~25m, 내만과 연안"
+  },
+  {
+   "id": "seriola_lalandi",
+   "catalogId": "F140",
+   "page": 167,
+   "ko": "부시리",
+   "en": "Yellowtail amberjack",
+   "sci": "Seriola lalandi",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    3,
+    825
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 250.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 중층·기타 · 서식수온 18~24℃, 서해는 남부"
+  },
+  {
+   "id": "seriola_dumerili",
+   "catalogId": "F141",
+   "page": 168,
+   "ko": "잿방어",
+   "en": "Greater amberjack",
+   "sci": "Seriola dumerili",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    1,
+    385
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 190.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 중층·기타 · 주로 18~72m"
+  },
+  {
+   "id": "seriola_quinqueradiata",
+   "catalogId": "F142",
+   "page": 169,
+   "ko": "방어",
+   "en": "Yellowtail",
+   "sci": "Seriola quinqueradiata",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south",
+    "east",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east"
+   ],
+   "depth": [
+    40,
+    120
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 150.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 중층·기타 · 서식수온 10~30℃"
+  },
+  {
+   "id": "trachurus_japonicus",
+   "catalogId": "F143",
+   "page": 170,
+   "ko": "전갱이",
+   "en": "Jack mackerel",
+   "sci": "Trachurus japonicus",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "depth": [
+    10,
+    275
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 중층·기타 · 서식수온 10~25℃"
+  },
+  {
+   "id": "uraspis_helvola",
+   "catalogId": "F144",
+   "page": 171,
+   "ko": "민전갱이",
+   "en": "Whitemouth jack",
+   "sci": "Uraspis helvola",
+   "order": "Perciformes",
+   "family": "Carangidae",
+   "familyKo": "전갱이과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 58.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#56788a",
+    "#dde7ea"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "전갱이과 · 저서(바닥) · 대륙붕 가장자리"
+  },
+  {
+   "id": "nuchequula_nuchalis",
+   "catalogId": "F145",
+   "page": 172,
+   "ko": "주둥치",
+   "en": "Nuchequula nuchalis",
+   "sci": "Nuchequula nuchalis",
+   "order": "Perciformes",
+   "family": "Leiognathidae",
+   "familyKo": "주둥치과",
+   "habitats": [
+    "south",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 25.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "주둥치과 · 표층·회유 · 얕은 연안·기수역, 서해는 남부"
+  },
+  {
+   "id": "lobotes_surinamensis",
+   "catalogId": "F146",
+   "page": 173,
+   "ko": "백미돔",
+   "en": "Tripletail",
+   "sci": "Lobotes surinamensis",
+   "order": "Perciformes",
+   "family": "Lobotidae",
+   "familyKo": "백미돔과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 110.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "백미돔과 · 표층·회유 · 유어는 모자반·부유물 아래, 성어는 얕은 연안·내만"
+  },
+  {
+   "id": "hapalogenys_analis",
+   "catalogId": "F147",
+   "page": 174,
+   "ko": "군평선이",
+   "en": "Belted beard grunt",
+   "sci": "Hapalogenys analis",
+   "order": "Perciformes",
+   "family": "Haemulidae",
+   "familyKo": "하스돔과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 20.1,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#6b7480",
+    "#d6dbe0"
+   ],
+   "pattern": "stripe",
+   "speed": 0.9,
+   "notes": "하스돔과 · 저서(바닥) · 모래·진흙 바닥(어릴 때 20~50m)"
+  },
+  {
+   "id": "hapalogenys_nigripinnis",
+   "catalogId": "F148",
+   "page": 175,
+   "ko": "동갈돗돔",
+   "en": "Short barbeled grunter",
+   "sci": "Hapalogenys nigripinnis",
+   "order": "Perciformes",
+   "family": "Haemulidae",
+   "familyKo": "하스돔과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    30,
+    90
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#6b7480",
+    "#d6dbe0"
+   ],
+   "pattern": "stripe",
+   "speed": 0.9,
+   "notes": "하스돔과 · 저서(바닥) · 진흙·모랫바닥, 민물 내려오는 얕은 연안"
+  },
+  {
+   "id": "parapristipoma_trilineatum",
+   "catalogId": "F149",
+   "page": 176,
+   "ko": "벤자리",
+   "en": "Chicken grunt",
+   "sci": "Parapristipoma trilineatum",
+   "order": "Perciformes",
+   "family": "Haemulidae",
+   "familyKo": "하스돔과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    10,
+    100
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#6b7480",
+    "#d6dbe0"
+   ],
+   "pattern": "stripe",
+   "speed": 0.9,
+   "notes": "하스돔과 · 중층·기타 · 쿠로시오 영향 받는 연안 깊은 곳·해조류 많은 곳, 도감 표기 '남부 해역'"
+  },
+  {
+   "id": "plectorhinchus_cinctus",
+   "catalogId": "F150",
+   "page": 177,
+   "ko": "어름돔",
+   "en": "Crescent sweetlips",
+   "sci": "Plectorhinchus cinctus",
+   "order": "Perciformes",
+   "family": "Haemulidae",
+   "familyKo": "하스돔과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 60.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#6b7480",
+    "#d6dbe0"
+   ],
+   "pattern": "stripe",
+   "speed": 0.6,
+   "notes": "하스돔과 · 암초 · 연안 암초 지대"
+  },
+  {
+   "id": "nemipterus_virgatus",
+   "catalogId": "F151",
+   "page": 178,
+   "ko": "실꼬리돔",
+   "en": "Golden threadfin bream",
+   "sci": "Nemipterus virgatus",
+   "order": "Perciformes",
+   "family": "Nemipteridae",
+   "familyKo": "실꼬리돔과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    1,
+    220
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 35.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "실꼬리돔과 · 중층·기타 · 주로 18~33m"
+  },
+  {
+   "id": "lethrinus_genivittatus",
+   "catalogId": "F152",
+   "page": 179,
+   "ko": "줄갈돔",
+   "en": "Lethrinus genivittatus",
+   "sci": "Lethrinus genivittatus",
+   "order": "Perciformes",
+   "family": "Lethrinidae",
+   "familyKo": "갈돔과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 25.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#8a8f7a",
+    "#e0dcc8"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "갈돔과 · 중층·기타 · 도감에 수심 기재 없음, 수온 상승으로 출현 증가 예상, 동해는 남부"
+  },
+  {
+   "id": "lethrinus_haematopterus",
+   "catalogId": "F153",
+   "page": 180,
+   "ko": "구갈돔",
+   "en": "Chinese emperor",
+   "sci": "Lethrinus haematopterus",
+   "order": "Perciformes",
+   "family": "Lethrinidae",
+   "familyKo": "갈돔과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 45.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#8a8f7a",
+    "#e0dcc8"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "갈돔과 · 중층·기타 · 도감에 수심 기재 없음, 수온 상승으로 출현 증가 예상, 동해는 남부"
+  },
+  {
+   "id": "lethrinus_nebulosus",
+   "catalogId": "F154",
+   "page": 181,
+   "ko": "갈돔",
+   "en": "Spangled emperor",
+   "sci": "Lethrinus nebulosus",
+   "order": "Perciformes",
+   "family": "Lethrinidae",
+   "familyKo": "갈돔과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    10,
+    75
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 87.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#8a8f7a",
+    "#e0dcc8"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "갈돔과 · 암초 · 연안 바위 주변"
+  },
+  {
+   "id": "acanthopagrus_schlegelii",
+   "catalogId": "F155",
+   "page": 182,
+   "ko": "감성돔",
+   "en": "Black seabream",
+   "sci": "Acanthopagrus schlegelii",
+   "order": "Perciformes",
+   "family": "Sparidae",
+   "familyKo": "도미과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "south"
+   ],
+   "depth": [
+    18,
+    195
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#c9616b",
+    "#f3cdc9"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "도미과 · 암초 · 산호·모래질·암초 지대"
+  },
+  {
+   "id": "dentex_hypselosomus",
+   "catalogId": "F156",
+   "page": 183,
+   "ko": "황돔",
+   "en": "Yellowback seabream",
+   "sci": "Dentex hypselosomus",
+   "order": "Perciformes",
+   "family": "Sparidae",
+   "familyKo": "도미과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    50,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30.8,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#c9616b",
+    "#f3cdc9"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "도미과 · 저서(바닥) · 대륙붕 가장자리, 도감 표기 '남부 해역'"
+  },
+  {
+   "id": "evynnis_tumifrons",
+   "catalogId": "F157",
+   "page": 184,
+   "ko": "붉돔",
+   "en": "Evynnis tumifrons",
+   "sci": "Evynnis tumifrons",
+   "order": "Perciformes",
+   "family": "Sparidae",
+   "familyKo": "도미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    30,
+    346
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 35.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#c9616b",
+    "#f3cdc9"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "도미과 · 암초 · 유어는 10m 정도 얕은 곳, 성어는 암초 지역"
+  },
+  {
+   "id": "pagrus_major",
+   "catalogId": "F158",
+   "page": 185,
+   "ko": "참돔",
+   "en": "Red seabream",
+   "sci": "Pagrus major",
+   "order": "Perciformes",
+   "family": "Sparidae",
+   "familyKo": "도미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    10,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#c9616b",
+    "#f3cdc9"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "도미과 · 중층·기타 · 서식수온 10~25℃"
+  },
+  {
+   "id": "collichthys_lucidus",
+   "catalogId": "F159",
+   "page": 186,
+   "ko": "황강달이",
+   "en": "Spinyhead croaker",
+   "sci": "Collichthys lucidus",
+   "order": "Perciformes",
+   "family": "Sciaenidae",
+   "familyKo": "민어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    90
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 19.8,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#a89a5a",
+    "#f2d65c"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥"
+  },
+  {
+   "id": "collichthys_niveatus",
+   "catalogId": "F160",
+   "page": 187,
+   "ko": "눈강달이",
+   "en": "Bighead croaker",
+   "sci": "Collichthys niveatus",
+   "order": "Perciformes",
+   "family": "Sciaenidae",
+   "familyKo": "민어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    80
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 15.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#a89a5a",
+    "#f2d65c"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥"
+  },
+  {
+   "id": "larimichthys_crocea",
+   "catalogId": "F161",
+   "page": 188,
+   "ko": "부세",
+   "en": "Large yellow croaker",
+   "sci": "Larimichthys crocea",
+   "order": "Perciformes",
+   "family": "Sciaenidae",
+   "familyKo": "민어과",
+   "habitats": [
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    120
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 80.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#a89a5a",
+    "#f2d65c"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "민어과 · 중층·기타 · 연안과 강어귀"
+  },
+  {
+   "id": "larimichthys_polyactis",
+   "catalogId": "F162",
+   "page": 189,
+   "ko": "참조기",
+   "en": "Yellow croaker",
+   "sci": "Larimichthys polyactis",
+   "order": "Perciformes",
+   "family": "Sciaenidae",
+   "familyKo": "민어과",
+   "habitats": [
+    "south",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    40,
+    160
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#a89a5a",
+    "#f2d65c"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "민어과 · 중층·기타 · 도감에 수심 기재 없음(일반 자료 기준), 겨울 제주 서남부 월동 후 서해로 북상"
+  },
+  {
+   "id": "miichthys_miiuy",
+   "catalogId": "F163",
+   "page": 190,
+   "ko": "민어",
+   "en": "Miichthys miiuy",
+   "sci": "Miichthys miiuy",
+   "order": "Perciformes",
+   "family": "Sciaenidae",
+   "familyKo": "민어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    15,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#a89a5a",
+    "#f2d65c"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "민어과 · 저서(바닥) · 진흙, 모래·진흙 바닥"
+  },
+  {
+   "id": "nibea_albiflora",
+   "catalogId": "F164",
+   "page": 191,
+   "ko": "수조기",
+   "en": "Yellow drum",
+   "sci": "Nibea albiflora",
+   "order": "Perciformes",
+   "family": "Sciaenidae",
+   "familyKo": "민어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    20,
+    80
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 43.5,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#a89a5a",
+    "#f2d65c"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "민어과 · 저서(바닥) · 진흙·모래 저층부"
+  },
+  {
+   "id": "pennahia_argentata",
+   "catalogId": "F165",
+   "page": 192,
+   "ko": "보구치",
+   "en": "Pennahia argentata",
+   "sci": "Pennahia argentata",
+   "order": "Perciformes",
+   "family": "Sciaenidae",
+   "familyKo": "민어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    20,
+    140
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#a89a5a",
+    "#f2d65c"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥 저층부, 동해는 드묾"
+  },
+  {
+   "id": "parupeneus_chrysopleuron",
+   "catalogId": "F166",
+   "page": 193,
+   "ko": "주황촉수",
+   "en": "Yellow-striped goatfish",
+   "sci": "Parupeneus chrysopleuron",
+   "order": "Perciformes",
+   "family": "Mullidae",
+   "familyKo": "촉수과",
+   "habitats": [
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 55.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "촉수과 · 암초 · 유어 10m 모랫바닥, 성어 바위 지역"
+  },
+  {
+   "id": "parupeneus_ciliatus",
+   "catalogId": "F167",
+   "page": 194,
+   "ko": "금줄촉수",
+   "en": "Blacksaddle goatfish",
+   "sci": "Parupeneus ciliatus",
+   "order": "Perciformes",
+   "family": "Mullidae",
+   "familyKo": "촉수과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    2,
+    91
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 38.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "촉수과 · 중층·기타 · 주로 2~40m"
+  },
+  {
+   "id": "girella_leonina",
+   "catalogId": "F168",
+   "page": 195,
+   "ko": "긴꼬리벵에돔",
+   "en": "Girella leonina",
+   "sci": "Girella leonina",
+   "order": "Perciformes",
+   "family": "Kyphosidae",
+   "familyKo": "황줄깜정이과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 46.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "황줄깜정이과 · 암초 · 대마난류 영향권 앞바다 암초 지대"
+  },
+  {
+   "id": "girella_punctata",
+   "catalogId": "F169",
+   "page": 196,
+   "ko": "벵에돔",
+   "en": "Large scale blackfish",
+   "sci": "Girella punctata",
+   "order": "Perciformes",
+   "family": "Kyphosidae",
+   "familyKo": "황줄깜정이과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "황줄깜정이과 · 암초 · 유어는 조수웅덩이·얕은 암초, 성어는 약간 깊은 암초·해조류 무성한 곳"
+  },
+  {
+   "id": "microcanthus_strigatus",
+   "catalogId": "F170",
+   "page": 197,
+   "ko": "범돔",
+   "en": "Stripey",
+   "sci": "Microcanthus strigatus",
+   "order": "Perciformes",
+   "family": "Kyphosidae",
+   "familyKo": "황줄깜정이과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "황줄깜정이과 · 암초 · 도감에 수심 기재 없음(연안 암초성)"
+  },
+  {
+   "id": "histiopterus_typus",
+   "catalogId": "F171",
+   "page": 198,
+   "ko": "황줄돔",
+   "en": "Histiopterus typus",
+   "sci": "Histiopterus typus",
+   "order": "Perciformes",
+   "family": "Pentacerotidae",
+   "familyKo": "황줄돔과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    40,
+    421
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 42.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "황줄돔과 · 암초 · 암초 주변"
+  },
+  {
+   "id": "oplegnathus_fasciatus",
+   "catalogId": "F172",
+   "page": 199,
+   "ko": "돌돔",
+   "en": "Barred knifejaw",
+   "sci": "Oplegnathus fasciatus",
+   "order": "Perciformes",
+   "family": "Oplegnathidae",
+   "familyKo": "돌돔과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 80.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#2c2c2c",
+    "#e9e4d6"
+   ],
+   "pattern": "bars",
+   "speed": 0.6,
+   "notes": "돌돔과 · 암초 · 주로 연안 암초 지대"
+  },
+  {
+   "id": "oplegnathus_punctatus",
+   "catalogId": "F173",
+   "page": 200,
+   "ko": "강담돔",
+   "en": "Spotted knifejaw",
+   "sci": "Oplegnathus punctatus",
+   "order": "Perciformes",
+   "family": "Oplegnathidae",
+   "familyKo": "돌돔과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 86.0,
+   "school": false,
+   "body": "deep",
+   "colors": [
+    "#2c2c2c",
+    "#e9e4d6"
+   ],
+   "pattern": "bars",
+   "speed": 0.6,
+   "notes": "돌돔과 · 암초 · 치어는 유조 아래, 성어는 연안 수심 10m 전후 암초, 중부 이남"
+  },
+  {
+   "id": "goniistius_quadricornis",
+   "catalogId": "F174",
+   "page": 201,
+   "ko": "여덟동가리",
+   "en": "Black barred morwong",
+   "sci": "Goniistius quadricornis",
+   "order": "Perciformes",
+   "family": "Latridae",
+   "familyKo": "다동가리과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "다동가리과 · 암초 · 연안 얕은 암반"
+  },
+  {
+   "id": "goniistius_zonatus",
+   "catalogId": "F175",
+   "page": 202,
+   "ko": "아홉동가리",
+   "en": "Goniistius zonatus",
+   "sci": "Goniistius zonatus",
+   "order": "Perciformes",
+   "family": "Latridae",
+   "familyKo": "다동가리과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 45.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "다동가리과 · 암초 · 연안 얕은 암반, 동해는 울릉도"
+  },
+  {
+   "id": "ditrema_temminckii",
+   "catalogId": "F176",
+   "page": 203,
+   "ko": "망상어",
+   "en": "Temminck",
+   "sci": "Ditrema temminckii",
+   "order": "Perciformes",
+   "family": "Embiotocidae",
+   "familyKo": "망상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 24.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "망상어과 · 암초 · 암반·모래·잘피밭 등 다양한 저질"
+  },
+  {
+   "id": "neoditrema_ransonnetii",
+   "catalogId": "F177",
+   "page": 204,
+   "ko": "인상어",
+   "en": "Surfperch",
+   "sci": "Neoditrema ransonnetii",
+   "order": "Perciformes",
+   "family": "Embiotocidae",
+   "familyKo": "망상어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 13.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "망상어과 · 표층·회유 · 표층~얕은 수심, 무리 생활"
+  },
+  {
+   "id": "chromis_notata",
+   "catalogId": "F178",
+   "page": 205,
+   "ko": "자리돔",
+   "en": "Pearl-spot chromis",
+   "sci": "Chromis notata",
+   "order": "Perciformes",
+   "family": "Pomacentridae",
+   "familyKo": "자리돔과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    2,
+    30
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 17.0,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#4f5f6e",
+    "#c8d4dc"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "자리돔과 · 암초 · 연안 암초역·산호초"
+  },
+  {
+   "id": "choerodon_azurio",
+   "catalogId": "F179",
+   "page": 206,
+   "ko": "호박돔",
+   "en": "Scar breast tuskfish",
+   "sci": "Choerodon azurio",
+   "order": "Perciformes",
+   "family": "Labridae",
+   "familyKo": "놀래기과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#3f8f7a",
+    "#e5a05a"
+   ],
+   "pattern": "stripe",
+   "speed": 0.6,
+   "notes": "놀래기과 · 암초 · 따뜻한 연안 바위 많은 지역, 동해는 울릉도"
+  },
+  {
+   "id": "halichoeres_tenuispinis",
+   "catalogId": "F180",
+   "page": 207,
+   "ko": "놀래기",
+   "en": "Halichoeres tenuispinis",
+   "sci": "Halichoeres tenuispinis",
+   "order": "Perciformes",
+   "family": "Labridae",
+   "familyKo": "놀래기과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 13.6,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#3f8f7a",
+    "#e5a05a"
+   ],
+   "pattern": "stripe",
+   "speed": 0.6,
+   "notes": "놀래기과 · 암초 · 연안 해조류·바위 많은 지역, 동해는 울릉도"
+  },
+  {
+   "id": "parajulis_poecilepterus",
+   "catalogId": "F181",
+   "page": 208,
+   "ko": "용치놀래기",
+   "en": "Multicolorfin rainbowfish",
+   "sci": "Parajulis poecilepterus",
+   "order": "Perciformes",
+   "family": "Labridae",
+   "familyKo": "놀래기과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 34.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#3f8f7a",
+    "#e5a05a"
+   ],
+   "pattern": "stripe",
+   "speed": 0.6,
+   "notes": "놀래기과 · 암초 · 연안 모래·자갈·암초"
+  },
+  {
+   "id": "pseudolabrus_eoethinus",
+   "catalogId": "F182",
+   "page": 209,
+   "ko": "무점황놀래기",
+   "en": "Pseudolabrus eoethinus",
+   "sci": "Pseudolabrus eoethinus",
+   "order": "Perciformes",
+   "family": "Labridae",
+   "familyKo": "놀래기과",
+   "habitats": [
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 20.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#3f8f7a",
+    "#e5a05a"
+   ],
+   "pattern": "stripe",
+   "speed": 0.6,
+   "notes": "놀래기과 · 암초 · 연안 해조류·바위 많은 지역"
+  },
+  {
+   "id": "pseudolabrus_sieboldi",
+   "catalogId": "F183",
+   "page": 210,
+   "ko": "황놀래기",
+   "en": "Bambooleaf wrasse",
+   "sci": "Pseudolabrus sieboldi",
+   "order": "Perciformes",
+   "family": "Labridae",
+   "familyKo": "놀래기과",
+   "habitats": [
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 13.4,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#3f8f7a",
+    "#e5a05a"
+   ],
+   "pattern": "stripe",
+   "speed": 0.6,
+   "notes": "놀래기과 · 암초 · 따뜻한 연안 해조류·바위 많은 지역"
+  },
+  {
+   "id": "pteragogus_flagellifer",
+   "catalogId": "F184",
+   "page": 211,
+   "ko": "어렝놀래기",
+   "en": "Cocktail wrasse",
+   "sci": "Pteragogus flagellifer",
+   "order": "Perciformes",
+   "family": "Labridae",
+   "familyKo": "놀래기과",
+   "habitats": [
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 20.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#3f8f7a",
+    "#e5a05a"
+   ],
+   "pattern": "stripe",
+   "speed": 0.6,
+   "notes": "놀래기과 · 암초 · 연안 해조류·바위 많은 지역"
+  },
+  {
+   "id": "semicossyphus_reticulatus",
+   "catalogId": "F185",
+   "page": 212,
+   "ko": "혹돔",
+   "en": "Bulgyhead wrasse",
+   "sci": "Semicossyphus reticulatus",
+   "order": "Perciformes",
+   "family": "Labridae",
+   "familyKo": "놀래기과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#3f8f7a",
+    "#e5a05a"
+   ],
+   "pattern": "stripe",
+   "speed": 0.6,
+   "notes": "놀래기과 · 암초 · 따뜻한 바다 바위 많은 지역, 동해는 울릉도"
+  },
+  {
+   "id": "lycodes_nakamurae",
+   "catalogId": "F186",
+   "page": 213,
+   "ko": "먹갈치",
+   "en": "Eelpout",
+   "sci": "Lycodes nakamurae",
+   "order": "Perciformes",
+   "family": "Zoarcidae",
+   "familyKo": "등가시치과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    13,
+    760
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 27.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#6a6456",
+    "#c4bda8"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "등가시치과 · 중층·기타 · 200~700m 선호"
+  },
+  {
+   "id": "lycodes_tanakae",
+   "catalogId": "F187",
+   "page": 214,
+   "ko": "벌레문치",
+   "en": "Lycodes tanakae",
+   "sci": "Lycodes tanakae",
+   "order": "Perciformes",
+   "family": "Zoarcidae",
+   "familyKo": "등가시치과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    10,
+    1100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 91.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#6a6456",
+    "#c4bda8"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "등가시치과 · 중층·기타 · 한대성"
+  },
+  {
+   "id": "lycodes_toyamensis",
+   "catalogId": "F188",
+   "page": 215,
+   "ko": "칠성갈치",
+   "en": "Lycodes toyamensis",
+   "sci": "Lycodes toyamensis",
+   "order": "Perciformes",
+   "family": "Zoarcidae",
+   "familyKo": "등가시치과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    200,
+    800
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 32.5,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#6a6456",
+    "#c4bda8"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "등가시치과 · 저서(바닥) · 대륙사면"
+  },
+  {
+   "id": "zoarces_gillii",
+   "catalogId": "F189",
+   "page": 216,
+   "ko": "등가시치",
+   "en": "Blotched eelpout",
+   "sci": "Zoarces gillii",
+   "order": "Perciformes",
+   "family": "Zoarcidae",
+   "familyKo": "등가시치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 45.1,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#6a6456",
+    "#c4bda8"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "등가시치과 · 저서(바닥) · 얕은 연안·하구 모래진흙 바닥"
+  },
+  {
+   "id": "askoldia_variegata",
+   "catalogId": "F190",
+   "page": 217,
+   "ko": "얼룩괴도라치",
+   "en": "Askoldia variegata",
+   "sci": "Askoldia variegata",
+   "order": "Perciformes",
+   "family": "Stichaeidae",
+   "familyKo": "장갱이과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    2,
+    140
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 45.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#7a6a4a",
+    "#cbbd98"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "장갱이과 · 중층·기타 · 동해 중부 이북"
+  },
+  {
+   "id": "chirolophis_japonicus",
+   "catalogId": "F191",
+   "page": 218,
+   "ko": "괴도라치",
+   "en": "Fringed blenny",
+   "sci": "Chirolophis japonicus",
+   "order": "Perciformes",
+   "family": "Stichaeidae",
+   "familyKo": "장갱이과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 55.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#7a6a4a",
+    "#cbbd98"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "장갱이과 · 암초 · 암반 지역, 동해 중부 이북"
+  },
+  {
+   "id": "chirolophis_snyderi",
+   "catalogId": "F192",
+   "page": 219,
+   "ko": "꽃송이괴도라치",
+   "en": "Chirolophis snyderi",
+   "sci": "Chirolophis snyderi",
+   "order": "Perciformes",
+   "family": "Stichaeidae",
+   "familyKo": "장갱이과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    490
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 20.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#7a6a4a",
+    "#cbbd98"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "장갱이과 · 중층·기타 · 동해 중부 이북"
+  },
+  {
+   "id": "chirolophis_wui",
+   "catalogId": "F193",
+   "page": 220,
+   "ko": "왜도라치",
+   "en": "Chirolophis wui",
+   "sci": "Chirolophis wui",
+   "order": "Perciformes",
+   "family": "Stichaeidae",
+   "familyKo": "장갱이과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#7a6a4a",
+    "#cbbd98"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "장갱이과 · 암초 · 연안 암반"
+  },
+  {
+   "id": "dictyosoma_burgeri_van",
+   "catalogId": "F194",
+   "page": 221,
+   "ko": "그물베도라치",
+   "en": "Dictyosoma burgeri van",
+   "sci": "Dictyosoma burgeri van",
+   "order": "Perciformes",
+   "family": "Stichaeidae",
+   "familyKo": "장갱이과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 25.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#7a6a4a",
+    "#cbbd98"
+   ],
+   "pattern": "mottled",
+   "speed": 0.6,
+   "notes": "장갱이과 · 암초 · 정착성, 조수웅덩이·바위 아래·굴 등지"
+  },
+  {
+   "id": "stichaeus_grigorjewi",
+   "catalogId": "F195",
+   "page": 222,
+   "ko": "장갱이",
+   "en": "Long shanny",
+   "sci": "Stichaeus grigorjewi",
+   "order": "Perciformes",
+   "family": "Stichaeidae",
+   "familyKo": "장갱이과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    300
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 60.0,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#7a6a4a",
+    "#cbbd98"
+   ],
+   "pattern": "mottled",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "장갱이과 · 저서(바닥) · 냉수성, 바닥(300m 이하)"
+  },
+  {
+   "id": "pholis_fangi",
+   "catalogId": "F196",
+   "page": 223,
+   "ko": "흰베도라치",
+   "en": "Crescent gunnel",
+   "sci": "Pholis fangi",
+   "order": "Perciformes",
+   "family": "Pholidae",
+   "familyKo": "황줄베도라치과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 16.8,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "황줄베도라치과 · 저서(바닥) · 얕은 연안·만의 진흙·모래 바닥"
+  },
+  {
+   "id": "pholis_nebulosa",
+   "catalogId": "F197",
+   "page": 224,
+   "ko": "베도라치",
+   "en": "Tidepool gunnel",
+   "sci": "Pholis nebulosa",
+   "order": "Perciformes",
+   "family": "Pholidae",
+   "familyKo": "황줄베도라치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "황줄베도라치과 · 중층·기타 · 주로 0~20m"
+  },
+  {
+   "id": "arctoscopus_japonicus",
+   "catalogId": "F198",
+   "page": 225,
+   "ko": "도루묵",
+   "en": "Sailfin sandfish",
+   "sci": "Arctoscopus japonicus",
+   "order": "Perciformes",
+   "family": "Trichodontidae",
+   "familyKo": "도루묵과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    140,
+    550
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 26.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "도루묵과 · 저서(바닥) · 모래·진흙 바닥, 산란기엔 수심 2~10m 해조류 연안"
+  },
+  {
+   "id": "parapercis_multifasciata",
+   "catalogId": "F199",
+   "page": 226,
+   "ko": "열쌍동가리",
+   "en": "Gold-birdled sandsmelt",
+   "sci": "Parapercis multifasciata",
+   "order": "Perciformes",
+   "family": "Pinguipedidae",
+   "familyKo": "양동미리과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    90,
+    145
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "양동미리과 · 저서(바닥) · 조개껍질·진흙 섞인 모래 바닥, 도감 표기 '남부 연안'·제주 주변"
+  },
+  {
+   "id": "parapercis_sexfasciata",
+   "catalogId": "F200",
+   "page": 227,
+   "ko": "쌍동가리",
+   "en": "Grub fish",
+   "sci": "Parapercis sexfasciata",
+   "order": "Perciformes",
+   "family": "Pinguipedidae",
+   "familyKo": "양동미리과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    100,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 12.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "양동미리과 · 저서(바닥) · 조개껍질 섞인 진흙·모랫바닥"
+  },
+  {
+   "id": "ammodytes_personatus",
+   "catalogId": "F201",
+   "page": 228,
+   "ko": "까나리",
+   "en": "Pacific sandeel",
+   "sci": "Ammodytes personatus",
+   "order": "Perciformes",
+   "family": "Ammodytidae",
+   "familyKo": "까나리과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "east",
+    "west"
+   ],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 15.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "까나리과 · 저서(바닥) · 냉수성, 모래질 내만·연안(수온 15℃ 이상이면 모래 속 여름잠)"
+  },
+  {
+   "id": "ammodytes_sp",
+   "catalogId": "F202",
+   "page": 229,
+   "ko": "까나리속",
+   "en": "Ammodytes sp.",
+   "sci": "Ammodytes sp.",
+   "order": "Perciformes",
+   "family": "Ammodytidae",
+   "familyKo": "까나리과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "까나리과 · 중층·기타 · 서·남해안 까나리보다 대형, 동해안에만 분포(방언 양미리)"
+  },
+  {
+   "id": "uranoscopus_japonicus",
+   "catalogId": "F203",
+   "page": 230,
+   "ko": "얼룩통구멍",
+   "en": "Stargazer",
+   "sci": "Uranoscopus japonicus",
+   "order": "Perciformes",
+   "family": "Uranoscopidae",
+   "familyKo": "통구멍과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 18.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "통구멍과 · 저서(바닥) · 대륙붕 주변 모래·진흙 바닥"
+  },
+  {
+   "id": "xenocephalus_elongatus",
+   "catalogId": "F204",
+   "page": 231,
+   "ko": "푸렁통구멍",
+   "en": "Xenocephalus elongatus",
+   "sci": "Xenocephalus elongatus",
+   "order": "Perciformes",
+   "family": "Uranoscopidae",
+   "familyKo": "통구멍과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "통구멍과 · 저서(바닥) · 제주 남부~중국 연안 진흙·모래 바닥"
+  },
+  {
+   "id": "acanthogobius_flavimanus",
+   "catalogId": "F205",
+   "page": 232,
+   "ko": "문절망둑",
+   "en": "Common blackish goby",
+   "sci": "Acanthogobius flavimanus",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    2,
+    15
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "망둑어과 · 저서(바닥) · 하천 입구·얕은 바다 진흙 바닥"
+  },
+  {
+   "id": "acanthogobius_hasta",
+   "catalogId": "F206",
+   "page": 233,
+   "ko": "풀망둑",
+   "en": "Javelin goby",
+   "sci": "Acanthogobius hasta",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "망둑어과 · 저서(바닥) · 연안 얕은 바다 진흙 속 구멍"
+  },
+  {
+   "id": "boleophthalmus_pectinirostris",
+   "catalogId": "F207",
+   "page": 234,
+   "ko": "짱뚱어",
+   "en": "Boleophthalmus pectinirostris",
+   "sci": "Boleophthalmus pectinirostris",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    2
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "갯벌",
+   "water": "갯벌",
+   "lengthCm": 30,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "망둑어과 · 갯벌 · 하구·연안 갯벌 구멍, 남해는 서부"
+  },
+  {
+   "id": "leucopsarion_petersii",
+   "catalogId": "F208",
+   "page": 235,
+   "ko": "사백어",
+   "en": "Leucopsarion petersii",
+   "sci": "Leucopsarion petersii",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "기수·연안",
+   "lengthCm": 5.8,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 1.3,
+   "notes": "망둑어과 · 표층·회유 · 파도 없는 깨끗한 연안·강 하구"
+  },
+  {
+   "id": "odontamblyopus_lacepedii",
+   "catalogId": "F209",
+   "page": 236,
+   "ko": "개소겡",
+   "en": "Odontamblyopus lacepedii",
+   "sci": "Odontamblyopus lacepedii",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    5
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "갯벌",
+   "water": "갯벌",
+   "lengthCm": 33.4,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "망둑어과 · 갯벌 · 연안 갯벌 굴"
+  },
+  {
+   "id": "periophthalmus_modestus",
+   "catalogId": "F210",
+   "page": 237,
+   "ko": "말뚝망둥어",
+   "en": "Shuttles hoppfish",
+   "sci": "Periophthalmus modestus",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    2
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "갯벌",
+   "water": "갯벌",
+   "lengthCm": 10.0,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "망둑어과 · 갯벌 · 강 하구·습지·연안 갯벌"
+  },
+  {
+   "id": "scartelaos_gigas",
+   "catalogId": "F211",
+   "page": 238,
+   "ko": "남방짱뚱어",
+   "en": "Giant Mudskipper",
+   "sci": "Scartelaos gigas",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    2
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "갯벌",
+   "water": "갯벌",
+   "lengthCm": 17.2,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "망둑어과 · 갯벌 · 하구·연안 갯벌 구멍"
+  },
+  {
+   "id": "tridentiger_brevispinis",
+   "catalogId": "F212",
+   "page": 239,
+   "ko": "민물검정망둑",
+   "en": "Trident goby",
+   "sci": "Tridentiger brevispinis",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    2
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "담수",
+   "lengthCm": 11.0,
+   "school": true,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 1.3,
+   "notes": "망둑어과 · 표층·회유 · 담수역 자갈·돌 많은 곳(담수어)"
+  },
+  {
+   "id": "tridentiger_obscurus",
+   "catalogId": "F213",
+   "page": 240,
+   "ko": "검정망둑",
+   "en": "Dusky tripletooth goby",
+   "sci": "Tridentiger obscurus",
+   "order": "Perciformes",
+   "family": "Gobiidae",
+   "familyKo": "망둑어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    2
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "담수·기수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "slim",
+   "colors": [
+    "#8a7c60",
+    "#ddd3ba"
+   ],
+   "pattern": "mottled",
+   "speed": 0.9,
+   "notes": "망둑어과 · 저서(바닥) · 기수역·담수역 돌·모래"
+  },
+  {
+   "id": "siganus_fuscescens",
+   "catalogId": "F214",
+   "page": 241,
+   "ko": "독가시치",
+   "en": "Mottled spinefoot",
+   "sci": "Siganus fuscescens",
+   "order": "Perciformes",
+   "family": "Siganidae",
+   "familyKo": "독가시치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    1,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "독가시치과 · 중층·기타 · 서해는 남부"
+  },
+  {
+   "id": "prionurus_scalprum",
+   "catalogId": "F215",
+   "page": 242,
+   "ko": "쥐돔",
+   "en": "Scalpel sawtail",
+   "sci": "Prionurus scalprum",
+   "order": "Perciformes",
+   "family": "Acanthuridae",
+   "familyKo": "양쥐돔과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    5,
+    10
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "양쥐돔과 · 암초 · 큰 암반 지역"
+  },
+  {
+   "id": "sphyraena_japonica",
+   "catalogId": "F216",
+   "page": 243,
+   "ko": "애꼬치",
+   "en": "Sphyraena japonica",
+   "sci": "Sphyraena japonica",
+   "order": "Perciformes",
+   "family": "Sphyraenidae",
+   "familyKo": "꼬치고기과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 35.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "꼬치고기과 · 암초 · 모래·진흙·산호초 주변"
+  },
+  {
+   "id": "sphyraena_pinguis",
+   "catalogId": "F217",
+   "page": 244,
+   "ko": "꼬치고기",
+   "en": "Red barracuda",
+   "sci": "Sphyraena pinguis",
+   "order": "Perciformes",
+   "family": "Sphyraenidae",
+   "familyKo": "꼬치고기과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.6,
+   "notes": "꼬치고기과 · 암초 · 연안 근처 모래·진흙·암반 바닥"
+  },
+  {
+   "id": "trichiurus_japonicus",
+   "catalogId": "F218",
+   "page": 245,
+   "ko": "갈치",
+   "en": "Largehead hairtail",
+   "sci": "Trichiurus japonicus",
+   "order": "Perciformes",
+   "family": "Trichiuridae",
+   "familyKo": "갈치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "jeju",
+    "west"
+   ],
+   "depth": [
+    5,
+    140
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "ribbon",
+   "colors": [
+    "#c9d3da",
+    "#ffffff"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "갈치과 · 중층·기타 · 서식수온 7~25℃"
+  },
+  {
+   "id": "acanthocybium_solandri",
+   "catalogId": "F219",
+   "page": 246,
+   "ko": "꼬치삼치",
+   "en": "Wahoo",
+   "sci": "Acanthocybium solandri",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    20
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 250.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 1.3,
+   "notes": "고등어과 · 표층·회유 · 주로 연안 0~12m"
+  },
+  {
+   "id": "auxis_rochei",
+   "catalogId": "F220",
+   "page": 247,
+   "ko": "몽치다래",
+   "en": "Bullet tuna",
+   "sci": "Auxis rochei",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    10
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 1.3,
+   "notes": "고등어과 · 표층·회유 · 서식수층 10m, 서식수온 ~28℃"
+  },
+  {
+   "id": "auxis_thazard",
+   "catalogId": "F221",
+   "page": 248,
+   "ko": "물치다래",
+   "en": "Frigate tuna",
+   "sci": "Auxis thazard",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 65.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 0.9,
+   "notes": "고등어과 · 중층·기타 · 서식수층 50m 이상(표기 그대로), 서식수온 27~28℃"
+  },
+  {
+   "id": "euthynnus_affinis",
+   "catalogId": "F222",
+   "page": 249,
+   "ko": "점다랑어",
+   "en": "Black skipjack",
+   "sci": "Euthynnus affinis",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 100.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 0.9,
+   "notes": "고등어과 · 중층·기타 · 서식수온 18~29℃"
+  },
+  {
+   "id": "katsuwonus_pelamis",
+   "catalogId": "F223",
+   "page": 250,
+   "ko": "가다랑어",
+   "en": "Katsuwonus pelamis",
+   "sci": "Katsuwonus pelamis",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [
+    "jeju"
+   ],
+   "depth": [
+    0,
+    260
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 110.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 1.3,
+   "notes": "고등어과 · 표층·회유 · 표층 외양성, 낮엔 표층~260m, 밤엔 표층"
+  },
+  {
+   "id": "sarda_orientalis",
+   "catalogId": "F224",
+   "page": 251,
+   "ko": "줄삼치",
+   "en": "Striped bonito",
+   "sci": "Sarda orientalis",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    160
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 102.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 1.3,
+   "notes": "고등어과 · 표층·회유 · 표층 외양성, 낮엔 표층~160m, 밤엔 표층"
+  },
+  {
+   "id": "scomber_australasicus",
+   "catalogId": "F225",
+   "page": 252,
+   "ko": "망치고등어",
+   "en": "Blue mackerel",
+   "sci": "Scomber australasicus",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    80,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 44.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 0.9,
+   "notes": "고등어과 · 중층·기타"
+  },
+  {
+   "id": "scomber_japonicus",
+   "catalogId": "F226",
+   "page": 253,
+   "ko": "고등어",
+   "en": "Chub mackerel",
+   "sci": "Scomber japonicus",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 0.9,
+   "notes": "고등어과 · 중층·기타 · 최적수층 1~100m, 서식수온 10~25℃"
+  },
+  {
+   "id": "scomberomorus_niphonius",
+   "catalogId": "F227",
+   "page": 254,
+   "ko": "삼치",
+   "en": "Spanish mackerel",
+   "sci": "Scomberomorus niphonius",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 0.9,
+   "notes": "고등어과 · 중층·기타 · 최적수층 15~30m, 특히 남해안"
+  },
+  {
+   "id": "thunnus_orientalis",
+   "catalogId": "F228",
+   "page": 255,
+   "ko": "참다랑어",
+   "en": "Pacific bluefin tuna",
+   "sci": "Thunnus orientalis",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    1,
+    550
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 300.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 0.9,
+   "notes": "고등어과 · 중층·기타"
+  },
+  {
+   "id": "thunnus_tonggol",
+   "catalogId": "F229",
+   "page": 256,
+   "ko": "백다랑어",
+   "en": "Longtail tuna",
+   "sci": "Thunnus tonggol",
+   "order": "Perciformes",
+   "family": "Scombridae",
+   "familyKo": "고등어과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 145.0,
+   "school": true,
+   "body": "torpedo",
+   "colors": [
+    "#2f6f8f",
+    "#cfe3ea"
+   ],
+   "pattern": "bars",
+   "speed": 1.3,
+   "notes": "고등어과 · 표층·회유 · 연안 표층"
+  },
+  {
+   "id": "hyperoglyphe_japonica",
+   "catalogId": "F230",
+   "page": 257,
+   "ko": "연어병치",
+   "en": "Pacific barrelfish",
+   "sci": "Hyperoglyphe japonica",
+   "order": "Perciformes",
+   "family": "Centrolophidae",
+   "familyKo": "샛돔과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    150,
+    1537
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 90.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "샛돔과 · 중층·기타"
+  },
+  {
+   "id": "psenopsis_anomala",
+   "catalogId": "F231",
+   "page": 258,
+   "ko": "샛돔",
+   "en": "Pacific rudderfish",
+   "sci": "Psenopsis anomala",
+   "order": "Perciformes",
+   "family": "Centrolophidae",
+   "familyKo": "샛돔과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    370
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": true,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 1.3,
+   "notes": "샛돔과 · 표층·회유 · 유어는 표층 해조류·해파리 밑에 부유"
+  },
+  {
+   "id": "pampus_argenteus",
+   "catalogId": "F232",
+   "page": 259,
+   "ko": "덕대",
+   "en": "Korean pomfret",
+   "sci": "Pampus argenteus",
+   "order": "Perciformes",
+   "family": "Stromateidae",
+   "familyKo": "병어과",
+   "habitats": [
+    "south",
+    "east",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    20,
+    130
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "병어과 · 중층·기타 · 서식수온 9~25℃"
+  },
+  {
+   "id": "pampus_punctatissimus",
+   "catalogId": "F233",
+   "page": 260,
+   "ko": "병어",
+   "en": "Silver pomfret",
+   "sci": "Pampus punctatissimus",
+   "order": "Perciformes",
+   "family": "Stromateidae",
+   "familyKo": "병어과",
+   "habitats": [
+    "south",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    20,
+    130
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 25.8,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#52697a",
+    "#d3dde2"
+   ],
+   "pattern": "plain",
+   "speed": 0.9,
+   "notes": "병어과 · 중층·기타 · 서식수온 9~25℃"
+  },
+  {
+   "id": "citharoides_macrolepidotus",
+   "catalogId": "F234",
+   "page": 261,
+   "ko": "풀넙치",
+   "en": "Citharoides macrolepidotus",
+   "sci": "Citharoides macrolepidotus",
+   "order": "Pleuronectiformes",
+   "family": "Citharidae",
+   "familyKo": "풀넙치과",
+   "habitats": [
+    "south",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    120,
+    270
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 29.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "풀넙치과 · 저서(바닥) · 제주도 남부 해역 대륙붕 주변"
+  },
+  {
+   "id": "paralichthys_olivaceus",
+   "catalogId": "F235",
+   "page": 262,
+   "ko": "넙치",
+   "en": "Olive flounder",
+   "sci": "Paralichthys olivaceus",
+   "order": "Pleuronectiformes",
+   "family": "Paralichthyidae",
+   "familyKo": "넙치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "depth": [
+    10,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 103.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "넙치과 · 중층·기타 · 서식수온 8~17.5℃"
+  },
+  {
+   "id": "pseudorhombus_cinnamoneus",
+   "catalogId": "F236",
+   "page": 263,
+   "ko": "별넙치",
+   "en": "Cinnamon flounder",
+   "sci": "Pseudorhombus cinnamoneus",
+   "order": "Pleuronectiformes",
+   "family": "Paralichthyidae",
+   "familyKo": "넙치과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    164
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 35.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "넙치과 · 저서(바닥) · 진흙·모래 바닥"
+  },
+  {
+   "id": "pseudorhombus_pentophthalmus",
+   "catalogId": "F237",
+   "page": 264,
+   "ko": "점넙치",
+   "en": "Fivespot flounder",
+   "sci": "Pseudorhombus pentophthalmus",
+   "order": "Pleuronectiformes",
+   "family": "Paralichthyidae",
+   "familyKo": "넙치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju"
+   ],
+   "rep": [],
+   "depth": [
+    38,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 26.8,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "넙치과 · 저서(바닥) · 대륙붕 모래 바닥"
+  },
+  {
+   "id": "cleisthenes_pinetorum",
+   "catalogId": "F238",
+   "page": 265,
+   "ko": "용가자미",
+   "en": "Pointhead flounder",
+   "sci": "Cleisthenes pinetorum",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "east",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 47.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 진흙·모래 바닥"
+  },
+  {
+   "id": "clidoderma_asperrimum",
+   "catalogId": "F239",
+   "page": 266,
+   "ko": "줄가자미",
+   "en": "Roughscale sole",
+   "sci": "Clidoderma asperrimum",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    15,
+    1900
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 주로 400~600m, 대륙붕 진흙·모래 바닥"
+  },
+  {
+   "id": "dexistes_rikuzenius",
+   "catalogId": "F240",
+   "page": 267,
+   "ko": "눈가자미",
+   "en": "Rikuzen flounder",
+   "sci": "Dexistes rikuzenius",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south"
+   ],
+   "rep": [],
+   "depth": [
+    40,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 22.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 진흙·모래 바닥"
+  },
+  {
+   "id": "eopsetta_grigorjewi",
+   "catalogId": "F241",
+   "page": 268,
+   "ko": "물가자미",
+   "en": "Eopsetta grigorjewi",
+   "sci": "Eopsetta grigorjewi",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    60,
+    1325
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 60.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 진흙·모래 바닥, 서식수온 10~20℃"
+  },
+  {
+   "id": "glyptocephalus_kitaharae",
+   "catalogId": "F242",
+   "page": 269,
+   "ko": "갈가자미",
+   "en": "Willowy flounder",
+   "sci": "Glyptocephalus kitaharae",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    400
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥"
+  },
+  {
+   "id": "glyptocephalus_stelleri",
+   "catalogId": "F243",
+   "page": 270,
+   "ko": "기름가자미",
+   "en": "Blackfin flounder",
+   "sci": "Glyptocephalus stelleri",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    15,
+    800
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 52.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 최대 800~1,600m, 진흙·모래 바닥"
+  },
+  {
+   "id": "hippoglossoides_dubius",
+   "catalogId": "F244",
+   "page": 271,
+   "ko": "홍가자미",
+   "en": "Flathead flounder",
+   "sci": "Hippoglossoides dubius",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    10,
+    600
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 45.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 대륙붕 진흙·모래 바닥, 동해 중부~북부"
+  },
+  {
+   "id": "myzopsetta_punctatissima",
+   "catalogId": "F245",
+   "page": 272,
+   "ko": "층거리가자미",
+   "en": "Longsnout flounder",
+   "sci": "Myzopsetta punctatissima",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥, 동해 북부"
+  },
+  {
+   "id": "microstomus_achne",
+   "catalogId": "F246",
+   "page": 273,
+   "ko": "찰가자미",
+   "en": "Slime flounder",
+   "sci": "Microstomus achne",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 60.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥"
+  },
+  {
+   "id": "platichthys_bicoloratus",
+   "catalogId": "F247",
+   "page": 274,
+   "ko": "돌가자미",
+   "en": "Stone flounder",
+   "sci": "Platichthys bicoloratus",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    30,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 47.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 내만의 얕은 모래·진흙 바닥"
+  },
+  {
+   "id": "platichthys_stellatus",
+   "catalogId": "F248",
+   "page": 275,
+   "ko": "강도다리",
+   "en": "Starry flounder",
+   "sci": "Platichthys stellatus",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    0,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 91.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 중층·기타 · 연안 근처, 담수역·기수역에서도 관찰"
+  },
+  {
+   "id": "pleuronichthys_cornutus",
+   "catalogId": "F249",
+   "page": 276,
+   "ko": "도다리",
+   "en": "Pleuronichthys cornutus",
+   "sci": "Pleuronichthys cornutus",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south"
+   ],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥"
+  },
+  {
+   "id": "pseudopleuronectes_herzensteini",
+   "catalogId": "F250",
+   "page": 277,
+   "ko": "참가자미",
+   "en": "Browen sole",
+   "sci": "Pseudopleuronectes herzensteini",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "east"
+   ],
+   "rep": [
+    "east"
+   ],
+   "depth": [
+    0,
+    150
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 50.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 바닥"
+  },
+  {
+   "id": "pseudopleuronectes_yokohamae",
+   "catalogId": "F251",
+   "page": 278,
+   "ko": "문치가자미",
+   "en": "Marbled flounder",
+   "sci": "Pseudopleuronectes yokohamae",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "east"
+   ],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 중층·기타 · 치어기 말 연안 유입 후 성장하며 깊은 곳으로 이동"
+  },
+  {
+   "id": "verasper_variegatus",
+   "catalogId": "F252",
+   "page": 279,
+   "ko": "범가자미",
+   "en": "Spotted halibut",
+   "sci": "Verasper variegatus",
+   "order": "Pleuronectiformes",
+   "family": "Pleuronectidae",
+   "familyKo": "가자미과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 60.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥, 도감 표기 '서남부 연근해'"
+  },
+  {
+   "id": "zebrias_fasciatus",
+   "catalogId": "F253",
+   "page": 280,
+   "ko": "노랑각시서대",
+   "en": "Zebrias fasciatus",
+   "sci": "Zebrias fasciatus",
+   "order": "Pleuronectiformes",
+   "family": "Soleidae",
+   "familyKo": "납서대과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 25.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "납서대과 · 저서(바닥) · 대륙붕 위"
+  },
+  {
+   "id": "cynoglossus_abbreviatus",
+   "catalogId": "F254",
+   "page": 281,
+   "ko": "용서대",
+   "en": "Three-lined tongue sole",
+   "sci": "Cynoglossus abbreviatus",
+   "order": "Pleuronectiformes",
+   "family": "Cynoglossidae",
+   "familyKo": "참서대과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "참서대과 · 중층·기타 · 봄~여름 수심 40~50m 이내 연안, 가을~겨울 제주 서남방 깊은 곳 월동"
+  },
+  {
+   "id": "cynoglossus_joyneri",
+   "catalogId": "F255",
+   "page": 282,
+   "ko": "참서대",
+   "en": "Cynoglossus joyneri",
+   "sci": "Cynoglossus joyneri",
+   "order": "Pleuronectiformes",
+   "family": "Cynoglossidae",
+   "familyKo": "참서대과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    70
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 39.4,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "참서대과 · 저서(바닥) · 진흙·모래 내만 및 연안"
+  },
+  {
+   "id": "cynoglossus_robustus",
+   "catalogId": "F256",
+   "page": 283,
+   "ko": "개서대",
+   "en": "Robust tongue sole",
+   "sci": "Cynoglossus robustus",
+   "order": "Pleuronectiformes",
+   "family": "Cynoglossidae",
+   "familyKo": "참서대과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    20,
+    115
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 40.0,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "참서대과 · 저서(바닥) · 모래·진흙 바닥"
+  },
+  {
+   "id": "cynoglossus_semilaevis",
+   "catalogId": "F257",
+   "page": 284,
+   "ko": "박대",
+   "en": "Half-smooth tongue sole",
+   "sci": "Cynoglossus semilaevis",
+   "order": "Pleuronectiformes",
+   "family": "Cynoglossidae",
+   "familyKo": "참서대과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "갯벌",
+   "water": "해수",
+   "lengthCm": 61.1,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "참서대과 · 갯벌 · 연안 모랫바닥·갯벌 바닥, 남해는 서부"
+  },
+  {
+   "id": "paraplagusia_japonica",
+   "catalogId": "F258",
+   "page": 285,
+   "ko": "흑대기",
+   "en": "Black cow tongue sole",
+   "sci": "Paraplagusia japonica",
+   "order": "Pleuronectiformes",
+   "family": "Cynoglossidae",
+   "familyKo": "참서대과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 36.2,
+   "school": false,
+   "body": "flat",
+   "colors": [
+    "#6e5f47",
+    "#d8ccb4"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "참서대과 · 저서(바닥) · 내만·연안 얕은 곳~깊은 곳 모래·진흙 바닥"
+  },
+  {
+   "id": "aluterus_monoceros",
+   "catalogId": "F259",
+   "page": 286,
+   "ko": "객주리",
+   "en": "Leather jacket",
+   "sci": "Aluterus monoceros",
+   "order": "Tetraodontiformes",
+   "family": "Monacanthidae",
+   "familyKo": "쥐치과",
+   "habitats": [
+    "south",
+    "east"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": false,
+   "depthBand": "D1",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 76.2,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "쥐치과 · 중층·기타 · 수심 50m 이하"
+  },
+  {
+   "id": "stephanolepis_cirrhifer",
+   "catalogId": "F260",
+   "page": 287,
+   "ko": "쥐치",
+   "en": "Stephanolepis cirrhifer",
+   "sci": "Stephanolepis cirrhifer",
+   "order": "Tetraodontiformes",
+   "family": "Monacanthidae",
+   "familyKo": "쥐치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": true,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 1.3,
+   "notes": "쥐치과 · 표층·회유 · 유어기 표층, 성장하며 100m까지 이동"
+  },
+  {
+   "id": "thamnaconus_modestus",
+   "catalogId": "F261",
+   "page": 288,
+   "ko": "말쥐치",
+   "en": "Black scraper",
+   "sci": "Thamnaconus modestus",
+   "order": "Tetraodontiformes",
+   "family": "Monacanthidae",
+   "familyKo": "쥐치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "jeju"
+   ],
+   "depth": [
+    5,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 37.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "쥐치과 · 중층·기타 · 서식수온 10~28℃"
+  },
+  {
+   "id": "lagocephalus_gloveri",
+   "catalogId": "F262",
+   "page": 289,
+   "ko": "흑밀복",
+   "en": "Dark rough-backed puffer",
+   "sci": "Lagocephalus gloveri",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    100,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "참복과 · 저서(바닥) · 제주 남쪽~대만 북부 대륙붕"
+  },
+  {
+   "id": "lagocephalus_wheeleri",
+   "catalogId": "F263",
+   "page": 290,
+   "ko": "은밀복",
+   "en": "Green rough-backed puffer",
+   "sci": "Lagocephalus wheeleri",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": true,
+   "depthBand": "D2",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": true,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 1.3,
+   "notes": "참복과 · 표층·회유 · 다소 연안성, 주로 중층"
+  },
+  {
+   "id": "takifugu_chinensis",
+   "catalogId": "F264",
+   "page": 291,
+   "ko": "참복",
+   "en": "Eyespot puffer",
+   "sci": "Takifugu chinensis",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    50,
+    200
+   ],
+   "depthEstimated": true,
+   "depthBand": "D3",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 55.0,
+   "school": true,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 1.3,
+   "notes": "참복과 · 표층·회유 · 외양 중층·저층"
+  },
+  {
+   "id": "takifugu_flavipterus",
+   "catalogId": "F265",
+   "page": 292,
+   "ko": "흰점복",
+   "en": "Takifugu flavipterus",
+   "sci": "Takifugu flavipterus",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    100
+   ],
+   "depthEstimated": false,
+   "depthBand": "D2",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 28.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "참복과 · 중층·기타 · 모자반 번식한 얕은 바다"
+  },
+  {
+   "id": "takifugu_niphobles",
+   "catalogId": "F266",
+   "page": 293,
+   "ko": "복섬",
+   "en": "Grass puffer",
+   "sci": "Takifugu niphobles",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south"
+   ],
+   "depth": [
+    0,
+    20
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "해수",
+   "lengthCm": 16.0,
+   "school": true,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 1.3,
+   "notes": "참복과 · 표층·회유 · 표층성, 내만 암초지대(기수·담수역에도 출현)"
+  },
+  {
+   "id": "takifugu_obscurus",
+   "catalogId": "F267",
+   "page": 294,
+   "ko": "황복",
+   "en": "Obscure puffer",
+   "sci": "Takifugu obscurus",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "west"
+   ],
+   "rep": [
+    "west"
+   ],
+   "depth": [
+    0,
+    20
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "표층·회유",
+   "water": "회유(강↔바다)",
+   "lengthCm": 40.0,
+   "school": true,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 1.3,
+   "notes": "참복과 · 표층·회유 · 서해 연안과 강 중·하류(금강·한강·임진강)"
+  },
+  {
+   "id": "takifugu_pardalis",
+   "catalogId": "F268",
+   "page": 295,
+   "ko": "졸복",
+   "en": "Panther puffer",
+   "sci": "Takifugu pardalis",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    50
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "참복과 · 암초 · 조류 있는 곳·암초 지대"
+  },
+  {
+   "id": "takifugu_porphyreus",
+   "catalogId": "F269",
+   "page": 296,
+   "ko": "검복",
+   "en": "Purple puffer",
+   "sci": "Takifugu porphyreus",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 52.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "참복과 · 저서(바닥) · 모래·진흙 바닥"
+  },
+  {
+   "id": "takifugu_rubripes",
+   "catalogId": "F270",
+   "page": 297,
+   "ko": "자주복",
+   "en": "Tiger puffer",
+   "sci": "Takifugu rubripes",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south",
+    "west"
+   ],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "저서(바닥)",
+   "water": "해수",
+   "lengthCm": 80.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.4,
+   "bottom": true,
+   "notes": "참복과 · 저서(바닥) · 모래·진흙·자갈 바닥"
+  },
+  {
+   "id": "takifugu_xanthopterus",
+   "catalogId": "F271",
+   "page": 298,
+   "ko": "까치복",
+   "en": "Striped puffer",
+   "sci": "Takifugu xanthopterus",
+   "order": "Tetraodontiformes",
+   "family": "Tetraodontidae",
+   "familyKo": "참복과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [
+    "south"
+   ],
+   "depth": [
+    0,
+    200
+   ],
+   "depthEstimated": false,
+   "depthBand": "D3",
+   "habitatType": "암초",
+   "water": "해수",
+   "lengthCm": 30,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.6,
+   "notes": "참복과 · 암초 · 암초 지역(어린 개체는 모래·진흙)"
+  },
+  {
+   "id": "mola_mola",
+   "catalogId": "F272",
+   "page": 299,
+   "ko": "개복치",
+   "en": "Mola mola",
+   "sci": "Mola mola",
+   "order": "Tetraodontiformes",
+   "family": "Molidae",
+   "familyKo": "개복치과",
+   "habitats": [
+    "south",
+    "east",
+    "jeju",
+    "west"
+   ],
+   "rep": [],
+   "depth": [
+    30,
+    1515
+   ],
+   "depthEstimated": false,
+   "depthBand": "D4",
+   "habitatType": "중층·기타",
+   "water": "해수",
+   "lengthCm": 333.0,
+   "school": false,
+   "body": "chunky",
+   "colors": [
+    "#55604f",
+    "#e8e6d6"
+   ],
+   "pattern": "spots",
+   "speed": 0.9,
+   "notes": "개복치과 · 중층·기타 · 연안 가까이엔 잘 나타나지 않음"
+  }
+ ]
 }
