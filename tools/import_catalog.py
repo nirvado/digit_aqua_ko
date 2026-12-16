@@ -3,11 +3,12 @@
 """
 1단계 도감 분류(fish_catalog.json) → 앱 데이터(src/data/fish.json 형식).
 
-  python3 tools/import_catalog.py <fish_catalog.json> [-o src/data/fish.json] [--reps tools/representatives.json]
+  python3 tools/import_catalog.py <fish_catalog.json> [-o src/data/fish.json]
 
 도감에 있는 것(이름·해역·수심·크기·서식 메모)은 그대로 옮기고, 도감에 없는 것(몸 모양·색·무리 여부·빠르기)은
 목·과와 서식 유형으로 어림해요 — 3D 물고기 시트(sheet)가 들어오면 모양·색은 쓰이지 않아요.
-대표 어종(rep)은 tools/representatives.json 의 해역별 목록에서 와요.
+대표 어종(rep)은 도감 분류의 representative 표시에서 오고(그 종이 사는 해역 모두에서 대표),
+assets/fish/F###.webp(tools/cut_sprites.py 가 3D 시트에서 오린 옆모습)가 있으면 sheet 로 이어 줘요.
 """
 import argparse
 import json
@@ -72,13 +73,8 @@ def slug(sci, fid):
     return s or fid.lower()
 
 
-def convert(cat, reps=None):
-    reps = {k: set(v) for k, v in (reps or {}).items() if not k.startswith("_")}
-    names = {x["name_ko"] for x in cat["fish"]}
+def convert(cat, sprites=""):
     out, seen, warn = [], set(), []
-    for sea, lst in reps.items():
-        for n in sorted(lst - names):
-            warn.append(f"대표 어종 {sea}: 「{n}」 은 도감에 없어요")
     for x in cat["fish"]:
         habitats = [SEA[s] for s in x["seas"] if s in SEA]
         if not habitats:
@@ -101,10 +97,11 @@ def convert(cat, reps=None):
             "id": fid, "catalogId": x["id"], "page": x["book_page"],
             "ko": x["name_ko"], "en": x["name_en"] or x["name_sci"], "sci": x["name_sci"],
             "order": x["order"], "family": x["family"], "familyKo": x.get("family_ko", ""),
-            "habitats": habitats, "rep": [h for h in habitats if x["name_ko"] in reps.get(h, ())], "depth": [x["depth_min_m"], x["depth_max_m"]], "depthEstimated": x["depth_estimated"],
+            "habitats": habitats, "rep": habitats if x.get("representative") else [], "depth": [x["depth_min_m"], x["depth_max_m"]], "depthEstimated": x["depth_estimated"],
             "depthBand": x["depth_band_main"], "habitatType": ht, "water": x["water"],
             "lengthCm": size or 30, "school": school, "body": body, "colors": colors, "pattern": pattern,
             "speed": speed, **({"bottom": True} if bottom else {}), "notes": notes,
+            **({"sheet": f"assets/fish/{x['id']}.webp"} if sprites and os.path.exists(os.path.join(sprites, x["id"] + ".webp")) else {}),
         })
     return {"_note": f"도감 분류({cat.get('version')})에서 tools/import_catalog.py 로 만든 파일. 몸 모양·색·무리·빠르기는 어림값.",
             "version": 1, "source": cat.get("source"), "species": out}, warn
@@ -114,12 +111,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("catalog")
     ap.add_argument("-o", "--out", default="src/data/fish.json")
-    ap.add_argument("--reps", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "representatives.json"))
+    ap.add_argument("--sprites", default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fish"))
     a = ap.parse_args()
     with open(a.catalog, encoding="utf-8") as f:
-        cat = json.load(f)
-    with open(a.reps, encoding="utf-8") as f:
-        data, warn = convert(cat, json.load(f))
+        data, warn = convert(json.load(f), a.sprites)
     with open(a.out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     for w in warn:

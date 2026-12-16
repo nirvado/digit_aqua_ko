@@ -36,18 +36,19 @@ npm test           # 도감·장면 명세 검사
 1단계 도감 분류(「한국 연근해 유용어류도감 제3판」, 초안 272종)에서 만든 파일입니다. 손으로 고치지 말고 변환 도구를 다시 돌립니다.
 
 ```bash
-python3 tools/import_catalog.py <1단계 fish_catalog.json>   # → src/data/fish.json
+python3 tools/cut_sprites.py <1단계 sheets_3d 폴더>          # 3D 시트에서 옆모습을 오려 assets/fish/F###.webp (tesseract 필요)
+python3 tools/import_catalog.py <1단계 fish_catalog.json>   # → src/data/fish.json (오린 그림이 있으면 sheet 로 연결)
 ```
 
 | 필드 | 뜻 |
 |---|---|
 | `id` `ko` `en` `sci` `family` `familyKo` | 식별자(학명 기반) · 이름 · 학명 · 과 |
 | `habitats` | `east` 동해 · `west` 서해 · `south` 남해 · `jeju` 제주 (여러 개) |
-| `rep` | 이 종이 대표 어종인 해역들 — `tools/representatives.json` 의 해역별 목록에서 옴(고쳐서 다시 변환) |
+| `rep` | 이 종이 대표 어종인 해역들 — 도감 분류의 `representative` 표시에서 옴(자문 전 초안) |
 | `depth` `depthBand` `depthEstimated` | 서식 수심 m `[최소, 최대]` · 주 수심 구간 · 도감에 수치가 없어 추정한 값인지 |
 | `lengthCm` `notes` | 최대 크기(도감에 없으면 30) · 서식 메모 |
 | `school` `speed` `bottom` `body` `colors` `pattern` | 도감에 없어 목·과와 서식 유형으로 **어림한 값** (무리 여부 · 빠르기 · 바닥 생활 · 시트가 없을 때 그리는 모양) |
-| `sheet` | 3D 물고기 시트(옆모습, 투명 배경) 경로 예: `assets/fish/<id>.png` — 있으면 그 그림으로 헤엄침. 제주 어종부터 만듦 |
+| `sheet` | 3D 시트에서 오린 옆모습(투명 배경, 머리가 오른쪽) `assets/fish/F###.webp` — 있으면 그 그림으로 헤엄치고, 없으면 임시 모양. 제주 어종부터 |
 
 ## 영상 파이프라인 (`video/aqua_video.py`)
 
@@ -68,5 +69,5 @@ python3 video/aqua_video.py assemble out/longform --music bgm.mp3      # 이어 
 
 ```
 index.html  src/{main,aquarium,catalog,scene,player,recorder}.js  src/data/fish.json
-tools/{import_catalog.py,representatives.json}   video/aqua_video.py   test/scene.test.js   assets/{fish,concepts}/
+tools/{import_catalog.py,cut_sprites.py}   video/aqua_video.py   test/scene.test.js   assets/{fish,concepts}/
 ```
