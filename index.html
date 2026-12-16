@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>한국 연근해 디지털 수족관</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <aside id="panel">
+    <h1>한국 연근해 디지털 수족관</h1>
+
+    <section>
+      <h2>바다</h2>
+      <div class="row" id="seaButtons"></div>
+    </section>
+
+    <section>
+      <h2>물고기 고르기</h2>
+      <div class="row" id="habitatFilter"></div>
+      <input id="search" placeholder="이름으로 찾기" />
+      <ul id="speciesList"></ul>
+      <div class="row">
+        <button id="releaseAll">보이는 물고기 모두 풀어놓기</button>
+        <button id="clearTank" class="ghost">수조 비우기</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>영상 장면 (3단계)</h2>
+      <label>모드
+        <select id="mode"></select>
+      </label>
+      <label id="depthHabitatWrap">수심 탐험 해역
+        <select id="depthHabitat"></select>
+      </label>
+      <label>구간 길이(초) <input id="segSec" type="number" min="5" value="20" /></label>
+      <label id="totalWrap">롱폼 길이(분) <input id="totalMin" type="number" min="1" value="120" /></label>
+      <div class="row">
+        <button id="playScene">장면 재생</button>
+        <button id="stopScene" class="ghost">멈춤</button>
+      </div>
+      <div class="row">
+        <button id="exportScene" class="ghost">장면 명세 내보내기 (JSON)</button>
+        <button id="record" class="ghost">● 녹화</button>
+      </div>
+      <p id="sceneInfo" class="muted"></p>
+    </section>
+  </aside>
+
+  <main>
+    <canvas id="tank"></canvas>
+    <div id="hud"></div>
+    <div id="card" hidden></div>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

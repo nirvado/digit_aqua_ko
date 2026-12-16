@@ -1,0 +1,22 @@
+{
+  "_note": "자리표시 데이터입니다. 1단계 도감 분류가 끝나면 같은 형식으로 바꿔 넣어요. habitats: east(동해) west(서해) south(남해) jeju(제주). depth: 서식 수심 m [최소, 최대]. sheet: 3D 물고기 시트 이미지(assets/fish/<id>.png) — 없으면 앱이 모양을 그려요.",
+  "version": 1,
+  "species": [
+    { "id": "mackerel", "ko": "고등어", "en": "Chub mackerel", "sci": "Scomber japonicus", "habitats": ["south", "east", "jeju"], "depth": [0, 300], "lengthCm": 40, "school": true, "body": "torpedo", "colors": ["#2f6f8f", "#cfe3ea"], "pattern": "bars", "speed": 1.4 },
+    { "id": "anchovy", "ko": "멸치", "en": "Japanese anchovy", "sci": "Engraulis japonicus", "habitats": ["south", "west", "east"], "depth": [0, 200], "lengthCm": 12, "school": true, "body": "slim", "colors": ["#7a9fb0", "#e8f1f4"], "pattern": "stripe", "speed": 1.6 },
+    { "id": "pollock", "ko": "명태", "en": "Alaska pollock", "sci": "Gadus chalcogrammus", "habitats": ["east"], "depth": [50, 500], "lengthCm": 60, "school": true, "body": "torpedo", "colors": ["#6b6a55", "#d9d4bf"], "pattern": "mottled", "speed": 0.9 },
+    { "id": "herring", "ko": "청어", "en": "Pacific herring", "sci": "Clupea pallasii", "habitats": ["east", "west"], "depth": [0, 250], "lengthCm": 30, "school": true, "body": "slim", "colors": ["#3d6a86", "#e3edf1"], "pattern": "plain", "speed": 1.3 },
+    { "id": "yellow_croaker", "ko": "참조기", "en": "Small yellow croaker", "sci": "Larimichthys polyactis", "habitats": ["west", "south"], "depth": [20, 120], "lengthCm": 30, "school": true, "body": "oval", "colors": ["#a89a5a", "#f2d65c"], "pattern": "plain", "speed": 0.9 },
+    { "id": "olive_flounder", "ko": "넙치(광어)", "en": "Olive flounder", "sci": "Paralichthys olivaceus", "habitats": ["west", "south", "east", "jeju"], "depth": [10, 200], "lengthCm": 80, "school": false, "body": "flat", "colors": ["#6e5f47", "#d8ccb4"], "pattern": "spots", "speed": 0.4, "bottom": true },
+    { "id": "black_porgy", "ko": "감성돔", "en": "Blackhead seabream", "sci": "Acanthopagrus schlegelii", "habitats": ["south", "west", "jeju"], "depth": [0, 50], "lengthCm": 45, "school": false, "body": "deep", "colors": ["#3b4248", "#a7b1b8"], "pattern": "bars", "speed": 0.8 },
+    { "id": "red_seabream", "ko": "참돔", "en": "Red seabream", "sci": "Pagrus major", "habitats": ["south", "jeju", "east"], "depth": [10, 200], "lengthCm": 70, "school": false, "body": "deep", "colors": ["#d65a6a", "#f6c7c4"], "pattern": "spots", "speed": 0.8 },
+    { "id": "rockfish", "ko": "조피볼락(우럭)", "en": "Korean rockfish", "sci": "Sebastes schlegelii", "habitats": ["west", "south", "east"], "depth": [10, 100], "lengthCm": 45, "school": false, "body": "chunky", "colors": ["#4b4a46", "#9c968a"], "pattern": "mottled", "speed": 0.5 },
+    { "id": "rock_bream", "ko": "돌돔", "en": "Barred knifejaw", "sci": "Oplegnathus fasciatus", "habitats": ["south", "jeju", "east"], "depth": [1, 30], "lengthCm": 50, "school": false, "body": "deep", "colors": ["#2c2c2c", "#e9e4d6"], "pattern": "bars", "speed": 0.7 },
+    { "id": "damselfish", "ko": "자리돔", "en": "Pearl-spot chromis", "sci": "Chromis notata", "habitats": ["jeju", "south"], "depth": [2, 40], "lengthCm": 15, "school": true, "body": "oval", "colors": ["#4f5f6e", "#c8d4dc"], "pattern": "plain", "speed": 1.1 },
+    { "id": "butterflyfish", "ko": "나비고기", "en": "Butterflyfish", "sci": "Chaetodon auripes", "habitats": ["jeju"], "depth": [1, 30], "lengthCm": 18, "school": false, "body": "disc", "colors": ["#f2c230", "#3a3a3a"], "pattern": "stripe", "speed": 0.7 },
+    { "id": "horse_mackerel", "ko": "전갱이", "en": "Japanese jack mackerel", "sci": "Trachurus japonicus", "habitats": ["south", "jeju", "east"], "depth": [0, 275], "lengthCm": 35, "school": true, "body": "torpedo", "colors": ["#56788a", "#dde7ea"], "pattern": "plain", "speed": 1.3 },
+    { "id": "hairtail", "ko": "갈치", "en": "Largehead hairtail", "sci": "Trichiurus lepturus", "habitats": ["jeju", "south", "west"], "depth": [50, 350], "lengthCm": 100, "school": false, "body": "ribbon", "colors": ["#c9d3da", "#ffffff"], "pattern": "plain", "speed": 0.6 },
+    { "id": "monkfish", "ko": "아귀", "en": "Yellow goosefish", "sci": "Lophius litulon", "habitats": ["west", "south", "east"], "depth": [25, 560], "lengthCm": 100, "school": false, "body": "flat", "colors": ["#5a4a3c", "#b19e86"], "pattern": "mottled", "speed": 0.3, "bottom": true },
+    { "id": "sandfish", "ko": "도루묵", "en": "Japanese sandfish", "sci": "Arctoscopus japonicus", "habitats": ["east"], "depth": [100, 400], "lengthCm": 25, "school": true, "body": "slim", "colors": ["#a79b78", "#efe6d0"], "pattern": "mottled", "speed": 0.8 }
+  ]
+}
