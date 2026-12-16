@@ -159,7 +159,7 @@ $('record').onclick = async () => {
   else { recorder.start(30); b.textContent = '■ 녹화 멈추고 저장'; b.className = 'rec'; }
 };
 
-// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all 로 바꿔 열 수 있어요)
+// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all, ?capture=1 로 바꿔 열 수 있어요)
 const q = new URLSearchParams(location.search);
 const sea0 = q.get('sea') || 'jeju';
 aq.setHabitat(HABITATS[sea0] ? sea0 : null);
@@ -170,4 +170,12 @@ zoneFilter();
 mixButtons();
 releaseMany(pool(q.get('fill') !== 'all'));
 let hudT = 0;
-aq.start((dt) => { player.tick(dt); if ((hudT += dt) > 0.5) { hudT = 0; hud(); } });
+if (q.get('capture') === '1') {
+  // 프레임 단위로 그리기(영상으로 뽑을 때): 밖에서 window.aquaStep(1/30) 을 부를 때마다 한 프레임 — tools/capture.mjs
+  window.aquaStep = (dt) => { player.tick(dt); aq.step(dt); aq.render(); hud(); };
+  window.aquaPlay = () => player.play(currentScene());
+  document.body.classList.add('capture');
+  aq.resize();
+} else {
+  aq.start((dt) => { player.tick(dt); if ((hudT += dt) > 0.5) { hudT = 0; hud(); } });
+}

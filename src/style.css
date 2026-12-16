@@ -36,3 +36,5 @@ main { position: relative; overflow: hidden; }
 label.check { justify-content: flex-start; }
 label.check input { width: auto; }
 #speciesList .rep { color: #f2c84b; margin-right: 4px; }
+body.capture { grid-template-columns: 1fr; }
+body.capture #panel, body.capture #hud, body.capture #card { display: none; }

@@ -29,6 +29,7 @@ npm test           # 도감·장면 명세 검사
   2. 서식지(해역)별
   3. 한 해역에서 수심을 따라 카메라가 내려가기 (이 모드는 늘 수심대로)
   4. 롱폼 물멍(기본 120분): 위 셋을 한 바퀴로 묶어 길이만큼 되풀이, 음악은 사용자가 고름
+- **헤엄 동작**: 물고기 그림을 세로 띠로 나눠 꼬리 쪽으로 갈수록 크게 물결치게 그림(추가 그림 없이 모든 종에 적용). 몸 모양에 따라 장어형·가자미형·통통한 몸·보통으로 동작이 다름 (`src/aquarium.js` 의 `swimStyle`)
 - 주소로 바로 열기: `?sea=jeju|east|west|south|all` · `?mix=1` · `?fill=all`
 
 ## 도감 데이터 (`src/data/fish.json`)
@@ -50,6 +51,15 @@ python3 tools/import_catalog.py <1단계 fish_catalog.json>   # → src/data/fis
 | `school` `speed` `bottom` `body` `colors` `pattern` | 도감에 없어 목·과와 서식 유형으로 **어림한 값** (무리 여부 · 빠르기 · 바닥 생활 · 시트가 없을 때 그리는 모양) |
 | `sheet` | 3D 시트에서 오린 옆모습(투명 배경, 머리가 오른쪽) `assets/fish/F###.webp` — 있으면 그 그림으로 헤엄치고, 없으면 임시 모양. 제주 어종부터 |
 
+### 앱 화면을 영상으로 뽑기
+
+```bash
+npm i --no-save puppeteer-core && npm start &
+node tools/capture.mjs out.mp4 --sec 60 --query "sea=jeju" [--scene] [--size 1920x1080]
+```
+
+실시간 녹화와 달리 프레임 단위로 찍어 끊김이 없습니다(`?capture=1`). AI 영상 없이도 물멍 영상 초안을 만들 수 있습니다.
+
 ## 영상 파이프라인 (`video/aqua_video.py`)
 
 ```bash
@@ -69,5 +79,5 @@ python3 video/aqua_video.py assemble out/longform --music bgm.mp3      # 이어 
 
 ```
 index.html  src/{main,aquarium,catalog,scene,player,recorder}.js  src/data/fish.json
-tools/{import_catalog.py,cut_sprites.py}   video/aqua_video.py   test/scene.test.js   assets/{fish,concepts}/
+tools/{import_catalog.py,cut_sprites.py,capture.mjs}   video/aqua_video.py   test/scene.test.js   assets/{fish,concepts}/
 ```
