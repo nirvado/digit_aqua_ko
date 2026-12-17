@@ -1,6 +1,6 @@
 {
   "name": "digit-aqua-ko",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "한국 연근해 디지털 수족관 — 도감 물고기를 풀어놓거나 골라 수족관을 만들고, 영상 장면 명세를 내보내는 앱",
   "type": "module",
   "private": true,
@@ -55,7 +55,10 @@
         }
       ],
       "identity": "-",
-      "artifactName": "DigitAqua-${version}-mac-${arch}.${ext}"
+      "artifactName": "DigitAqua-${version}-mac-${arch}.${ext}",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false
     }
-  }
+  },
+  "author": "digit_aqua_ko"
 }
