@@ -15,7 +15,7 @@ const ids = readdirSync(join(root, 'assets/models')).filter((f) => f.endsWith('.
 const viewsFile = join(root, 'assets/fish/views.json');
 const views = existsSync(viewsFile) ? JSON.parse(readFileSync(viewsFile, 'utf8')) : {};
 
-const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome',
+const browser = await puppeteer.launch({ executablePath: process.env.CHROME || (process.platform === 'darwin' ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : '/usr/bin/google-chrome'),
   args: ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'], protocolTimeout: 600000 });
 const page = await browser.newPage();
 page.on('pageerror', (e) => console.log('쪽 오류:', e.message));

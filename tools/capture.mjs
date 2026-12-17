@@ -14,7 +14,7 @@ const fps = Number(opt('fps', 30));
 const [w, h] = opt('size', '1920x1080').split('x').map(Number);
 const url = `${opt('url', 'http://localhost:5173/')}?capture=1&${opt('query', '')}`;
 
-const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', args: ['--no-sandbox', '--disable-gpu', '--hide-scrollbars'] });
+const browser = await puppeteer.launch({ executablePath: process.env.CHROME || (process.platform === 'darwin' ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : '/usr/bin/google-chrome'), args: ['--no-sandbox', '--disable-gpu', '--hide-scrollbars'] });
 const page = await browser.newPage();
 await page.setViewport({ width: w, height: h, deviceScaleFactor: 1 });
 await page.goto(url, { waitUntil: 'load' });

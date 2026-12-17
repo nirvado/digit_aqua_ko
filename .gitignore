@@ -3,3 +3,4 @@ node_modules/
 *.webm
 __pycache__/
 projects/
+dist/

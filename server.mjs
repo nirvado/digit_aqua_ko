@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.argv[process.argv.indexOf('--port') + 1]) || Number(process.env.PORT) || 5173;
-const PROJECTS = join(ROOT, 'projects');
+const PROJECTS = process.env.AQUA_PROJECTS || join(ROOT, 'projects'); // 데스크탑 앱은 ~/Documents/DigitAqua 를 씀
 const CONFIG = join(PROJECTS, 'config.json');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.glb': 'model/gltf-binary',
@@ -110,7 +110,8 @@ function run(project, step, opt = {}) {
   const id = String(++seq);
   const job = { id, project: name, step, state: 'running', log: '', started: Date.now() };
   jobs.set(id, job);
-  const p = spawn(cmd, args, { cwd: ROOT, env: { ...process.env, PYTHONUNBUFFERED: '1' } });
+  // 데스크탑 앱(Electron) 안에서는 앱 실행 파일을 Node 로 돌려 써요
+  const p = spawn(cmd, args, { cwd: ROOT, env: { ...process.env, PYTHONUNBUFFERED: '1', ...(process.versions.electron ? { ELECTRON_RUN_AS_NODE: '1' } : {}) } });
   job.stop = () => { if (job.state === 'running') { job.state = 'failed'; job.log += '\n멈췄어요.'; p.kill(); } };
   const add = (b) => { job.log = (job.log + b.toString()).slice(-20000); };
   p.stdout.on('data', add);
@@ -156,8 +157,10 @@ async function api(req, res, path) {
 
 function file(req, res, path) {
   const rel = normalize(decodeURIComponent(path)).replace(/^([/\\])+/, '');
-  const full = resolve(ROOT, rel || 'index.html');
-  if (full !== ROOT && !full.startsWith(ROOT + sep)) { res.writeHead(403); return res.end(); }
+  const inProjects = rel === 'projects' || rel.startsWith('projects' + sep);   // 작품 폴더는 앱 밖에 있을 수 있어요
+  const base = inProjects ? PROJECTS : ROOT;
+  const full = resolve(base, inProjects ? rel.slice(9) : rel || 'index.html');
+  if (full !== base && !full.startsWith(base + sep)) { res.writeHead(403); return res.end(); }
   let st;
   try { st = statSync(full); } catch { res.writeHead(404); return res.end('없는 파일'); }
   const target = st.isDirectory() ? join(full, 'index.html') : full;

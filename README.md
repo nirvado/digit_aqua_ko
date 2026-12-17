@@ -19,6 +19,19 @@ npm test           # 도감·장면 명세 검사
 
 빌드 단계가 없습니다(브라우저 ES 모듈 + 2D 캔버스, 3D 보기는 three.js). 영상 작업에는 Python 3 와 ffmpeg, 앱 화면 영상 뽑기에는 크롬이 필요합니다.
 
+## 데스크탑 앱 (맥)
+
+```bash
+npm install
+npm run app          # 창으로 바로 열기
+npm run dist:mac     # 맥에서 dist/ 에 .dmg · .zip 만들기 (Apple Silicon)
+```
+
+- GitHub 의 Actions 탭 `mac-app` 이 같은 빌드를 돌려 Artifacts 에 올립니다.
+- 작품(장면·컷·완성 영상)은 `~/Documents/DigitAqua/` 에 저장됩니다(메뉴 파일 > 작품 폴더 열기).
+- Apple 개발자 서명이 없는 앱이라 처음 열 때 한 번, 앱을 오른쪽 클릭해 「열기」를 고르거나 시스템 설정 > 개인정보 보호 및 보안에서 「그래도 열기」를 눌러야 합니다.
+- 영상 컷·합성은 맥에 깔린 `python3` 와 `ffmpeg`(Homebrew), 앱 화면으로 영상 뽑기는 Google Chrome 을 씁니다.
+
 ## 수족관 화면의 기준
 
 - 배경은 해역별 실제 배경 그림(`assets/backgrounds/<east|west|south|jeju>.jpg`)입니다.
