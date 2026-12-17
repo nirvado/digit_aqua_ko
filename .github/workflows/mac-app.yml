@@ -21,15 +21,15 @@ jobs:
       - run: npm run dist:mac -- --publish never
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
-      - name: 서명 확인과 실행 시험(5초 동안 꺼지지 않는지)
+      - name: 실행 시험(8초 동안 꺼지지 않는지)
         run: |
-          APP="dist/mac-arm64/디지털 수족관.app"
-          codesign -dv --verbose=2 "$APP" 2>&1 | grep -E "flags|Signature|TeamIdentifier" || true
-          "$APP/Contents/MacOS/디지털 수족관" > run.log 2>&1 &
-          PID=$!
-          sleep 8
-          if kill -0 $PID 2>/dev/null; then echo "실행 유지됨"; kill $PID; else echo "꺼짐"; cat run.log; exit 1; fi
-          cat run.log
+          APP="dist/mac-arm64/DigitAqua.app"
+          codesign -dv --verbose=2 "$APP" 2>&1 | grep -E "flags|Signature" || true
+          try() { "$@" > run.log 2>&1 & PID=$!; sleep 8; if kill -0 $PID 2>/dev/null; then kill $PID; echo "유지됨: $1"; return 0; else echo "꺼짐: $1"; cat run.log; return 1; fi; }
+          export ELECTRON_ENABLE_LOGGING=1
+          try "$APP/Contents/MacOS/DigitAqua" || { try npx electron . || true; ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | tail -3; exit 1; }
+          cp -R "$APP" "/tmp/디지털 수족관.app"
+          try "/tmp/디지털 수족관.app/Contents/MacOS/DigitAqua" || echo "::warning::한글 이름 폴더에서는 꺼짐"
       - uses: actions/upload-artifact@v4
         with:
           name: DigitAqua-mac-arm64
