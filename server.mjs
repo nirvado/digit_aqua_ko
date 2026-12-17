@@ -7,6 +7,7 @@ import { spawn } from 'node:child_process';
 import { createReadStream, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, extname, join, normalize, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import * as updater from './updater.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.argv[process.argv.indexOf('--port') + 1]) || Number(process.env.PORT) || 5173;
@@ -23,12 +24,12 @@ const slug = (s) => String(s || '').trim().replace(/[^\p{L}\p{N}_-]+/gu, '_').re
 const config = () => ({ haloDir: process.env.HALO_DIR || '', python: 'python3', ...readJson(CONFIG, {}) });
 
 // ── 단계별 진행 상태 ──────────────────────────────────────
-const SEAS = ['jeju', 'east', 'west', 'south'];
+const SEAS = ['jeju', 'dokdo', 'east', 'west', 'south'];
 
 function status() {
   const data = readJson(join(ROOT, 'src', 'data', 'fish.json'), { species: [] });
-  const sprites = new Set(list(join(ROOT, 'assets', 'fish'), /^F\d+\.webp$/).map((n) => n.slice(0, -5)));
-  const models = new Set(list(join(ROOT, 'assets', 'models'), /^F\d+\.glb$/).map((n) => n.slice(0, -4)));
+  const sprites = new Set(list(join(ROOT, 'assets', 'fish'), /^[A-Z]{1,2}\d+\.webp$/).map((n) => n.slice(0, -5)));
+  const models = new Set(list(join(ROOT, 'assets', 'models'), /^[A-Z]{1,2}\d+\.glb$/).map((n) => n.slice(0, -4)));
   const species = data.species.map((s) => ({
     id: s.id, cid: s.catalogId, ko: s.ko, sci: s.sci, habitats: s.habitats, rep: s.rep || [], body: s.body,
     sheet: !!s.hasSheet || sprites.has(s.catalogId), sprite: sprites.has(s.catalogId), model: models.has(s.catalogId),
@@ -128,6 +129,16 @@ const send = (res, code, v) => { res.writeHead(code, { 'content-type': TYPES['.j
 async function api(req, res, path) {
   if (req.method === 'POST' && (req.headers.origin || '').length && !/^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(req.headers.origin)) return send(res, 403, { error: '다른 곳에서 온 요청이에요' });
   if (path === '/api/status') return send(res, 200, status());
+  // 앱 업데이트(설정 창)
+  if (path === '/api/update') return send(res, 200, updater.status());
+  if (path.startsWith('/api/update/') && req.method === 'POST') {
+    const act = path.slice(12);
+    if (act === 'check') return send(res, 200, await updater.check());
+    if (act === 'download') return send(res, 200, await updater.download());
+    if (act === 'install') return send(res, 200, updater.install());
+    if (act === 'pull') return send(res, 200, await updater.pull());
+    if (act === 'open') { globalThis.aquaOpen?.(updater.status().page); return send(res, 200, updater.status()); }
+  }
   if (path === '/api/projects' && req.method === 'POST') {
     const b = await body(req);
     const name = slug(b.name);

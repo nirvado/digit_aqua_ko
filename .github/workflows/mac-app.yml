@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths: ['electron/**', 'package.json', '.github/workflows/mac-app.yml']
 permissions:
-  contents: read
+  contents: write   # Release 에 dmg 를 올림(앱 안 업데이트가 여기서 받아 감)
 jobs:
   build:
     runs-on: macos-latest
@@ -29,7 +29,7 @@ jobs:
           PID=$!
           sleep 8
           kill -0 $PID 2>/dev/null || { echo "꺼짐"; cat run.log; exit 1; }
-          for f in "" src/main.js src/studio.js src/viewer3d.js vendor/three/build/three.module.js vendor/three/build/three.core.js \
+          for f in "" src/main.js src/studio.js src/viewer3d.js src/settings.js api/update assets/models/DA001.glb assets/fish/DA001.webp vendor/three/build/three.module.js vendor/three/build/three.core.js \
                    vendor/three/addons/loaders/GLTFLoader.js vendor/three/addons/controls/OrbitControls.js vendor/three/addons/utils/BufferGeometryUtils.js \
                    vendor/three/addons/utils/SkeletonUtils.js assets/models/F158.glb assets/fish/F158.webp assets/backgrounds/jeju.jpg api/status; do
             code=$(curl -s -o /dev/null -w "%{http_code}" "http://127.0.0.1:5199/$f")
@@ -43,5 +43,18 @@ jobs:
           name: DigitAqua-mac-arm64
           path: |
             dist/*.dmg
-            dist/*.zip
           if-no-files-found: error
+      - name: Release 에 올리기(앱 안 「업데이트 확인」이 찾는 곳)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(node -p "require('./package.json').version")
+          if gh release view "v$V" >/dev/null 2>&1; then
+            gh release upload "v$V" dist/*.dmg --clobber
+          else
+            gh release create "v$V" dist/*.dmg --target "$GITHUB_SHA" --title "v$V" \
+              --notes "$(git log -1 --pretty=%s)
+
+          Apple 개발자 서명이 없는 빌드(임시 서명)입니다. 앱 안의 설정 → 앱 업데이트로 설치하거나, dmg 를 직접 받았다면 처음 한 번 「그래도 열기」가 필요합니다."
+          fi

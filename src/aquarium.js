@@ -26,7 +26,7 @@ const sprites = new Map(); // id -> HTMLImageElement (3D 물고기 시트가 있
 // 바다 배경 그림(해역마다 한 장, assets/backgrounds/<해역>.jpg). 전체 바다는 남해 그림을 씀.
 const backgrounds = new Map();
 function background(code) {
-  const key = code || 'south';
+  const key = habitatMeta(code).bg || code || 'south';
   let img = backgrounds.get(key);
   if (!img) {
     img = new Image();
@@ -139,7 +139,9 @@ class Fish {
     this.vy = 0;
     this.phase = rand(0, TAU);
     this.flat = sp.view === 'top';       // 바닥에 붙어 사는 종(위에서 본 그림)
-    if (this.flat) {
+    this.rooted = sp.kind === 'rooted' || (sp.kind === 'still' && sp.view === 'front');  // 바닥에 붙어 서서 흔들리는 종(해조·말미잘): 옆에서 본 그림
+    this.floor = this.flat || this.rooted;
+    if (this.floor) {
       this.u = Math.random();            // 바닥의 앞뒤 자리(0 = 멀리, 1 = 가까이)
       this.z = lerp(0.5, 1.15, this.u);
       this.rest = rand(0, 12);           // 남은 쉬는 시간(초)
@@ -151,13 +153,14 @@ class Fish {
   }
 
   /** 화면에 그릴 몸길이(px): 실제 몸길이 × 화면 배율 × 앞뒤 거리 */
-  size(aq) { return Math.max(5, this.sp.lengthCm * ADULT * aq.pxPerCm * this.z); }
+  size(aq) { return Math.max(5, this.sp.lengthCm * (this.sp.sizeTypical ? 1 : ADULT) * aq.pxPerCm * this.z); }
 
   // 바닥에 붙어 사는 종: 대부분 가만히 있다가 가끔 바닥을 스치듯 조금 옮겨 가요
   updateFlat(dt, aq) {
     const sp = this.sp;
     const maxV = sp.speed * 45 * this.z;
     let target = 0;
+    if (this.rooted || sp.kind === 'still') this.rest = 99;   // 붙어 사는 종은 자리를 옮기지 않음
     if (this.rest > 0) {
       this.rest -= dt;
       if (this.rest <= 0) { this.glide = rand(3, 8); if (Math.random() < 0.4) this.dir *= -1; }
@@ -179,7 +182,7 @@ class Fish {
   update(dt, aq, mates) {
     const sp = this.sp;
     this.len = this.size(aq);
-    if (this.flat) return this.updateFlat(dt, aq);
+    if (this.floor) return this.updateFlat(dt, aq);
     // 목표 수심대 안에 머물기 (섞어 풀기면 바다 전체가 범위)
     const [d0, d1] = aq.rangeOf(sp);
     const top = aq.depthToY(d0);
@@ -235,6 +238,7 @@ class Fish {
    */
   draw(g, aq) {
     const sp = this.sp;
+    if (this.rooted) return this.drawRooted(g, aq);
     const dir = this.dir;
     const fog = clamp((1.15 - this.z) * 0.9 + aq.darkness * 0.5, 0, 0.75);
     const sheet = sprites.get(sp.id);
@@ -287,7 +291,23 @@ class Fish {
     g.restore();
   }
 
+  // 바닥에 붙어 선 종: 그림을 가로 띠로 나눠 위로 갈수록 크게 좌우로 흔들어요(밑동은 고정)
+  drawRooted(g, aq) {
+    const img = sprites.get(this.sp.id) || shapeSprite(this.sp);
+    const k = this.len / Math.max(img.width, img.height);
+    const w = img.width * k, h = img.height * k;
+    const n = Math.round(clamp(h / 6, 6, 28));
+    const sh = img.height / n, dh = h / n;
+    const amp = this.sp.kind === 'still' ? 0 : Math.min(w, h) * 0.07;   // 따개비·해면은 흔들리지 않음
+    for (let i = 0; i < n; i++) {
+      const t = 1 - (i + 0.5) / n;                           // 0 = 밑동, 1 = 꼭대기
+      const dx = amp * t * t * Math.sin(this.phase * 1.6 - t * 1.8);
+      g.drawImage(img, 0, i * sh, img.width, sh, this.x - w / 2 + dx, this.y - h + i * dh, w, dh + 0.6);
+    }
+  }
+
   hit(px, py) {
+    if (this.rooted) return Math.abs(px - this.x) < Math.max(8, this.len * 0.4) && py < this.y + 6 && py > this.y - this.len;
     return Math.abs(px - this.x) < this.len * 0.55 && Math.abs(py - this.y) < Math.max(8, this.len * (this.flat ? 0.2 : 0.3));
   }
 }
@@ -358,7 +378,7 @@ export class Aquarium {
   /** 수심대로 ↔ 섞어서 */
   setMix(on) {
     this.mixDepth = !!on;
-    for (const f of this.fish) if (!f.flat) f.y = this.homeY(f.sp);
+    for (const f of this.fish) if (!f.floor) f.y = this.homeY(f.sp);
   }
   get seaDepth() { return this.meta.maxDepth; }
 
@@ -408,7 +428,7 @@ export class Aquarium {
   }
 
   // 그리는 순서: 바닥에 누운 종을 먼저(먼 것부터), 그 위에 헤엄치는 종(먼 것부터)
-  sortFish() { this.fish.sort((a, b) => (b.flat - a.flat) || (a.z - b.z)); }
+  sortFish() { this.fish.sort((a, b) => (b.floor - a.floor) || (a.z - b.z)); }
 
   remove(id) {
     this.fish = this.fish.filter((f) => f.sp.id !== id);

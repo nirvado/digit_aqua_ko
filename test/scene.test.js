@@ -19,7 +19,7 @@ test('해역·수심 거르기', () => {
   assert.ok(filterSpecies(species, { habitats: ['jeju'] }).every((s) => s.habitats.includes('jeju')));
   const deep = filterSpecies(species, { depth: [300, 600] });
   assert.ok(deep.every((s) => s.depth[1] >= 300));
-  assert.equal(Object.keys(groupByHabitat(species)).length, 4);
+  assert.equal(Object.keys(groupByHabitat(species)).length, 5);
   assert.ok(groupByDepth(species, 'east').length >= 2);
   const rep = filterSpecies(species, { habitats: ['jeju'], repOnly: true });
   assert.ok(rep.length > 0 && rep.length < filterSpecies(species, { habitats: ['jeju'] }).length);
@@ -34,7 +34,7 @@ test('모드별 장면 명세', () => {
   assert.equal(all.segments[0].species.length, species.length);
 
   const hab = buildScene({ mode: 'habitat', species });
-  assert.deepEqual(hab.segments.map((s) => s.habitat).sort(), ['east', 'jeju', 'south', 'west']);
+  assert.deepEqual(hab.segments.map((s) => s.habitat).sort(), ['dokdo', 'east', 'jeju', 'south', 'west']);
 
   const dep = buildScene({ mode: 'depth', species, habitat: 'east' });
   assert.ok(dep.segments.every((s) => s.camera.type === 'descend'));

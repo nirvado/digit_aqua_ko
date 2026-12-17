@@ -15,6 +15,7 @@
     <button data-tab="aqua" class="on">수족관</button>
     <button data-tab="studio">제작</button>
     <button id="hidePanel" title="패널 숨기기 / 보이기 (H)">바다만 보기</button>
+    <button id="openSettings" title="설정 · 업데이트">설정<i id="updDot" hidden></i></button>
   </nav>
   <div id="aquaView" class="view">
   <aside id="panel">
@@ -81,6 +82,33 @@
   </main>
   </div>
   <div id="studioView" class="view" hidden></div>
+
+  <div id="settings" hidden>
+    <div class="sheet">
+      <button id="closeSettings" class="ghost x" title="닫기">×</button>
+      <h3>설정</h3>
+      <h2>앱 업데이트</h2>
+      <div class="upd-vers">
+        <div><small>지금 버전</small><b id="updCur">-</b></div>
+        <div><small>GitHub 최신 버전</small><b id="updLatest">-</b></div>
+      </div>
+      <p id="updMsg" class="muted"></p>
+      <div class="upd-bar" id="updBarWrap" hidden><i id="updBar"></i></div>
+      <div class="row">
+        <button id="updCheck">업데이트 확인</button>
+        <button id="updGet" class="on" hidden>내려받아 설치</button>
+        <button id="updInstall" class="on" hidden>지금 설치하고 다시 열기</button>
+        <button id="updPage" class="ghost">내려받기 쪽 열기</button>
+      </div>
+      <pre id="updNotes" hidden></pre>
+      <div id="updGit" hidden>
+        <h2>GitHub 업데이트 (내려받은 저장소)</h2>
+        <p class="muted">저장소 폴더에서 npm start 로 쓰는 중이에요. GitHub 의 최신 코드를 받아 옵니다(git pull). 받은 뒤 화면을 새로 고쳐요.</p>
+        <div class="row"><button id="updPull">GitHub에서 최신 코드 받기</button></div>
+        <pre id="updPullLog" hidden></pre>
+      </div>
+    </div>
+  </div>
 
   <script type="module" src="src/main.js"></script>
 </body>

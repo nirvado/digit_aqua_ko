@@ -14,8 +14,8 @@ if (!src) { console.error('GLB 폴더를 주세요'); process.exit(1); }
 const out = join(root, 'assets', 'models');
 mkdirSync(out, { recursive: true });
 let made = 0, kept = 0, failed = 0;
-for (const f of readdirSync(src).filter((n) => /^F\d+.*\.glb$/.test(n)).sort()) {
-  const id = f.match(/^(F\d+)/)[1];
+for (const f of readdirSync(src).filter((n) => /^[A-Z]{1,2}\d+.*\.glb$/.test(n)).sort()) {
+  const id = f.match(/^([A-Z]{1,2}\d+)/)[1];
   const dst = join(out, id + '.glb');
   if (!force && existsSync(dst) && statSync(dst).mtimeMs >= statSync(join(src, f)).mtimeMs) { kept++; continue; }
   try {

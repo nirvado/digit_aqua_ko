@@ -1,6 +1,6 @@
 // 제작 화면: 도감 → 3D 시트 → 블렌더 3D 모델 → 수족관 장면 → 영상 컷 → 합성 을 단계별로 보고 돌려요.
 // 진행 상태와 작업 실행은 server.mjs 의 API(/api/…)가 맡아요.
-const SEA = { jeju: '제주', east: '동해', west: '서해', south: '남해' };
+const SEA = { jeju: '제주', dokdo: '독도', east: '동해', west: '서해', south: '남해' };
 const MODE = { all: '모든 물고기를 하나의 바다에', habitat: '서식지별', depth: '수심 따라 내려가기', longform: '롱폼 물멍' };
 const STEPS = [
   { n: 1, title: '도감 분류', sub: '종·해역·수심' },

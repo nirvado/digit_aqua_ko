@@ -2503,12 +2503,14 @@
    "habitats": [
     "south",
     "east",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "depth": [
     5,
@@ -2684,12 +2686,14 @@
    "habitats": [
     "south",
     "east",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "depth": [
     0,
@@ -3128,7 +3132,8 @@
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "rep": [],
    "depth": [
@@ -3233,7 +3238,8 @@
    "family": "Sebastidae",
    "familyKo": "볼락과",
    "habitats": [
-    "east"
+    "east",
+    "dokdo"
    ],
    "rep": [],
    "depth": [
@@ -3754,13 +3760,15 @@
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "depth": [
     0,
@@ -4532,11 +4540,13 @@
    "familyKo": "바리과",
    "habitats": [
     "south",
-    "east"
+    "east",
+    "dokdo"
    ],
    "rep": [
     "south",
-    "east"
+    "east",
+    "dokdo"
    ],
    "depth": [
     1,
@@ -4642,11 +4652,13 @@
    "familyKo": "바리과",
    "habitats": [
     "south",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "rep": [
     "south",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "depth": [
     20,
@@ -6455,13 +6467,15 @@
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "depth": [
     0,
@@ -6533,13 +6547,15 @@
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "depth": [
     0,
@@ -6776,12 +6792,14 @@
    "habitats": [
     "south",
     "east",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "depth": [
     2,
@@ -6902,12 +6920,14 @@
    "habitats": [
     "south",
     "east",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
-    "jeju"
+    "jeju",
+    "dokdo"
    ],
    "depth": [
     0,
@@ -8925,13 +8945,15 @@
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "depth": [
     10,
@@ -9887,13 +9909,15 @@
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "depth": [
     0,
@@ -9931,13 +9955,15 @@
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "rep": [
     "south",
     "east",
     "jeju",
-    "west"
+    "west",
+    "dokdo"
    ],
    "depth": [
     5,
@@ -10396,6 +10422,5930 @@
    "sheet": "assets/fish/F272.webp",
    "hasSheet": true,
    "model": "assets/models/F272.glb"
+  },
+  {
+   "id": "da001",
+   "catalogId": "DA001",
+   "page": 10,
+   "group": "해조류",
+   "ko": "옥덩굴",
+   "en": "Caulerpa okamurae",
+   "sci": "Caulerpa okamurae",
+   "order": "",
+   "family": "",
+   "familyKo": "녹조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "녹조류 · 촬영 서도외곽 15m",
+   "sheet": "assets/fish/DA001.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA001.glb"
+  },
+  {
+   "id": "da002",
+   "catalogId": "DA002",
+   "page": 11,
+   "group": "해조류",
+   "ko": "청각",
+   "en": "Codium fragile",
+   "sci": "Codium fragile",
+   "order": "",
+   "family": "",
+   "familyKo": "녹조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "녹조류 · 촬영 가제바위 8m",
+   "sheet": "assets/fish/DA002.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA002.glb"
+  },
+  {
+   "id": "da003",
+   "catalogId": "DA003",
+   "page": 12,
+   "group": "해조류",
+   "ko": "쇠꼬리산말",
+   "en": "Desmarestia viridis",
+   "sci": "Desmarestia viridis",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 90.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 큰가제바위 15m",
+   "sheet": "assets/fish/DA003.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA003.glb"
+  },
+  {
+   "id": "da004",
+   "catalogId": "DA004",
+   "page": 13,
+   "group": "해조류",
+   "ko": "주름뼈대그물말",
+   "en": "Dictyopteris undulata",
+   "sci": "Dictyopteris undulata",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 독립문 5-15m",
+   "sheet": "assets/fish/DA004.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA004.glb"
+  },
+  {
+   "id": "da005",
+   "catalogId": "DA005",
+   "page": 14,
+   "group": "해조류",
+   "ko": "참가죽그물바탕말",
+   "en": "Dictyota coriacea",
+   "sci": "Dictyota coriacea",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 독립문 저조선-5m",
+   "sheet": "assets/fish/DA005.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA005.glb"
+  },
+  {
+   "id": "da006",
+   "catalogId": "DA006",
+   "page": 15,
+   "group": "해조류",
+   "ko": "개그물바탕말",
+   "en": "Rugulopteryx okamurae",
+   "sci": "Rugulopteryx okamurae",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 큰가제바위 저조선-5m",
+   "sheet": "assets/fish/DA006.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA006.glb"
+  },
+  {
+   "id": "da007",
+   "catalogId": "DA007",
+   "page": 16,
+   "group": "해조류",
+   "ko": "불레기말",
+   "en": "Colpomenia sinuosa",
+   "sci": "Colpomenia sinuosa",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 큰가제바위 저조선-5m",
+   "sheet": "assets/fish/DA007.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA007.glb"
+  },
+  {
+   "id": "da008",
+   "catalogId": "DA008",
+   "page": 17,
+   "group": "해조류",
+   "ko": "괭생이모자반",
+   "en": "Sargassum horneri",
+   "sci": "Sargassum horneri",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 큰가제바위 3-10m",
+   "sheet": "assets/fish/DA008.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA008.glb"
+  },
+  {
+   "id": "da009",
+   "catalogId": "DA009",
+   "page": 18,
+   "group": "해조류",
+   "ko": "쌍발이모자반",
+   "en": "Sargassum patens",
+   "sci": "Sargassum patens",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 해녀바위 10m",
+   "sheet": "assets/fish/DA009.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA009.glb"
+  },
+  {
+   "id": "da010",
+   "catalogId": "DA010",
+   "page": 19,
+   "group": "해조류",
+   "ko": "알쏭이모자반",
+   "en": "Sargassum confusum",
+   "sci": "Sargassum confusum",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 독도선착장 5m",
+   "sheet": "assets/fish/DA010.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA010.glb"
+  },
+  {
+   "id": "da011",
+   "catalogId": "DA011",
+   "page": 20,
+   "group": "해조류",
+   "ko": "짝잎모자반",
+   "en": "Sargassum hemiphyllum",
+   "sci": "Sargassum hemiphyllum",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 독립문 0-5m",
+   "sheet": "assets/fish/DA011.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA011.glb"
+  },
+  {
+   "id": "da012",
+   "catalogId": "DA012",
+   "page": 21,
+   "group": "해조류",
+   "ko": "미역",
+   "en": "Undaria pinnatifida",
+   "sci": "Undaria pinnatifida",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 독립문 10m",
+   "sheet": "assets/fish/DA012.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA012.glb"
+  },
+  {
+   "id": "da013",
+   "catalogId": "DA013",
+   "page": 22,
+   "group": "해조류",
+   "ko": "감태",
+   "en": "Ecklonia cava",
+   "sci": "Ecklonia cava",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 100.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 독립문 5-15m",
+   "sheet": "assets/fish/DA013.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA013.glb"
+  },
+  {
+   "id": "da014",
+   "catalogId": "DA014",
+   "page": 23,
+   "group": "해조류",
+   "ko": "대황",
+   "en": "Eisenia bicyclis",
+   "sci": "Eisenia bicyclis",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 동도 부채바위 20m",
+   "sheet": "assets/fish/DA014.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA014.glb"
+  },
+  {
+   "id": "da015",
+   "catalogId": "DA015",
+   "page": 24,
+   "group": "해조류",
+   "ko": "줄의관말",
+   "en": "Carpomitra costata",
+   "sci": "Carpomitra costata",
+   "order": "",
+   "family": "",
+   "familyKo": "갈조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갈조류 · 촬영 큰가제바위 10-15m",
+   "sheet": "assets/fish/DA015.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA015.glb"
+  },
+  {
+   "id": "da016",
+   "catalogId": "DA016",
+   "page": 25,
+   "group": "해조류",
+   "ko": "애기서실",
+   "en": "Laurencia venusta",
+   "sci": "Laurencia venusta",
+   "order": "",
+   "family": "",
+   "familyKo": "홍조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "홍조류 · 촬영 큰가제바위 조간대-2m",
+   "sheet": "assets/fish/DA016.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA016.glb"
+  },
+  {
+   "id": "da017",
+   "catalogId": "DA017",
+   "page": 26,
+   "group": "해조류",
+   "ko": "참화살깃산호말",
+   "en": "Alatocladia modesta",
+   "sci": "Alatocladia modesta",
+   "order": "",
+   "family": "",
+   "familyKo": "홍조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "홍조류 · 촬영 큰가제바위 5m",
+   "sheet": "assets/fish/DA017.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA017.glb"
+  },
+  {
+   "id": "da018",
+   "catalogId": "DA018",
+   "page": 27,
+   "group": "해조류",
+   "ko": "고리마디게발",
+   "en": "Amphiroa beauvoisii",
+   "sci": "Amphiroa beauvoisii",
+   "order": "",
+   "family": "",
+   "familyKo": "홍조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "홍조류 · 촬영 독립문 0-3m",
+   "sheet": "assets/fish/DA018.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA018.glb"
+  },
+  {
+   "id": "da019",
+   "catalogId": "DA019",
+   "page": 28,
+   "group": "해조류",
+   "ko": "우뭇가사리",
+   "en": "Gelidium elegans",
+   "sci": "Gelidium elegans",
+   "order": "",
+   "family": "",
+   "familyKo": "홍조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "홍조류 · 촬영 독립문 저조선-5m",
+   "sheet": "assets/fish/DA019.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA019.glb"
+  },
+  {
+   "id": "da020",
+   "catalogId": "DA020",
+   "page": 29,
+   "group": "해조류",
+   "ko": "진두발",
+   "en": "Chondrus ocellatus",
+   "sci": "Chondrus ocellatus",
+   "order": "",
+   "family": "",
+   "familyKo": "홍조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "홍조류 · 촬영 독립문 0m-저조선",
+   "sheet": "assets/fish/DA020.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA020.glb"
+  },
+  {
+   "id": "da021",
+   "catalogId": "DA021",
+   "page": 30,
+   "group": "해조류",
+   "ko": "참사슬풀",
+   "en": "Champia inkyui",
+   "sci": "Champia inkyui",
+   "order": "",
+   "family": "",
+   "familyKo": "홍조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "홍조류 · 촬영 큰가제바위 0m-저조선",
+   "sheet": "assets/fish/DA021.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA021.glb"
+  },
+  {
+   "id": "da022",
+   "catalogId": "DA022",
+   "page": 31,
+   "group": "해조류",
+   "ko": "엷은잎바위주걱",
+   "en": "Leptofauchea leptophylla",
+   "sci": "Leptofauchea leptophylla",
+   "order": "",
+   "family": "",
+   "familyKo": "홍조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "홍조류 · 촬영 독립문 20m",
+   "sheet": "assets/fish/DA022.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA022.glb"
+  },
+  {
+   "id": "da023",
+   "catalogId": "DA023",
+   "page": 32,
+   "group": "해조류",
+   "ko": "두갈래분홍치",
+   "en": "Rhodymenia intricata",
+   "sci": "Rhodymenia intricata",
+   "order": "",
+   "family": "",
+   "familyKo": "홍조류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "홍조류 · 촬영 독립문 1-3m",
+   "sheet": "assets/fish/DA023.webp",
+   "hasSheet": true,
+   "model": "assets/models/DA023.glb"
+  },
+  {
+   "id": "df001",
+   "catalogId": "DF001",
+   "page": 36,
+   "group": "어류",
+   "ko": "다섯동갈망둑",
+   "en": "Pterogobius zacalles",
+   "sci": "Pterogobius zacalles",
+   "order": "",
+   "family": "",
+   "familyKo": "어류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.5,
+   "kind": "swim",
+   "view": "front",
+   "notes": "어류 · 촬영 가제바위 25m",
+   "sheet": "assets/fish/DF001.webp",
+   "hasSheet": true,
+   "model": "assets/models/DF001.glb"
+  },
+  {
+   "id": "df002",
+   "catalogId": "DF002",
+   "page": 38,
+   "group": "어류",
+   "ko": "별복",
+   "en": "Arothron firmamentum",
+   "sci": "Arothron firmamentum",
+   "order": "",
+   "family": "",
+   "familyKo": "어류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "",
+   "lengthCm": 40.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.5,
+   "kind": "swim",
+   "view": "front",
+   "notes": "어류 · 촬영 서도 앞 보찰바위 25m",
+   "sheet": "assets/fish/DF002.webp",
+   "hasSheet": true,
+   "model": "assets/models/DF002.glb"
+  },
+  {
+   "id": "df003",
+   "catalogId": "DF003",
+   "page": 44,
+   "group": "어류",
+   "ko": "청황베도라치",
+   "en": "Springerichthys bapturus",
+   "sci": "Springerichthys bapturus",
+   "order": "",
+   "family": "",
+   "familyKo": "어류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "",
+   "lengthCm": 7.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.5,
+   "kind": "swim",
+   "view": "front",
+   "notes": "어류 · 촬영 똥여 서쪽 25m",
+   "sheet": "assets/fish/DF003.webp",
+   "hasSheet": true,
+   "model": "assets/models/DF003.glb"
+  },
+  {
+   "id": "df004",
+   "catalogId": "DF004",
+   "page": 47,
+   "group": "어류",
+   "ko": "미역치",
+   "en": "Hypodytes rubripinnis",
+   "sci": "Hypodytes rubripinnis",
+   "order": "",
+   "family": "",
+   "familyKo": "어류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "",
+   "lengthCm": 8.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.5,
+   "kind": "swim",
+   "view": "front",
+   "notes": "어류 · 촬영 동도 구선착장 20m",
+   "sheet": "assets/fish/DF004.webp",
+   "hasSheet": true,
+   "model": "assets/models/DF004.glb"
+  },
+  {
+   "id": "df005",
+   "catalogId": "DF005",
+   "page": 54,
+   "group": "어류",
+   "ko": "노랑촉수",
+   "en": "Upeneus japonicus",
+   "sci": "Upeneus japonicus",
+   "order": "",
+   "family": "",
+   "familyKo": "어류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    38
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "암초",
+   "water": "",
+   "lengthCm": 20.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.5,
+   "kind": "swim",
+   "view": "front",
+   "notes": "어류 · 촬영 동도 부채바위 28m",
+   "sheet": "assets/fish/DF005.webp",
+   "hasSheet": true,
+   "model": "assets/models/DF005.glb"
+  },
+  {
+   "id": "di001",
+   "catalogId": "DI001",
+   "page": 58,
+   "group": "무척추동물",
+   "ko": "호박해면",
+   "en": "Cliona celata",
+   "sci": "Cliona celata",
+   "order": "",
+   "family": "",
+   "familyKo": "해면동물",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 0.5,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "해면동물 · 촬영 가제바위 20m",
+   "sheet": "assets/fish/DI001.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI001.glb"
+  },
+  {
+   "id": "di002",
+   "catalogId": "DI002",
+   "page": 59,
+   "group": "무척추동물",
+   "ko": "불똥해면",
+   "en": "Petrosia corticata",
+   "sci": "Petrosia corticata",
+   "order": "",
+   "family": "",
+   "familyKo": "해면동물",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 12,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "해면동물 · 촬영 가제바위 25m",
+   "sheet": "assets/fish/DI002.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI002.glb"
+  },
+  {
+   "id": "di003",
+   "catalogId": "DI003",
+   "page": 60,
+   "group": "무척추동물",
+   "ko": "넓적끈적해면",
+   "en": "Myxilla setoensis",
+   "sci": "Myxilla setoensis",
+   "order": "",
+   "family": "",
+   "familyKo": "해면동물",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "해면동물 · 촬영 가제바위 외곽 25m",
+   "sheet": "assets/fish/DI003.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI003.glb"
+  },
+  {
+   "id": "di004",
+   "catalogId": "DI004",
+   "page": 61,
+   "group": "무척추동물",
+   "ko": "빨강바다딸기",
+   "en": "Eleutherobia unicolor",
+   "sci": "Eleutherobia unicolor",
+   "order": "",
+   "family": "",
+   "familyKo": "산호류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "산호류 · 촬영 가제바위 25m",
+   "sheet": "assets/fish/DI004.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI004.glb"
+  },
+  {
+   "id": "di005",
+   "catalogId": "DI005",
+   "page": 62,
+   "group": "무척추동물",
+   "ko": "부채뿔산호",
+   "en": "Melithaea japonica",
+   "sci": "Melithaea japonica",
+   "order": "",
+   "family": "",
+   "familyKo": "산호류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "산호류 · 촬영 서도 똥여 18m",
+   "sheet": "assets/fish/DI005.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI005.glb"
+  },
+  {
+   "id": "di006",
+   "catalogId": "DI006",
+   "page": 63,
+   "group": "무척추동물",
+   "ko": "곧은진총산호",
+   "en": "Euplexaura recta",
+   "sci": "Euplexaura recta",
+   "order": "",
+   "family": "",
+   "familyKo": "산호류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    33
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "산호류 · 촬영 가제바위 23m",
+   "sheet": "assets/fish/DI006.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI006.glb"
+  },
+  {
+   "id": "di007",
+   "catalogId": "DI007",
+   "page": 64,
+   "group": "무척추동물",
+   "ko": "유착나무돌산호",
+   "en": "Dendrophyllia cribrosa",
+   "sci": "Dendrophyllia cribrosa",
+   "order": "",
+   "family": "",
+   "familyKo": "산호류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "산호류 · 촬영 서도 외곽 20m",
+   "sheet": "assets/fish/DI007.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI007.glb"
+  },
+  {
+   "id": "di008",
+   "catalogId": "DI008",
+   "page": 65,
+   "group": "무척추동물",
+   "ko": "해변말미잘",
+   "en": "Actinia equina",
+   "sci": "Actinia equina",
+   "order": "",
+   "family": "",
+   "familyKo": "말미잘류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 6,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "말미잘류 · 촬영 구선착장 조간대",
+   "sheet": "assets/fish/DI008.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI008.glb"
+  },
+  {
+   "id": "di009",
+   "catalogId": "DI009",
+   "page": 66,
+   "group": "무척추동물",
+   "ko": "별란말미잘",
+   "en": "Halcurias carlgreni",
+   "sci": "Halcurias carlgreni",
+   "order": "",
+   "family": "",
+   "familyKo": "말미잘류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    38
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 6,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "말미잘류 · 촬영 가제바위 28m",
+   "sheet": "assets/fish/DI009.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI009.glb"
+  },
+  {
+   "id": "di010",
+   "catalogId": "DI010",
+   "page": 67,
+   "group": "무척추동물",
+   "ko": "실꽃말미잘",
+   "en": "Cerianthus filiformis",
+   "sci": "Cerianthus filiformis",
+   "order": "",
+   "family": "",
+   "familyKo": "말미잘류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    37
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 6,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "말미잘류 · 촬영 동도 부채바위 앞 27m",
+   "sheet": "assets/fish/DI010.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI010.glb"
+  },
+  {
+   "id": "di011",
+   "catalogId": "DI011",
+   "page": 68,
+   "group": "무척추동물",
+   "ko": "보석말미잘",
+   "en": "Corynactis viridis",
+   "sci": "Corynactis viridis",
+   "order": "",
+   "family": "",
+   "familyKo": "말미잘류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 6,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "말미잘류 · 촬영 독립문바위 15m",
+   "sheet": "assets/fish/DI011.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI011.glb"
+  },
+  {
+   "id": "di012",
+   "catalogId": "DI012",
+   "page": 69,
+   "group": "무척추동물",
+   "ko": "큰산호붙이히드라",
+   "en": "Solanderia misakinensis",
+   "sci": "Solanderia misakinensis",
+   "order": "",
+   "family": "",
+   "familyKo": "히드라류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "히드라류 · 촬영 가제바위 18m",
+   "sheet": "assets/fish/DI012.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI012.glb"
+  },
+  {
+   "id": "di013",
+   "catalogId": "DI013",
+   "page": 70,
+   "group": "무척추동물",
+   "ko": "흰깃히드라",
+   "en": "Aglaophenia whiteleggei",
+   "sci": "Aglaophenia whiteleggei",
+   "order": "",
+   "family": "",
+   "familyKo": "히드라류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "히드라류 · 촬영 물골 15m",
+   "sheet": "assets/fish/DI013.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI013.glb"
+  },
+  {
+   "id": "di014",
+   "catalogId": "DI014",
+   "page": 71,
+   "group": "무척추동물",
+   "ko": "테히드라",
+   "en": "Sertularella levigata",
+   "sci": "Sertularella levigata",
+   "order": "",
+   "family": "",
+   "familyKo": "히드라류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "히드라류 · 촬영 서도 외곽 25m",
+   "sheet": "assets/fish/DI014.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI014.glb"
+  },
+  {
+   "id": "di015",
+   "catalogId": "DI015",
+   "page": 72,
+   "group": "무척추동물",
+   "ko": "포로시씨마이끼벌레",
+   "en": "Celleporina porosissima",
+   "sci": "Celleporina porosissima",
+   "order": "",
+   "family": "",
+   "familyKo": "태형동물",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "view": "top",
+   "notes": "태형동물 · 촬영 동도 독립문바위 25m",
+   "sheet": "assets/fish/DI015.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI015.glb"
+  },
+  {
+   "id": "di016",
+   "catalogId": "DI016",
+   "page": 73,
+   "group": "무척추동물",
+   "ko": "상어껍질별벌레",
+   "en": "Phascolosoma scolops",
+   "sci": "Phascolosoma scolops",
+   "order": "",
+   "family": "",
+   "familyKo": "성구동물",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "성구동물 · 촬영 가제바위 10m",
+   "sheet": "assets/fish/DI016.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI016.glb"
+  },
+  {
+   "id": "di017",
+   "catalogId": "DI017",
+   "page": 74,
+   "group": "무척추동물",
+   "ko": "거북손",
+   "en": "Pollicipes mitella",
+   "sci": "Pollicipes mitella",
+   "order": "",
+   "family": "",
+   "familyKo": "따개비류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "따개비류 · 촬영 동도 선착장 수면",
+   "sheet": "assets/fish/DI017.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI017.glb"
+  },
+  {
+   "id": "di018",
+   "catalogId": "DI018",
+   "page": 75,
+   "group": "무척추동물",
+   "ko": "삼각따개비",
+   "en": "Balanus trigonus",
+   "sci": "Balanus trigonus",
+   "order": "",
+   "family": "",
+   "familyKo": "따개비류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "따개비류 · 촬영 서도앞 똥여 15m",
+   "sheet": "assets/fish/DI018.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI018.glb"
+  },
+  {
+   "id": "di019",
+   "catalogId": "DI019",
+   "page": 76,
+   "group": "무척추동물",
+   "ko": "빨강따개비",
+   "en": "Megabalanus rosa",
+   "sci": "Megabalanus rosa",
+   "order": "",
+   "family": "",
+   "familyKo": "따개비류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "따개비류 · 촬영 서도앞 똥여 12m",
+   "sheet": "assets/fish/DI019.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI019.glb"
+  },
+  {
+   "id": "di020",
+   "catalogId": "DI020",
+   "page": 77,
+   "group": "무척추동물",
+   "ko": "팔각따개비",
+   "en": "Octomeris sulcata",
+   "sci": "Octomeris sulcata",
+   "order": "",
+   "family": "",
+   "familyKo": "따개비류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "따개비류 · 촬영 가제바위 3m",
+   "sheet": "assets/fish/DI020.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI020.glb"
+  },
+  {
+   "id": "di021",
+   "catalogId": "DI021",
+   "page": 78,
+   "group": "무척추동물",
+   "ko": "조무래기따개비",
+   "en": "Chthamalus challengeri",
+   "sci": "Chthamalus challengeri",
+   "order": "",
+   "family": "",
+   "familyKo": "따개비류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "따개비류 · 촬영 구선착장 조간대",
+   "sheet": "assets/fish/DI021.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI021.glb"
+  },
+  {
+   "id": "di022",
+   "catalogId": "DI022",
+   "page": 79,
+   "group": "무척추동물",
+   "ko": "조개삿갓",
+   "en": "Lepas anserifera",
+   "sci": "Lepas anserifera",
+   "order": "",
+   "family": "",
+   "familyKo": "따개비류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "따개비류 · 촬영 서도 앞 수면",
+   "sheet": "assets/fish/DI022.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI022.glb"
+  },
+  {
+   "id": "di023",
+   "catalogId": "DI023",
+   "page": 80,
+   "group": "무척추동물",
+   "ko": "가재아재비",
+   "en": "Allaxius princeps",
+   "sci": "Allaxius princeps",
+   "order": "",
+   "family": "",
+   "familyKo": "갯가재류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯가재류 · 촬영 가제바위 20m",
+   "sheet": "assets/fish/DI023.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI023.glb"
+  },
+  {
+   "id": "di024",
+   "catalogId": "DI024",
+   "page": 81,
+   "group": "무척추동물",
+   "ko": "솜털묻히",
+   "en": "Metadromia wilsoni",
+   "sci": "Metadromia wilsoni",
+   "order": "",
+   "family": "",
+   "familyKo": "게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    40
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "게류 · 촬영 가제바위 30m",
+   "sheet": "assets/fish/DI024.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI024.glb"
+  },
+  {
+   "id": "di025",
+   "catalogId": "DI025",
+   "page": 82,
+   "group": "무척추동물",
+   "ko": "비단게",
+   "en": "Cyclograpsus intermedius",
+   "sci": "Cyclograpsus intermedius",
+   "order": "",
+   "family": "",
+   "familyKo": "게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "게류 · 촬영 동도 선착장 조간대",
+   "sheet": "assets/fish/DI025.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI025.glb"
+  },
+  {
+   "id": "di026",
+   "catalogId": "DI026",
+   "page": 83,
+   "group": "무척추동물",
+   "ko": "털부채게",
+   "en": "Gaillardiellus orientalis",
+   "sci": "Gaillardiellus orientalis",
+   "order": "",
+   "family": "",
+   "familyKo": "게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "게류 · 촬영 가제바위 25m",
+   "sheet": "assets/fish/DI026.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI026.glb"
+  },
+  {
+   "id": "di027",
+   "catalogId": "DI027",
+   "page": 84,
+   "group": "무척추동물",
+   "ko": "바위게",
+   "en": "Pachygrapsus crassipes",
+   "sci": "Pachygrapsus crassipes",
+   "order": "",
+   "family": "",
+   "familyKo": "게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "게류 · 촬영 가제바위 조간대",
+   "sheet": "assets/fish/DI027.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI027.glb"
+  },
+  {
+   "id": "di028",
+   "catalogId": "DI028",
+   "page": 85,
+   "group": "무척추동물",
+   "ko": "빗참집게",
+   "en": "Pagurus pectinatus",
+   "sci": "Pagurus pectinatus",
+   "order": "",
+   "family": "",
+   "familyKo": "집게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    110
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "집게류 · 촬영 독도외곽 그물 50-100m",
+   "sheet": "assets/fish/DI028.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI028.glb"
+  },
+  {
+   "id": "di029",
+   "catalogId": "DI029",
+   "page": 86,
+   "group": "무척추동물",
+   "ko": "얼룩참집게",
+   "en": "Pagurus rubrior",
+   "sci": "Pagurus rubrior",
+   "order": "",
+   "family": "",
+   "familyKo": "집게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "집게류 · 촬영 가제바위 25m",
+   "sheet": "assets/fish/DI029.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI029.glb"
+  },
+  {
+   "id": "di030",
+   "catalogId": "DI030",
+   "page": 87,
+   "group": "무척추동물",
+   "ko": "붉은눈자루참집게",
+   "en": "Pagurus japonicus",
+   "sci": "Pagurus japonicus",
+   "order": "",
+   "family": "",
+   "familyKo": "집게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "집게류 · 촬영 동도 선착장 2m",
+   "sheet": "assets/fish/DI030.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI030.glb"
+  },
+  {
+   "id": "di031",
+   "catalogId": "DI031",
+   "page": 88,
+   "group": "무척추동물",
+   "ko": "게붙이",
+   "en": "Pachycheles stevensii",
+   "sci": "Pachycheles stevensii",
+   "order": "",
+   "family": "",
+   "familyKo": "게붙이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "게붙이류 · 촬영 가제바위 25m",
+   "sheet": "assets/fish/DI031.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI031.glb"
+  },
+  {
+   "id": "di032",
+   "catalogId": "DI032",
+   "page": 89,
+   "group": "무척추동물",
+   "ko": "끄덕새우",
+   "en": "Rhynchocinetes uritai",
+   "sci": "Rhynchocinetes uritai",
+   "order": "",
+   "family": "",
+   "familyKo": "새우류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "새우류 · 촬영 동도 부채바위 20m",
+   "sheet": "assets/fish/DI032.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI032.glb"
+  },
+  {
+   "id": "di033",
+   "catalogId": "DI033",
+   "page": 90,
+   "group": "무척추동물",
+   "ko": "좁은뿔꼬마새우",
+   "en": "Heptacarpus rectirostris",
+   "sci": "Heptacarpus rectirostris",
+   "order": "",
+   "family": "",
+   "familyKo": "새우류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "새우류 · 촬영 동도 부채바위 15m",
+   "sheet": "assets/fish/DI033.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI033.glb"
+  },
+  {
+   "id": "di034",
+   "catalogId": "DI034",
+   "page": 91,
+   "group": "무척추동물",
+   "ko": "아무르불가사리",
+   "en": "Asterias amurensis",
+   "sci": "Asterias amurensis",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 동도 독립문바위 15m",
+   "sheet": "assets/fish/DI034.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI034.glb"
+  },
+  {
+   "id": "di035",
+   "catalogId": "DI035",
+   "page": 92,
+   "group": "무척추동물",
+   "ko": "팔손이불가사리",
+   "en": "Coscinasterias acutispina",
+   "sci": "Coscinasterias acutispina",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 동도 선착장 2m",
+   "sheet": "assets/fish/DI035.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI035.glb"
+  },
+  {
+   "id": "di036",
+   "catalogId": "DI036",
+   "page": 93,
+   "group": "무척추동물",
+   "ko": "문어다리불가사리",
+   "en": "Plazaster borealis",
+   "sci": "Plazaster borealis",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 서도 앞 보찰바위 25m",
+   "sheet": "assets/fish/DI036.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI036.glb"
+  },
+  {
+   "id": "di037",
+   "catalogId": "DI037",
+   "page": 94,
+   "group": "무척추동물",
+   "ko": "가시불가사리",
+   "en": "Astropecten polyacanthus",
+   "sci": "Astropecten polyacanthus",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 동도 해녀바위 25m",
+   "sheet": "assets/fish/DI037.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI037.glb"
+  },
+  {
+   "id": "di038",
+   "catalogId": "DI038",
+   "page": 95,
+   "group": "무척추동물",
+   "ko": "육질애기불가사리",
+   "en": "Henricia pachyderma",
+   "sci": "Henricia pachyderma",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 독립문바위 20m",
+   "sheet": "assets/fish/DI038.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI038.glb"
+  },
+  {
+   "id": "di039",
+   "catalogId": "DI039",
+   "page": 96,
+   "group": "무척추동물",
+   "ko": "네모애기불가사리",
+   "en": "Henricia regularis",
+   "sci": "Henricia regularis",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 가제바위 20m",
+   "sheet": "assets/fish/DI039.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI039.glb"
+  },
+  {
+   "id": "di040",
+   "catalogId": "DI040",
+   "page": 97,
+   "group": "무척추동물",
+   "ko": "미끈애기불가사리",
+   "en": "Henricia leviuscula",
+   "sci": "Henricia leviuscula",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 가제바위 25m",
+   "sheet": "assets/fish/DI040.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI040.glb"
+  },
+  {
+   "id": "di041",
+   "catalogId": "DI041",
+   "page": 98,
+   "group": "무척추동물",
+   "ko": "애기불가사리",
+   "en": "Henricia nipponica",
+   "sci": "Henricia nipponica",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 동도 선착장 3m",
+   "sheet": "assets/fish/DI041.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI041.glb"
+  },
+  {
+   "id": "di042",
+   "catalogId": "DI042",
+   "page": 99,
+   "group": "무척추동물",
+   "ko": "별불가사리",
+   "en": "Patiria pectinifera",
+   "sci": "Patiria pectinifera",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 동도 부채바위 20m",
+   "sheet": "assets/fish/DI042.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI042.glb"
+  },
+  {
+   "id": "di043",
+   "catalogId": "DI043",
+   "page": 100,
+   "group": "무척추동물",
+   "ko": "입방불가사리",
+   "en": "Pteraster tesselatus",
+   "sci": "Pteraster tesselatus",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 가제바위 25m",
+   "sheet": "assets/fish/DI043.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI043.glb"
+  },
+  {
+   "id": "di044",
+   "catalogId": "DI044",
+   "page": 101,
+   "group": "무척추동물",
+   "ko": "뱀거미불가사리",
+   "en": "Ophiarachnella gorgonia",
+   "sci": "Ophiarachnella gorgonia",
+   "order": "",
+   "family": "",
+   "familyKo": "거미불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "거미불가사리류 · 촬영 동도 선착장 5m",
+   "sheet": "assets/fish/DI044.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI044.glb"
+  },
+  {
+   "id": "di045",
+   "catalogId": "DI045",
+   "page": 102,
+   "group": "무척추동물",
+   "ko": "짧은가시거미불가사리",
+   "en": "Ophiothrix exigua",
+   "sci": "Ophiothrix exigua",
+   "order": "",
+   "family": "",
+   "familyKo": "거미불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "거미불가사리류 · 촬영 동도 선착장 5m",
+   "sheet": "assets/fish/DI045.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI045.glb"
+  },
+  {
+   "id": "di046",
+   "catalogId": "DI046",
+   "page": 103,
+   "group": "무척추동물",
+   "ko": "아팰불가사리",
+   "en": "Aphelasterias japonica",
+   "sci": "Aphelasterias japonica",
+   "order": "",
+   "family": "",
+   "familyKo": "불가사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "불가사리류 · 촬영 동도 부채바위 25m",
+   "sheet": "assets/fish/DI046.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI046.glb"
+  },
+  {
+   "id": "di047",
+   "catalogId": "DI047",
+   "page": 104,
+   "group": "무척추동물",
+   "ko": "범얼룩갯고사리",
+   "en": "Decametra tigrina",
+   "sci": "Decametra tigrina",
+   "order": "",
+   "family": "",
+   "familyKo": "갯고사리류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    37
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갯고사리류 · 촬영 동도 독립문바위 27m",
+   "sheet": "assets/fish/DI047.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI047.glb"
+  },
+  {
+   "id": "di048",
+   "catalogId": "DI048",
+   "page": 105,
+   "group": "무척추동물",
+   "ko": "말똥성게",
+   "en": "Hemicentrotus pulcherrimus",
+   "sci": "Hemicentrotus pulcherrimus",
+   "order": "",
+   "family": "",
+   "familyKo": "성게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "성게류 · 촬영 동도 선착장 3m",
+   "sheet": "assets/fish/DI048.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI048.glb"
+  },
+  {
+   "id": "di049",
+   "catalogId": "DI049",
+   "page": 106,
+   "group": "무척추동물",
+   "ko": "둥근성게",
+   "en": "Mesocentrotus nudus",
+   "sci": "Mesocentrotus nudus",
+   "order": "",
+   "family": "",
+   "familyKo": "성게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 6,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "성게류 · 촬영 서도 앞 보찰바위 25m",
+   "sheet": "assets/fish/DI049.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI049.glb"
+  },
+  {
+   "id": "di050",
+   "catalogId": "DI050",
+   "page": 107,
+   "group": "무척추동물",
+   "ko": "분홍성게",
+   "en": "Pseudocentrotus depressus",
+   "sci": "Pseudocentrotus depressus",
+   "order": "",
+   "family": "",
+   "familyKo": "성게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 6,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "성게류 · 촬영 동도 부채바위 25m",
+   "sheet": "assets/fish/DI050.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI050.glb"
+  },
+  {
+   "id": "di051",
+   "catalogId": "DI051",
+   "page": 108,
+   "group": "무척추동물",
+   "ko": "큰염통성게",
+   "en": "Brissus agassizii",
+   "sci": "Brissus agassizii",
+   "order": "",
+   "family": "",
+   "familyKo": "성게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "성게류 · 촬영 동도 부채바위 25m",
+   "sheet": "assets/fish/DI051.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI051.glb"
+  },
+  {
+   "id": "di052",
+   "catalogId": "DI052",
+   "page": 109,
+   "group": "무척추동물",
+   "ko": "개해삼",
+   "en": "Holothuria hilla",
+   "sci": "Holothuria hilla",
+   "order": "",
+   "family": "",
+   "familyKo": "해삼류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 30.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "해삼류 · 촬영 동도 부채바위 25m",
+   "sheet": "assets/fish/DI052.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI052.glb"
+  },
+  {
+   "id": "di053",
+   "catalogId": "DI053",
+   "page": 110,
+   "group": "무척추동물",
+   "ko": "돌기해삼",
+   "en": "Apostichopus japonicus",
+   "sci": "Apostichopus japonicus",
+   "order": "",
+   "family": "",
+   "familyKo": "해삼류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "해삼류 · 촬영 구선착장 20m",
+   "sheet": "assets/fish/DI053.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI053.glb"
+  },
+  {
+   "id": "di054",
+   "catalogId": "DI054",
+   "page": 111,
+   "group": "무척추동물",
+   "ko": "국화판멍게",
+   "en": "Botryllus tuberatus",
+   "sci": "Botryllus tuberatus",
+   "order": "",
+   "family": "",
+   "familyKo": "멍게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 12,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "멍게류 · 촬영 구선착장 20m",
+   "sheet": "assets/fish/DI054.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI054.glb"
+  },
+  {
+   "id": "di055",
+   "catalogId": "DI055",
+   "page": 112,
+   "group": "무척추동물",
+   "ko": "벼개멍게",
+   "en": "Herdmania mirabilis",
+   "sci": "Herdmania mirabilis",
+   "order": "",
+   "family": "",
+   "familyKo": "멍게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    40
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 12,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "멍게류 · 촬영 가제바위 30m",
+   "sheet": "assets/fish/DI055.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI055.glb"
+  },
+  {
+   "id": "di056",
+   "catalogId": "DI056",
+   "page": 113,
+   "group": "무척추동물",
+   "ko": "미더덕",
+   "en": "Styela clava",
+   "sci": "Styela clava",
+   "order": "",
+   "family": "",
+   "familyKo": "멍게류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    35
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "stand": true,
+   "view": "front",
+   "notes": "멍게류 · 촬영 동도 독립문바위 25m",
+   "sheet": "assets/fish/DI056.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI056.glb"
+  },
+  {
+   "id": "di057",
+   "catalogId": "DI057",
+   "page": 114,
+   "group": "무척추동물",
+   "ko": "큰살파",
+   "en": "Salpa maxima",
+   "sci": "Salpa maxima",
+   "order": "",
+   "family": "",
+   "familyKo": "살파류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 8,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.5,
+   "kind": "swim",
+   "view": "front",
+   "notes": "살파류 · 촬영 동도 독립문바위 20m",
+   "sheet": "assets/fish/DI057.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI057.glb"
+  },
+  {
+   "id": "di058",
+   "catalogId": "DI058",
+   "page": 115,
+   "group": "무척추동물",
+   "ko": "군부",
+   "en": "Liolophura japonica",
+   "sci": "Liolophura japonica",
+   "order": "",
+   "family": "",
+   "familyKo": "군부류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "군부류 · 촬영 가제바위 조간대",
+   "sheet": "assets/fish/DI058.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI058.glb"
+  },
+  {
+   "id": "di059",
+   "catalogId": "DI059",
+   "page": 116,
+   "group": "무척추동물",
+   "ko": "비단군부",
+   "en": "Onithochiton hirasei",
+   "sci": "Onithochiton hirasei",
+   "order": "",
+   "family": "",
+   "familyKo": "군부류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "군부류 · 촬영 동도선착장 2m",
+   "sheet": "assets/fish/DI059.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI059.glb"
+  },
+  {
+   "id": "di060",
+   "catalogId": "DI060",
+   "page": 117,
+   "group": "무척추동물",
+   "ko": "가는줄연두군부",
+   "en": "Ischnochiton boninensis",
+   "sci": "Ischnochiton boninensis",
+   "order": "",
+   "family": "",
+   "familyKo": "군부류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "군부류 · 촬영 동도 부채바위 10m",
+   "sheet": "assets/fish/DI060.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI060.glb"
+  },
+  {
+   "id": "di061",
+   "catalogId": "DI061",
+   "page": 118,
+   "group": "무척추동물",
+   "ko": "연두군부",
+   "en": "Ischnochiton comptus",
+   "sci": "Ischnochiton comptus",
+   "order": "",
+   "family": "",
+   "familyKo": "군부류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "군부류 · 촬영 동도 부채바위 5m",
+   "sheet": "assets/fish/DI061.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI061.glb"
+  },
+  {
+   "id": "di062",
+   "catalogId": "DI062",
+   "page": 119,
+   "group": "무척추동물",
+   "ko": "검은테군소",
+   "en": "Aplysia parvula",
+   "sci": "Aplysia parvula",
+   "order": "",
+   "family": "",
+   "familyKo": "군소류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "군소류 · 촬영 동도 선착장 3m",
+   "sheet": "assets/fish/DI062.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI062.glb"
+  },
+  {
+   "id": "di063",
+   "catalogId": "DI063",
+   "page": 120,
+   "group": "무척추동물",
+   "ko": "군소",
+   "en": "Aplysia kurodai",
+   "sci": "Aplysia kurodai",
+   "order": "",
+   "family": "",
+   "familyKo": "군소류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "군소류 · 촬영 서도 외곽 10m",
+   "sheet": "assets/fish/DI063.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI063.glb"
+  },
+  {
+   "id": "di064",
+   "catalogId": "DI064",
+   "page": 121,
+   "group": "무척추동물",
+   "ko": "말군소",
+   "en": "Aplysia juliana",
+   "sci": "Aplysia juliana",
+   "order": "",
+   "family": "",
+   "familyKo": "군소류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 30.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "군소류 · 촬영 서도 똥여 5m",
+   "sheet": "assets/fish/DI064.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI064.glb"
+  },
+  {
+   "id": "di065",
+   "catalogId": "DI065",
+   "page": 122,
+   "group": "무척추동물",
+   "ko": "왕전복",
+   "en": "Haliotis madaka",
+   "sci": "Haliotis madaka",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 구선착장 20m",
+   "sheet": "assets/fish/DI065.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI065.glb"
+  },
+  {
+   "id": "di066",
+   "catalogId": "DI066",
+   "page": 123,
+   "group": "무척추동물",
+   "ko": "각시수염고둥",
+   "en": "Monoplex parthenopeus",
+   "sci": "Monoplex parthenopeus",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 7.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 가제바위 20m",
+   "sheet": "assets/fish/DI066.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI066.glb"
+  },
+  {
+   "id": "di067",
+   "catalogId": "DI067",
+   "page": 124,
+   "group": "무척추동물",
+   "ko": "주홍토끼고둥",
+   "en": "Sandalia triticea",
+   "sci": "Sandalia triticea",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 가제바위 20m",
+   "sheet": "assets/fish/DI067.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI067.glb"
+  },
+  {
+   "id": "di068",
+   "catalogId": "DI068",
+   "page": 125,
+   "group": "무척추동물",
+   "ko": "큰뱀고둥",
+   "en": "Thylacodes adamsii",
+   "sci": "Thylacodes adamsii",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도 선착장 조간대",
+   "sheet": "assets/fish/DI068.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI068.glb"
+  },
+  {
+   "id": "di069",
+   "catalogId": "DI069",
+   "page": 126,
+   "group": "무척추동물",
+   "ko": "매끈이고둥",
+   "en": "Kelletia lischkei",
+   "sci": "Kelletia lischkei",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 서도 외곽 20m",
+   "sheet": "assets/fish/DI069.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI069.glb"
+  },
+  {
+   "id": "di070",
+   "catalogId": "DI070",
+   "page": 127,
+   "group": "무척추동물",
+   "ko": "보리무륵",
+   "en": "Mitrella bicincta",
+   "sci": "Mitrella bicincta",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 1.5,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 가제바위 5m",
+   "sheet": "assets/fish/DI070.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI070.glb"
+  },
+  {
+   "id": "di071",
+   "catalogId": "DI071",
+   "page": 128,
+   "group": "무척추동물",
+   "ko": "맵사리",
+   "en": "Ceratostoma rorifluum",
+   "sci": "Ceratostoma rorifluum",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도 부채바위 조간대",
+   "sheet": "assets/fish/DI071.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI071.glb"
+  },
+  {
+   "id": "di072",
+   "catalogId": "DI072",
+   "page": 129,
+   "group": "무척추동물",
+   "ko": "탑뿔고둥",
+   "en": "Ergalatax contracta",
+   "sci": "Ergalatax contracta",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도 부채바위 10m",
+   "sheet": "assets/fish/DI072.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI072.glb"
+  },
+  {
+   "id": "di073",
+   "catalogId": "DI073",
+   "page": 130,
+   "group": "무척추동물",
+   "ko": "대수리",
+   "en": "Reishia clavigera",
+   "sci": "Reishia clavigera",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도 선착장 조간대",
+   "sheet": "assets/fish/DI073.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI073.glb"
+  },
+  {
+   "id": "di074",
+   "catalogId": "DI074",
+   "page": 131,
+   "group": "무척추동물",
+   "ko": "두드럭고둥",
+   "en": "Reishia bronni",
+   "sci": "Reishia bronni",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도 선착장 5m",
+   "sheet": "assets/fish/DI074.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI074.glb"
+  },
+  {
+   "id": "di075",
+   "catalogId": "DI075",
+   "page": 132,
+   "group": "무척추동물",
+   "ko": "구슬띠물레고둥",
+   "en": "Engina menkeana",
+   "sci": "Engina menkeana",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 가제바위 20m",
+   "sheet": "assets/fish/DI075.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI075.glb"
+  },
+  {
+   "id": "di076",
+   "catalogId": "DI076",
+   "page": 133,
+   "group": "무척추동물",
+   "ko": "검은점갈비고둥",
+   "en": "Granata lyrata",
+   "sci": "Granata lyrata",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 1.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 가제바위 서북쪽 5m",
+   "sheet": "assets/fish/DI076.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI076.glb"
+  },
+  {
+   "id": "di077",
+   "catalogId": "DI077",
+   "page": 134,
+   "group": "무척추동물",
+   "ko": "누더기팥알고둥",
+   "en": "Homalopoma amussitatum",
+   "sci": "Homalopoma amussitatum",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 1.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 가제바위 15m",
+   "sheet": "assets/fish/DI077.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI077.glb"
+  },
+  {
+   "id": "di078",
+   "catalogId": "DI078",
+   "page": 135,
+   "group": "무척추동물",
+   "ko": "팽이고둥",
+   "en": "Omphalius pfeifferi",
+   "sci": "Omphalius pfeifferi",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 4,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도 선착장 5m",
+   "sheet": "assets/fish/DI078.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI078.glb"
+  },
+  {
+   "id": "di079",
+   "catalogId": "DI079",
+   "page": 136,
+   "group": "무척추동물",
+   "ko": "두줄얼룩고둥",
+   "en": "Cantharidus bisbalteatus",
+   "sci": "Cantharidus bisbalteatus",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 1.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 가제바위 1m",
+   "sheet": "assets/fish/DI079.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI079.glb"
+  },
+  {
+   "id": "di080",
+   "catalogId": "DI080",
+   "page": 137,
+   "group": "무척추동물",
+   "ko": "납작소라",
+   "en": "Pomaulax japonicus",
+   "sci": "Pomaulax japonicus",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 15.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 똥여 서쪽 20m",
+   "sheet": "assets/fish/DI080.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI080.glb"
+  },
+  {
+   "id": "di081",
+   "catalogId": "DI081",
+   "page": 138,
+   "group": "무척추동물",
+   "ko": "소라",
+   "en": "Turbo cornutus",
+   "sci": "Turbo cornutus",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도와 서도 사이 8m",
+   "sheet": "assets/fish/DI081.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI081.glb"
+  },
+  {
+   "id": "di082",
+   "catalogId": "DI082",
+   "page": 139,
+   "group": "무척추동물",
+   "ko": "흰삿갓조개",
+   "en": "Niveotectura pallida",
+   "sci": "Niveotectura pallida",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도 부채바위 10m",
+   "sheet": "assets/fish/DI082.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI082.glb"
+  },
+  {
+   "id": "di083",
+   "catalogId": "DI083",
+   "page": 140,
+   "group": "무척추동물",
+   "ko": "애기삿갓조개",
+   "en": "Cellana toreuma",
+   "sci": "Cellana toreuma",
+   "order": "",
+   "family": "",
+   "familyKo": "고둥류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "고둥류 · 촬영 동도 선착장 조간대",
+   "sheet": "assets/fish/DI083.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI083.glb"
+  },
+  {
+   "id": "di084",
+   "catalogId": "DI084",
+   "page": 141,
+   "group": "무척추동물",
+   "ko": "흰갯민숭달팽이",
+   "en": "Chromodoris orientalis",
+   "sci": "Chromodoris orientalis",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 동도 부채바위 15m",
+   "sheet": "assets/fish/DI084.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI084.glb"
+  },
+  {
+   "id": "di085",
+   "catalogId": "DI085",
+   "page": 142,
+   "group": "무척추동물",
+   "ko": "망사갯민숭달팽이",
+   "en": "Goniobranchus tinctorius",
+   "sci": "Goniobranchus tinctorius",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 가제바위 15m",
+   "sheet": "assets/fish/DI085.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI085.glb"
+  },
+  {
+   "id": "di086",
+   "catalogId": "DI086",
+   "page": 143,
+   "group": "무척추동물",
+   "ko": "점점갯민숭달팽이",
+   "en": "Goniobranchus aureopurpureus",
+   "sci": "Goniobranchus aureopurpureus",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 동도 부채바위 10m",
+   "sheet": "assets/fish/DI086.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI086.glb"
+  },
+  {
+   "id": "di087",
+   "catalogId": "DI087",
+   "page": 144,
+   "group": "무척추동물",
+   "ko": "파랑갯민숭달팽이",
+   "en": "Hypselodoris festiva",
+   "sci": "Hypselodoris festiva",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 가제바위 15m",
+   "sheet": "assets/fish/DI087.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI087.glb"
+  },
+  {
+   "id": "di088",
+   "catalogId": "DI088",
+   "page": 145,
+   "group": "무척추동물",
+   "ko": "여왕갯민숭달팽이",
+   "en": "Dendrodoris krusensternii",
+   "sci": "Dendrodoris krusensternii",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 동도 부채바위 10m",
+   "sheet": "assets/fish/DI088.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI088.glb"
+  },
+  {
+   "id": "di089",
+   "catalogId": "DI089",
+   "page": 146,
+   "group": "무척추동물",
+   "ko": "구름갯민숭달팽이",
+   "en": "Platydoris ellioti",
+   "sci": "Platydoris ellioti",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 7.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 가제바위 10m",
+   "sheet": "assets/fish/DI089.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI089.glb"
+  },
+  {
+   "id": "di090",
+   "catalogId": "DI090",
+   "page": 147,
+   "group": "무척추동물",
+   "ko": "두드럭갯민숭달팽이",
+   "en": "Homoiodoris japonica",
+   "sci": "Homoiodoris japonica",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 가제바위 5m",
+   "sheet": "assets/fish/DI090.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI090.glb"
+  },
+  {
+   "id": "di091",
+   "catalogId": "DI091",
+   "page": 148,
+   "group": "무척추동물",
+   "ko": "눈송이갯민숭이",
+   "en": "Sakuraeolis gerberina",
+   "sci": "Sakuraeolis gerberina",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 가제바위 15m",
+   "sheet": "assets/fish/DI091.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI091.glb"
+  },
+  {
+   "id": "di092",
+   "catalogId": "DI092",
+   "page": 149,
+   "group": "무척추동물",
+   "ko": "하늘소갯민숭이",
+   "en": "Hermissenda crassicornis",
+   "sci": "Hermissenda crassicornis",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 가제바위 10m",
+   "sheet": "assets/fish/DI092.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI092.glb"
+  },
+  {
+   "id": "di093",
+   "catalogId": "DI093",
+   "page": 150,
+   "group": "무척추동물",
+   "ko": "검정갯민숭이",
+   "en": "Protaeolidiella atra",
+   "sci": "Protaeolidiella atra",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 서도 똥여 15m",
+   "sheet": "assets/fish/DI093.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI093.glb"
+  },
+  {
+   "id": "di094",
+   "catalogId": "DI094",
+   "page": 151,
+   "group": "무척추동물",
+   "ko": "예쁜이갯민숭이",
+   "en": "Tritonia festiva",
+   "sci": "Tritonia festiva",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 8.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 가제바위 20m",
+   "sheet": "assets/fish/DI094.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI094.glb"
+  },
+  {
+   "id": "di095",
+   "catalogId": "DI095",
+   "page": 152,
+   "group": "무척추동물",
+   "ko": "올빼미군소붙이",
+   "en": "Pleurobranchaea japonica",
+   "sci": "Pleurobranchaea japonica",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 동도 부채바위 8m",
+   "sheet": "assets/fish/DI095.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI095.glb"
+  },
+  {
+   "id": "di096",
+   "catalogId": "DI096",
+   "page": 153,
+   "group": "무척추동물",
+   "ko": "빨강갯민달팽이",
+   "en": "Berthellina citrina",
+   "sci": "Berthellina citrina",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 서도 똥여 10m",
+   "sheet": "assets/fish/DI096.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI096.glb"
+  },
+  {
+   "id": "di097",
+   "catalogId": "DI097",
+   "page": 154,
+   "group": "무척추동물",
+   "ko": "녹색날씬이갯민숭이붙이",
+   "en": "Elysia abei",
+   "sci": "Elysia abei",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 1.5,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 동도 선착장 5m",
+   "sheet": "assets/fish/DI097.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI097.glb"
+  },
+  {
+   "id": "di098",
+   "catalogId": "DI098",
+   "page": 155,
+   "group": "무척추동물",
+   "ko": "초록날씬이갯민숭이붙이",
+   "en": "Elysia atroviridis",
+   "sci": "Elysia atroviridis",
+   "order": "",
+   "family": "",
+   "familyKo": "갯민숭달팽이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "갯민숭달팽이류 · 촬영 동도 선착장 5m",
+   "sheet": "assets/fish/DI098.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI098.glb"
+  },
+  {
+   "id": "di099",
+   "catalogId": "DI099",
+   "page": 156,
+   "group": "무척추동물",
+   "ko": "긴네모돌조개",
+   "en": "Arca boucardi",
+   "sci": "Arca boucardi",
+   "order": "",
+   "family": "",
+   "familyKo": "조개류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "view": "top",
+   "notes": "조개류 · 촬영 가제바위 20m",
+   "sheet": "assets/fish/DI099.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI099.glb"
+  },
+  {
+   "id": "di100",
+   "catalogId": "DI100",
+   "page": 157,
+   "group": "무척추동물",
+   "ko": "왕복털조개",
+   "en": "Porterius dalli",
+   "sci": "Porterius dalli",
+   "order": "",
+   "family": "",
+   "familyKo": "조개류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "view": "top",
+   "notes": "조개류 · 촬영 서도 똥여, 20m",
+   "sheet": "assets/fish/DI100.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI100.glb"
+  },
+  {
+   "id": "di101",
+   "catalogId": "DI101",
+   "page": 158,
+   "group": "무척추동물",
+   "ko": "애기돌맛조개",
+   "en": "Leiosolenus lischkei",
+   "sci": "Leiosolenus lischkei",
+   "order": "",
+   "family": "",
+   "familyKo": "조개류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 2.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "view": "top",
+   "notes": "조개류 · 촬영 가제바위 15m",
+   "sheet": "assets/fish/DI101.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI101.glb"
+  },
+  {
+   "id": "di102",
+   "catalogId": "DI102",
+   "page": 159,
+   "group": "무척추동물",
+   "ko": "홍합",
+   "en": "Mytilus unguiculatus",
+   "sci": "Mytilus unguiculatus",
+   "order": "",
+   "family": "",
+   "familyKo": "조개류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 20.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "view": "top",
+   "notes": "조개류 · 촬영 가제바위 15m",
+   "sheet": "assets/fish/DI102.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI102.glb"
+  },
+  {
+   "id": "di103",
+   "catalogId": "DI103",
+   "page": 160,
+   "group": "무척추동물",
+   "ko": "주름꼬마굴",
+   "en": "Neopycnodonte cochlear",
+   "sci": "Neopycnodonte cochlear",
+   "order": "",
+   "family": "",
+   "familyKo": "조개류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "view": "top",
+   "notes": "조개류 · 촬영 가제바위 외곽 20m",
+   "sheet": "assets/fish/DI103.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI103.glb"
+  },
+  {
+   "id": "di104",
+   "catalogId": "DI104",
+   "page": 161,
+   "group": "무척추동물",
+   "ko": "태생굴",
+   "en": "Striostrea circumpicta",
+   "sci": "Striostrea circumpicta",
+   "order": "",
+   "family": "",
+   "familyKo": "조개류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 10.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "view": "top",
+   "notes": "조개류 · 촬영 동도 부채바위 15m",
+   "sheet": "assets/fish/DI104.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI104.glb"
+  },
+  {
+   "id": "di105",
+   "catalogId": "DI105",
+   "page": 162,
+   "group": "무척추동물",
+   "ko": "개굴잠쟁이",
+   "en": "Anomia chinensis",
+   "sci": "Anomia chinensis",
+   "order": "",
+   "family": "",
+   "familyKo": "조개류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 5.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "still",
+   "bottom": true,
+   "view": "top",
+   "notes": "조개류 · 촬영 가제바위 서북쪽 10m",
+   "sheet": "assets/fish/DI105.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI105.glb"
+  },
+  {
+   "id": "di106",
+   "catalogId": "DI106",
+   "page": 163,
+   "group": "무척추동물",
+   "ko": "참문어",
+   "en": "Octopus vulgaris",
+   "sci": "Octopus vulgaris",
+   "order": "",
+   "family": "",
+   "familyKo": "문어류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 100.0,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.5,
+   "kind": "swim",
+   "view": "front",
+   "notes": "문어류 · 촬영 가제바위 1m",
+   "sheet": "assets/fish/DI106.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI106.glb"
+  },
+  {
+   "id": "di107",
+   "catalogId": "DI107",
+   "page": 164,
+   "group": "무척추동물",
+   "ko": "연두끈벌레",
+   "en": "Lineus fuscoviridis",
+   "sci": "Lineus fuscoviridis",
+   "order": "",
+   "family": "",
+   "familyKo": "끈벌레류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    30
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 8,
+   "sizeTypical": true,
+   "sizeEstimated": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0.12,
+   "kind": "crawl",
+   "bottom": true,
+   "view": "top",
+   "notes": "끈벌레류 · 촬영 독립문바위 20m",
+   "sheet": "assets/fish/DI107.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI107.glb"
+  },
+  {
+   "id": "di108",
+   "catalogId": "DI108",
+   "page": 165,
+   "group": "무척추동물",
+   "ko": "빛꽃갯지렁이",
+   "en": "Chone infundibuliformis",
+   "sci": "Chone infundibuliformis",
+   "order": "",
+   "family": "",
+   "familyKo": "갯지렁이류",
+   "habitats": [
+    "dokdo"
+   ],
+   "rep": [
+    "dokdo"
+   ],
+   "depth": [
+    0,
+    37
+   ],
+   "depthEstimated": true,
+   "depthBand": "D1",
+   "habitatType": "저서(바닥)",
+   "water": "",
+   "lengthCm": 3.5,
+   "sizeTypical": true,
+   "school": false,
+   "body": "oval",
+   "colors": [
+    "#7a8a7a",
+    "#d0d8c8"
+   ],
+   "pattern": "plain",
+   "speed": 0,
+   "kind": "rooted",
+   "bottom": true,
+   "view": "front",
+   "notes": "갯지렁이류 · 촬영 동도 해녀바위 27m",
+   "sheet": "assets/fish/DI108.webp",
+   "hasSheet": true,
+   "model": "assets/models/DI108.glb"
   }
  ]
 }

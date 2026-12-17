@@ -24,6 +24,8 @@ const seaFilter = () => (aq.habitat ? [aq.habitat] : []);
 
 // 조건에 맞는 종: 해역 + 수심 구간 (+ 대표 어종만)
 const pool = (repOnly) => filterSpecies(species, { habitats: seaFilter(), zones: state.zones, repOnly });
+// 대표 어종이 정해지지 않은 조건이면 전체를 씀
+const repPool = () => { const r = pool(true); return r.length ? r : pool(false); };
 
 function visibleSpecies() {
   const q = state.query.trim().toLowerCase();
@@ -45,7 +47,7 @@ function seaButtons() {
   box.innerHTML = '';
   for (const code of [null, ...Object.keys(HABITATS)]) {
     const b = el('button', { textContent: habitatMeta(code).ko, className: aq.habitat === code ? 'on' : '' });
-    b.onclick = () => { aq.setHabitat(code); releaseMany(pool(true)); aq.section(); seaButtons(); };
+    b.onclick = () => { aq.setHabitat(code); setView(habitatMeta(code).view || 8); releaseMany(repPool()); aq.section(); seaButtons(); };
     box.append(b);
   }
 }
@@ -121,7 +123,7 @@ const setView = (m) => { aq.setView(m); $('viewM').value = aq.viewM; $('viewMv')
 $('viewM').oninput = (e) => setView(e.target.value);
 $('search').oninput = (e) => { state.query = e.target.value; speciesList(); };
 $('repOnly').onchange = (e) => { state.repOnly = e.target.checked; speciesList(); };
-$('releaseRep').onclick = () => releaseMany(pool(true));
+$('releaseRep').onclick = () => releaseMany(repPool());
 $('releaseAll').onclick = () => releaseMany(pool(false));
 $('clearTank').onclick = () => { player.stop(); aq.clear(); refresh(); };
 $('tank').onclick = (e) => {
@@ -146,7 +148,7 @@ function currentScene() {
   return buildScene({
     mode: $('mode').value,
     species,
-    selected: inTank.length ? inTank : pool(true).map((s) => s.id),
+    selected: inTank.length ? inTank : repPool().map((s) => s.id),
     habitat: $('depthHabitat').value,
     segmentSec: Number($('segSec').value) || 20,
     totalSec: (Number($('totalMin').value) || 120) * 60,
@@ -199,17 +201,20 @@ $('saveProject').onclick = async () => {
   }
 };
 
-// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all, ?view=화면 폭(m), ?capture=1 로 바꿔 열 수 있어요)
+// ── 설정 · 앱 업데이트 ──
+import('./settings.js').then((m) => m.init());
+
+// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|dokdo|all, ?mix=1, ?fill=all, ?view=화면 폭(m), ?capture=1 로 바꿔 열 수 있어요)
 const q = new URLSearchParams(location.search);
 const sea0 = q.get('sea') || 'jeju';
 aq.setHabitat(HABITATS[sea0] ? sea0 : null);
-setView(q.get('view') || 8);
+setView(q.get('view') || habitatMeta(aq.habitat).view || 8);
 state.mix = q.get('mix') === '1';
 aq.mixDepth = state.mix;
 seaButtons();
 zoneFilter();
 mixButtons();
-releaseMany(pool(q.get('fill') !== 'all'));
+releaseMany(q.get('fill') === 'all' ? pool(false) : repPool());
 if (q.get('tab') === 'studio') showTab('studio');
 let hudT = 0;
 if (q.get('capture') === '1') {

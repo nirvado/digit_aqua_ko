@@ -15,7 +15,51 @@ import json
 import os
 import re
 
-SEA = {"동해": "east", "서해": "west", "남해": "south", "제주": "jeju"}
+SEA = {"동해": "east", "서해": "west", "남해": "south", "제주": "jeju", "독도": "dokdo"}
+
+# 독도 생물(해조류·무척추동물 등): 3D 제작용 형태 → (수족관에서의 지내는 방식, 크기를 모를 때의 어림 cm)
+#   rooted = 바닥에 붙어 서서 흔들림 / still = 바닥에 붙어 가만히 / crawl = 바닥을 천천히 기어다님 / swim = 헤엄
+DOKDO_FORM = {
+    "해조": ("rooted", 20), "군체": ("rooted", 15), "말미잘": ("rooted", 6), "갯고사리": ("rooted", 15), "갯지렁이": ("rooted", 4),
+    "조개": ("still", 6), "덩어리": ("still", 12), "부착": ("still", 3),
+    "고둥": ("crawl", 4), "민달팽이": ("crawl", 4), "불가사리": ("crawl", 10), "성게": ("crawl", 6), "납작": ("crawl", 4),
+    "해삼": ("crawl", 20), "벌레": ("crawl", 8), "게": ("crawl", 5), "새우": ("crawl", 5), "집게": ("crawl", 4),
+    "물고기": ("swim", 10), "문어": ("swim", 50), "살파": ("swim", 8),
+}
+
+
+def convert_dokdo(dok, sprites, views):
+    """독도 도감(dokdo_catalog.json)에서 기존 어류 도감과 겹치지 않는 종을 앱 형식으로."""
+    out = []
+    models = os.path.join(os.path.dirname(sprites), "models") if sprites else ""
+    for x in dok["species"]:
+        if x.get("same_as"):
+            continue
+        kind, guess = DOKDO_FORM.get(x["form_3d"], ("still", 8))
+        if x["form_3d"] == "군체" and x["motion"] == "still":
+            kind = "still"
+        size = x.get("size_cm_auto")
+        deep = max(30, (x.get("photo_depth_m") or [0, 0])[1] + 10)
+        fish = x["group"] == "어류"
+        stand = x["form_3d"] in ("덩어리", "부착")   # 해면·멍게·따개비처럼 솟은 덩어리: 옆에서 본 그림으로 세워 둠
+        view = views.get(x["id"]) or {"rooted": "front", "still": "top", "crawl": "top"}.get(kind)
+        out.append({
+            "id": x["id"].lower(), "catalogId": x["id"], "page": x["book_page"], "group": x["group"],
+            "ko": x["name_ko"], "en": x["name_sci"], "sci": x["name_sci"], "order": "", "family": "", "familyKo": x.get("taxon", ""),
+            "habitats": ["dokdo"], "rep": ["dokdo"], "depth": [0, deep], "depthEstimated": True, "depthBand": "D1",
+            "habitatType": "암초" if fish else "저서(바닥)", "water": "",
+            "lengthCm": size or guess, "sizeTypical": True, **({} if size else {"sizeEstimated": True}),
+            "school": False, "body": "oval", "colors": ["#7a8a7a", "#d0d8c8"], "pattern": "plain",
+            "speed": {"rooted": 0, "still": 0, "crawl": 0.12, "swim": 0.5}[kind], "kind": kind,
+            **({} if kind == "swim" else {"bottom": True}), **({"stand": True} if stand else {}),
+            **({"view": view} if view and view != "side" else {}),
+            "notes": " · ".join(v for v in [x.get("taxon"), x.get("photo_site") and "촬영 " + x["photo_site"]] if v),
+            **({"sheet": f"assets/fish/{x['id']}.webp"} if sprites and os.path.exists(os.path.join(sprites, x["id"] + ".webp")) else {}),
+            **({"hasSheet": True} if x.get("sheet_3d") else {}),
+            **({"model": f"assets/models/{x['id']}.glb"} if models and os.path.exists(os.path.join(models, x["id"] + ".glb")) else {}),
+        })
+    return out
+
 
 # 목 → (몸 모양, [등, 배] 색, 무늬)
 ORDER = {
@@ -73,7 +117,7 @@ def slug(sci, fid):
     return s or fid.lower()
 
 
-def convert(cat, sprites=""):
+def convert(cat, sprites="", dokdo=None):
     out, seen, warn = [], set(), []
     # tools/render_sprites.mjs 가 적어 둔 그림 방향(side = 옆모습, top = 위에서 본 모습 → 바닥에 붙어 사는 종)
     vf = os.path.join(sprites, "views.json") if sprites else ""
@@ -109,6 +153,8 @@ def convert(cat, sprites=""):
             **({"hasSheet": True} if x.get("sheet_3d") else {}),
             **({"model": f"assets/models/{x['id']}.glb"} if sprites and os.path.exists(os.path.join(os.path.dirname(sprites), "models", x["id"] + ".glb")) else {}),
         })
+    if dokdo:
+        out += convert_dokdo(dokdo, sprites, views)
     return {"_note": f"도감 분류({cat.get('version')})에서 tools/import_catalog.py 로 만든 파일. 몸 모양·색·무리·빠르기는 어림값.",
             "version": 1, "source": cat.get("source"), "species": out}, warn
 
@@ -118,9 +164,12 @@ def main():
     ap.add_argument("catalog")
     ap.add_argument("-o", "--out", default="src/data/fish.json")
     ap.add_argument("--sprites", default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fish"))
+    ap.add_argument("--dokdo", default=None, help="독도 도감(dokdo_catalog.json). 안 주면 도감 옆 dokdo/ 폴더에서 찾음")
     a = ap.parse_args()
+    dk = a.dokdo or os.path.join(os.path.dirname(os.path.abspath(a.catalog)), "dokdo", "dokdo_catalog.json")
+    dokdo = json.load(open(dk, encoding="utf-8")) if os.path.exists(dk) else None
     with open(a.catalog, encoding="utf-8") as f:
-        data, warn = convert(json.load(f), a.sprites)
+        data, warn = convert(json.load(f), a.sprites, dokdo)
     with open(a.out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     for w in warn:

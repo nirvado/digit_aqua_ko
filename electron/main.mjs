@@ -10,6 +10,9 @@ import { join } from 'node:path';
 const projects = join(app.getPath('documents'), 'DigitAqua');
 mkdirSync(projects, { recursive: true });
 process.env.AQUA_PROJECTS = projects;
+process.env.AQUA_UPDATES = join(app.getPath('userData'), 'updates');
+globalThis.aquaQuit = () => app.quit();
+globalThis.aquaOpen = (url) => shell.openExternal(url);
 // Finder 에서 연 앱은 PATH 가 짧아 Homebrew 의 ffmpeg · python3 를 못 찾으므로 덧붙임
 if (process.platform === 'darwin') process.env.PATH = `/opt/homebrew/bin:/usr/local/bin:${process.env.PATH || ''}`;
 
@@ -33,6 +36,7 @@ function open() {
 const menu = () => Menu.buildFromTemplate([
   ...(process.platform === 'darwin' ? [{ role: 'appMenu' }] : []),
   { label: '파일', submenu: [
+    { label: '설정 · 업데이트…', accelerator: 'CmdOrCtrl+,', click: () => win?.webContents.executeJavaScript('window.aquaSettings && window.aquaSettings()') },
     { label: '작품 폴더 열기', accelerator: 'CmdOrCtrl+Shift+O', click: () => shell.openPath(projects) },
     process.platform === 'darwin' ? { role: 'close', label: '창 닫기' } : { role: 'quit', label: '끝내기' },
   ] },

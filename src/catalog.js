@@ -5,6 +5,8 @@ export const HABITATS = {
   west:  { ko: '서해', en: 'West Sea',  water: ['#2f6b5a', '#0d2620'], light: 0.55, maxDepth: 120, floor: 0.58 },
   south: { ko: '남해', en: 'South Sea', water: ['#11667a', '#032230'], light: 0.8,  maxDepth: 300, floor: 0.78 },
   jeju:  { ko: '제주', en: 'Jeju',      water: ['#0d6fa3', '#03203a'], light: 1.0,  maxDepth: 400, floor: 0.6 },
+  // 독도: 해조류·무척추동물처럼 작은 생물이 많아 화면 폭(view, m)을 좁게 시작. 배경 그림은 아직 동해 것을 같이 씀(bg)
+  dokdo: { ko: '독도', en: 'Dokdo',     water: ['#0c4f7a', '#02182c'], light: 0.9,  maxDepth: 60,  floor: 0.8, view: 4, bg: 'east' },
 };
 
 // floor = 배경 그림에서 모래 바닥이 시작되는 높이(0 = 맨 위, 1 = 맨 아래)
@@ -59,6 +61,8 @@ export function groupByDepth(species, habitat = null) {
 
 /** 종 하나가 수족관에 몇 마리 나올지 (무리 짓는 종은 여러 마리) */
 export function defaultCount(s) {
+  if (s.kind === 'rooted') return 4;
+  if (s.kind === 'still') return 3;
   if (!s.school) return s.lengthCm >= 80 ? 1 : 2;
   return s.lengthCm <= 15 ? 14 : s.lengthCm <= 35 ? 9 : 6;
 }
