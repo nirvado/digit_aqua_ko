@@ -180,11 +180,16 @@ async function showTab(tab) {
     studio.open($('studioView'), { species: data.species, goAquarium: () => showTab('aqua') });
   }
 }
-for (const b of document.querySelectorAll('#tabs button[data-tab]')) b.onclick = () => showTab(b.dataset.tab);
+for (const b of document.querySelectorAll('#tabs button[data-tab]')) b.onclick = () => { setBare(false); showTab(b.dataset.tab); };
 // 바다만 보기(물멍): 패널과 숫자 카드를 숨김. H 키로도 바꿔요
-const toggleBare = () => { const on = document.body.classList.toggle('bare'); $('hidePanel').textContent = on ? '패널 보기' : '바다만 보기'; };
+const setBare = (on) => { document.body.classList.toggle('bare', on); $('hidePanel').textContent = on ? '← 메뉴 다시 보기' : '바다만 보기'; };
+const toggleBare = () => setBare(!document.body.classList.contains('bare'));
 $('hidePanel').onclick = toggleBare;
-addEventListener('keydown', (e) => { if (e.key.toLowerCase() === 'h' && !/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) toggleBare(); });
+addEventListener('keydown', (e) => {
+  if (/INPUT|SELECT|TEXTAREA/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === 'Escape') setBare(false);
+  else if (e.code === 'KeyH') toggleBare();
+});
 
 $('saveProject').onclick = async () => {
   const name = $('projectName').value.trim();

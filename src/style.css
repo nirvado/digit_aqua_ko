@@ -86,8 +86,8 @@ label.check input { width: auto; }
 /* 패널 숨기기(물멍): 바다만 보이게 */
 body.bare #panel { transform: translateX(-380px); opacity: 0; pointer-events: none; }
 body.bare #hud, body.bare #card { opacity: 0; }
-body.bare #tabs { opacity: 0.35; }
-body.bare #tabs:hover { opacity: 1; }
+/* 메뉴 띠는 흐리게 하지 않고, 되돌리는 버튼을 밝게 켜 둠 */
+body.bare #tabs #hidePanel { background: var(--on); color: var(--on-text); }
 
 body.capture #tabs, body.capture #panel, body.capture #hud, body.capture #card { display: none; }
 @media (max-width: 900px) { #hud { display: none; } #panel { width: min(332px, calc(100vw - 32px)); } }
