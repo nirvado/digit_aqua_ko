@@ -8,7 +8,7 @@ const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 
 const data = await fetch('src/data/fish.json').then((r) => r.json());
-const species = data.species;
+const species = data.species.filter((s) => s.model); // 수족관에는 3D 모델이 만들어진 종만 (제작 탭의 진행표는 도감 전체)
 const byId = new Map(species.map((s) => [s.id, s]));
 for (const s of species) if (s.sheet) loadSprite(s.id, s.sheet);
 
@@ -112,6 +112,8 @@ function showCard(s) {
   showCard.t = setTimeout(() => (c.hidden = true), 8000);
 }
 
+const setView = (m) => { aq.setView(m); $('viewM').value = aq.viewM; $('viewMv').textContent = `${aq.viewM}m`; };
+$('viewM').oninput = (e) => setView(e.target.value);
 $('search').oninput = (e) => { state.query = e.target.value; speciesList(); };
 $('repOnly').onchange = (e) => { state.repOnly = e.target.checked; speciesList(); };
 $('releaseRep').onclick = () => releaseMany(pool(true));
@@ -168,7 +170,7 @@ async function showTab(tab) {
   if (tab === 'aqua') aq.resize();
   if (tab === 'studio') {
     studio ||= await import('./studio.js');
-    studio.open($('studioView'), { species, goAquarium: () => showTab('aqua') });
+    studio.open($('studioView'), { species: data.species, goAquarium: () => showTab('aqua') });
   }
 }
 for (const b of document.querySelectorAll('#tabs button')) b.onclick = () => showTab(b.dataset.tab);
@@ -188,10 +190,11 @@ $('saveProject').onclick = async () => {
   }
 };
 
-// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all, ?capture=1 로 바꿔 열 수 있어요)
+// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all, ?view=화면 폭(m), ?capture=1 로 바꿔 열 수 있어요)
 const q = new URLSearchParams(location.search);
 const sea0 = q.get('sea') || 'jeju';
 aq.setHabitat(HABITATS[sea0] ? sea0 : null);
+setView(q.get('view') || 8);
 state.mix = q.get('mix') === '1';
 aq.mixDepth = state.mix;
 seaButtons();

@@ -41,7 +41,8 @@
    "bottom": true,
    "notes": "꾀장어과 · 저서(바닥) · 진흙 바닥 속",
    "sheet": "assets/fish/F001.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F001.glb"
   },
   {
    "id": "eptatretus_walkeri",
@@ -77,7 +78,9 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "꾀장어과 · 저서(바닥) · 진흙 바닥 속",
-   "hasSheet": true
+   "sheet": "assets/fish/F002.webp",
+   "hasSheet": true,
+   "model": "assets/models/F002.glb"
   },
   {
    "id": "alopias_vulpinus",
@@ -320,6 +323,7 @@
    "pattern": "plain",
    "speed": 0.9,
    "notes": "까치상어과 · 저서(바닥) · 연안 바닥",
+   "sheet": "assets/fish/F008.webp",
    "hasSheet": true,
    "model": "assets/models/F008.glb"
   },
@@ -515,8 +519,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "홍어과 · 중층·기타 · 서식수온 5~15℃",
+   "view": "top",
    "sheet": "assets/fish/F013.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F013.glb"
   },
   {
    "id": "dipturus_kwangtungensis",
@@ -587,8 +593,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "홍어과 · 저서(바닥) · 대륙붕~대륙사면, 제주해협(목포~제주 북부)",
+   "view": "top",
    "sheet": "assets/fish/F015.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F015.glb"
   },
   {
    "id": "okamejei_acutispina",
@@ -624,8 +632,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "홍어과 · 저서(바닥) · 모래 진흙 바닥",
+   "view": "top",
    "sheet": "assets/fish/F016.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F016.glb"
   },
   {
    "id": "okamejei_kenojei",
@@ -668,8 +678,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "홍어과 · 저서(바닥) · 모래 바닥",
+   "view": "top",
    "sheet": "assets/fish/F017.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F017.glb"
   },
   {
    "id": "urolophus_aurantiacus",
@@ -819,7 +831,9 @@
    "pattern": "plain",
    "speed": 0.9,
    "notes": "뱀장어과 · 중층·기타 · 강·저수지 등 담수, 바다 400m 이내(회유)",
-   "hasSheet": true
+   "sheet": "assets/fish/F021.webp",
+   "hasSheet": true,
+   "model": "assets/models/F021.glb"
   },
   {
    "id": "anguilla_marmorata",
@@ -856,7 +870,8 @@
    "speed": 1.3,
    "notes": "뱀장어과 · 표층·회유 · 어릴 때 하구·바다, 성어는 담수",
    "sheet": "assets/fish/F022.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F022.glb"
   },
   {
    "id": "muraenesox_bagio",
@@ -893,7 +908,9 @@
    "pattern": "plain",
    "speed": 0.9,
    "notes": "갯장어과 · 중층·기타",
-   "hasSheet": true
+   "sheet": "assets/fish/F023.webp",
+   "hasSheet": true,
+   "model": "assets/models/F023.glb"
   },
   {
    "id": "muraenesox_cinereus",
@@ -936,7 +953,8 @@
    "speed": 0.9,
    "notes": "갯장어과 · 중층·기타 · 서식수온 10~25℃",
    "sheet": "assets/fish/F024.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F024.glb"
   },
   {
    "id": "conger_japonicus",
@@ -1011,7 +1029,9 @@
    "pattern": "plain",
    "speed": 0.9,
    "notes": "붕장어과 · 중층·기타 · 최대 10~800m, 서식수온 11~28℃",
-   "hasSheet": true
+   "sheet": "assets/fish/F026.webp",
+   "hasSheet": true,
+   "model": "assets/models/F026.glb"
   },
   {
    "id": "gnathophis_heterognathos",
@@ -1047,7 +1067,9 @@
    "pattern": "plain",
    "speed": 0.9,
    "notes": "붕장어과 · 중층·기타",
-   "hasSheet": true
+   "sheet": "assets/fish/F027.webp",
+   "hasSheet": true,
+   "model": "assets/models/F027.glb"
   },
   {
    "id": "ilisha_elongata",
@@ -1532,7 +1554,8 @@
    "speed": 1.3,
    "notes": "청어과 · 표층·회유 · 따뜻한 물 영향 받는 연안",
    "sheet": "assets/fish/F040.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F040.glb"
   },
   {
    "id": "pseudaspius_hakonensis",
@@ -1928,7 +1951,9 @@
    "pattern": "plain",
    "speed": 0.9,
    "notes": "첨치과 · 저서(바닥) · 저층부 모래·진흙, 동해는 남부",
-   "hasSheet": true
+   "sheet": "assets/fish/F051.webp",
+   "hasSheet": true,
+   "model": "assets/models/F051.glb"
   },
   {
    "id": "neobythites_sivicola",
@@ -1965,7 +1990,8 @@
    "speed": 0.9,
    "notes": "첨치과 · 저서(바닥) · 수심 200m 모래·진흙",
    "sheet": "assets/fish/F052.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F052.glb"
   },
   {
    "id": "lophiomus_setigerus",
@@ -2046,7 +2072,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "아귀과 · 저서(바닥) · 저서성, 모래·진흙 바닥",
-   "hasSheet": true
+   "view": "top",
+   "sheet": "assets/fish/F054.webp",
+   "hasSheet": true,
+   "model": "assets/models/F054.glb"
   },
   {
    "id": "mugil_cephalus",
@@ -2088,6 +2117,7 @@
    "pattern": "plain",
    "speed": 1.3,
    "notes": "숭어과 · 표층·회유 · 서식수온 8~24℃",
+   "sheet": "assets/fish/F055.webp",
    "hasSheet": true,
    "model": "assets/models/F055.glb"
   },
@@ -2242,7 +2272,9 @@
    "pattern": "stripe",
    "speed": 1.3,
    "notes": "학공치과 · 표층·회유 · 표층",
-   "hasSheet": true
+   "sheet": "assets/fish/F059.webp",
+   "hasSheet": true,
+   "model": "assets/models/F059.glb"
   },
   {
    "id": "strongylura_anastomella",
@@ -2279,7 +2311,9 @@
    "pattern": "stripe",
    "speed": 1.3,
    "notes": "동갈치과 · 표층·회유 · 연안 표층",
-   "hasSheet": true
+   "sheet": "assets/fish/F060.webp",
+   "hasSheet": true,
+   "model": "assets/models/F060.glb"
   },
   {
    "id": "cololabis_saira",
@@ -3337,7 +3371,8 @@
    "speed": 0.6,
    "notes": "양볼락과 · 암초 · 얕은 암초·모래 연안, 동해는 남부",
    "sheet": "assets/fish/F089.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F089.glb"
   },
   {
    "id": "scorpaena_neglecta",
@@ -3494,7 +3529,8 @@
    "bottom": true,
    "notes": "쑤기미과 · 저서(바닥) · 연안 모래·진흙 바닥(200m 미만)",
    "sheet": "assets/fish/F093.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F093.glb"
   },
   {
    "id": "chelidonichthys_spinosus",
@@ -3658,7 +3694,8 @@
    "bottom": true,
    "notes": "양태과 · 저서(바닥) · 연안 모래·진흙 바닥",
    "sheet": "assets/fish/F097.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F097.glb"
   },
   {
    "id": "hexagrammos_agrammus",
@@ -7098,7 +7135,9 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "등가시치과 · 저서(바닥) · 얕은 연안·하구 모래진흙 바닥",
-   "hasSheet": true
+   "sheet": "assets/fish/F189.webp",
+   "hasSheet": true,
+   "model": "assets/models/F189.glb"
   },
   {
    "id": "askoldia_variegata",
@@ -7371,7 +7410,8 @@
    "speed": 0.9,
    "notes": "황줄베도라치과 · 중층·기타 · 주로 0~20m",
    "sheet": "assets/fish/F197.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F197.glb"
   },
   {
    "id": "arctoscopus_japonicus",
@@ -7519,7 +7559,9 @@
    "pattern": "plain",
    "speed": 0.9,
    "notes": "까나리과 · 저서(바닥) · 냉수성, 모래질 내만·연안(수온 15℃ 이상이면 모래 속 여름잠)",
-   "hasSheet": true
+   "sheet": "assets/fish/F201.webp",
+   "hasSheet": true,
+   "model": "assets/models/F201.glb"
   },
   {
    "id": "ammodytes_sp",
@@ -7658,7 +7700,8 @@
    "speed": 0.9,
    "notes": "망둑어과 · 저서(바닥) · 하천 입구·얕은 바다 진흙 바닥",
    "sheet": "assets/fish/F205.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F205.glb"
   },
   {
    "id": "acanthogobius_hasta",
@@ -7911,7 +7954,8 @@
    "speed": 1.3,
    "notes": "망둑어과 · 표층·회유 · 담수역 자갈·돌 많은 곳(담수어)",
    "sheet": "assets/fish/F212.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F212.glb"
   },
   {
    "id": "tridentiger_obscurus",
@@ -8103,7 +8147,9 @@
    "pattern": "plain",
    "speed": 0.6,
    "notes": "꼬치고기과 · 암초 · 연안 근처 모래·진흙·암반 바닥",
-   "hasSheet": true
+   "sheet": "assets/fish/F217.webp",
+   "hasSheet": true,
+   "model": "assets/models/F217.glb"
   },
   {
    "id": "trichiurus_japonicus",
@@ -8145,7 +8191,9 @@
    "pattern": "plain",
    "speed": 0.9,
    "notes": "갈치과 · 중층·기타 · 서식수온 7~25℃",
-   "hasSheet": true
+   "sheet": "assets/fish/F218.webp",
+   "hasSheet": true,
+   "model": "assets/models/F218.glb"
   },
   {
    "id": "acanthocybium_solandri",
@@ -8367,6 +8415,7 @@
    "pattern": "bars",
    "speed": 1.3,
    "notes": "고등어과 · 표층·회유 · 표층 외양성, 낮엔 표층~160m, 밤엔 표층",
+   "sheet": "assets/fish/F224.webp",
    "hasSheet": true,
    "model": "assets/models/F224.glb"
   },
@@ -8492,7 +8541,8 @@
    "speed": 0.9,
    "notes": "고등어과 · 중층·기타 · 최적수층 15~30m, 특히 남해안",
    "sheet": "assets/fish/F227.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F227.glb"
   },
   {
    "id": "thunnus_orientalis",
@@ -8747,8 +8797,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "풀넙치과 · 저서(바닥) · 제주도 남부 해역 대륙붕 주변",
+   "view": "top",
    "sheet": "assets/fish/F234.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F234.glb"
   },
   {
    "id": "paralichthys_olivaceus",
@@ -8791,8 +8843,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "넙치과 · 중층·기타 · 서식수온 8~17.5℃",
+   "view": "top",
    "sheet": "assets/fish/F235.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F235.glb"
   },
   {
    "id": "pseudorhombus_cinnamoneus",
@@ -8864,8 +8918,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "넙치과 · 저서(바닥) · 대륙붕 모래 바닥",
+   "view": "top",
    "sheet": "assets/fish/F237.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F237.glb"
   },
   {
    "id": "cleisthenes_pinetorum",
@@ -8938,8 +8994,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "가자미과 · 저서(바닥) · 주로 400~600m, 대륙붕 진흙·모래 바닥",
+   "view": "top",
    "sheet": "assets/fish/F239.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F239.glb"
   },
   {
    "id": "dexistes_rikuzenius",
@@ -9011,8 +9069,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "가자미과 · 저서(바닥) · 진흙·모래 바닥, 서식수온 10~20℃",
+   "view": "top",
    "sheet": "assets/fish/F241.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F241.glb"
   },
   {
    "id": "glyptocephalus_kitaharae",
@@ -9187,8 +9247,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥",
+   "view": "top",
    "sheet": "assets/fish/F246.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F246.glb"
   },
   {
    "id": "platichthys_bicoloratus",
@@ -9231,8 +9293,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "가자미과 · 저서(바닥) · 내만의 얕은 모래·진흙 바닥",
+   "view": "top",
    "sheet": "assets/fish/F247.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F247.glb"
   },
   {
    "id": "platichthys_stellatus",
@@ -9311,8 +9375,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥",
+   "view": "top",
    "sheet": "assets/fish/F249.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F249.glb"
   },
   {
    "id": "pseudopleuronectes_herzensteini",
@@ -9391,8 +9457,10 @@
    "speed": 0.4,
    "bottom": true,
    "notes": "가자미과 · 중층·기타 · 치어기 말 연안 유입 후 성장하며 깊은 곳으로 이동",
+   "view": "top",
    "sheet": "assets/fish/F251.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F251.glb"
   },
   {
    "id": "verasper_variegatus",
@@ -10197,7 +10265,8 @@
    "speed": 0.9,
    "notes": "개복치과 · 중층·기타 · 연안 가까이엔 잘 나타나지 않음",
    "sheet": "assets/fish/F272.webp",
-   "hasSheet": true
+   "hasSheet": true,
+   "model": "assets/models/F272.glb"
   }
  ]
 }

@@ -1,0 +1,45 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>3D 모델 → 수족관용 그림</title>
+<script type="importmap">{ "imports": { "three": "../node_modules/three/build/three.module.js", "three/addons/": "../node_modules/three/examples/jsm/" } }</script>
+<script type="module">
+// tools/render_sprites.mjs 가 이 쪽을 열어 모델마다 renderFish() 를 불러요.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.setClearColor(0x000000, 0);
+const loader = new GLTFLoader();
+
+/**
+ * 블렌더 모델(머리 +Z, 위 +Y)을 멈춘 자세로 그려 투명 배경 그림으로 돌려줘요. 머리는 항상 오른쪽.
+ * view: side = 옆모습(물고기 오른쪽 면) / top = 위에서 내려다본 모습 / auto = 납작하게 누운 모델이면 top
+ */
+window.renderFish = async (url, view = 'auto', long = 640) => {
+  const gltf = await loader.loadAsync(url);
+  const scene = new THREE.Scene();
+  scene.add(gltf.scene);
+  scene.add(new THREE.AmbientLight(0xffffff, 2.2));
+  const sun = new THREE.DirectionalLight(0xffffff, 1.2);
+  scene.add(sun);
+  scene.updateMatrixWorld(true);
+  const box = new THREE.Box3().setFromObject(gltf.scene);
+  const size = box.getSize(new THREE.Vector3());
+  const c = box.getCenter(new THREE.Vector3());
+  if (view === 'auto') view = size.y < size.x * 0.75 ? 'top' : 'side';
+  const wide = size.z * 1.04;
+  const tall = (view === 'top' ? size.x : size.y) * 1.06;
+  const k = long / wide;
+  renderer.setSize(Math.ceil(wide * k), Math.ceil(tall * k), false);
+  const cam = new THREE.OrthographicCamera(-wide / 2, wide / 2, tall / 2, -tall / 2, 0.01, 100);
+  if (view === 'top') { cam.position.set(c.x, c.y + 10, c.z); cam.up.set(1, 0, 0); sun.position.set(-1, 3, 1); }
+  else { cam.position.set(c.x - 10, c.y, c.z); cam.up.set(0, 1, 0); sun.position.set(-3, 3, 1); }
+  cam.lookAt(c);
+  renderer.render(scene, cam);
+  const out = { view, size: size.toArray().map((v) => +v.toFixed(3)), data: renderer.domElement.toDataURL('image/webp', 0.92) };
+  scene.traverse((o) => { o.geometry?.dispose(); if (o.material) { o.material.map?.dispose(); o.material.dispose(); } });
+  return out;
+};
+window.ready = true;
+</script>

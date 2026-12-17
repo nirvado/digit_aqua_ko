@@ -1,13 +1,14 @@
 // 도감 데이터 다루기: 해역 정보, 거르기. 브라우저와 Node(test) 양쪽에서 씁니다.
 
 export const HABITATS = {
-  east:  { ko: '동해', en: 'East Sea',  water: ['#0b3a66', '#021326'], light: 0.85, maxDepth: 500 },
-  west:  { ko: '서해', en: 'West Sea',  water: ['#2f6b5a', '#0d2620'], light: 0.55, maxDepth: 120 },
-  south: { ko: '남해', en: 'South Sea', water: ['#11667a', '#032230'], light: 0.8,  maxDepth: 300 },
-  jeju:  { ko: '제주', en: 'Jeju',      water: ['#0d6fa3', '#03203a'], light: 1.0,  maxDepth: 400 },
+  east:  { ko: '동해', en: 'East Sea',  water: ['#0b3a66', '#021326'], light: 0.85, maxDepth: 500, floor: 0.84 },
+  west:  { ko: '서해', en: 'West Sea',  water: ['#2f6b5a', '#0d2620'], light: 0.55, maxDepth: 120, floor: 0.58 },
+  south: { ko: '남해', en: 'South Sea', water: ['#11667a', '#032230'], light: 0.8,  maxDepth: 300, floor: 0.78 },
+  jeju:  { ko: '제주', en: 'Jeju',      water: ['#0d6fa3', '#03203a'], light: 1.0,  maxDepth: 400, floor: 0.6 },
 };
 
-export const ALL_SEA = { ko: '한국 연근해 전체', en: 'All Korean seas', water: ['#0f5c80', '#020f1f'], light: 0.85, maxDepth: 500 };
+// floor = 배경 그림에서 모래 바닥이 시작되는 높이(0 = 맨 위, 1 = 맨 아래)
+export const ALL_SEA = { ko: '한국 연근해 전체', en: 'All Korean seas', water: ['#0f5c80', '#020f1f'], light: 0.85, maxDepth: 500, floor: 0.78 };
 
 // 수심 구간(도감 분류의 D1~D4 그대로): 고르기·카메라 하강의 층
 export const DEPTH_ZONES = [

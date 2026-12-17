@@ -8,7 +8,7 @@
 도감에 있는 것(이름·해역·수심·크기·서식 메모)은 그대로 옮기고, 도감에 없는 것(몸 모양·색·무리 여부·빠르기)은
 목·과와 서식 유형으로 어림해요 — 3D 물고기 시트(sheet)가 들어오면 모양·색은 쓰이지 않아요.
 대표 어종(rep)은 도감 분류의 representative 표시에서 오고(그 종이 사는 해역 모두에서 대표),
-assets/fish/F###.webp(tools/cut_sprites.py 가 3D 시트에서 오린 옆모습)가 있으면 sheet 로 이어 줘요.
+assets/fish/F###.webp(tools/render_sprites.mjs 가 3D 모델로 그린 그림)가 있으면 sheet 로 이어 줘요.
 """
 import argparse
 import json
@@ -75,6 +75,9 @@ def slug(sci, fid):
 
 def convert(cat, sprites=""):
     out, seen, warn = [], set(), []
+    # tools/render_sprites.mjs 가 적어 둔 그림 방향(side = 옆모습, top = 위에서 본 모습 → 바닥에 붙어 사는 종)
+    vf = os.path.join(sprites, "views.json") if sprites else ""
+    views = json.load(open(vf, encoding="utf-8")) if vf and os.path.exists(vf) else {}
     for x in cat["fish"]:
         habitats = [SEA[s] for s in x["seas"] if s in SEA]
         if not habitats:
@@ -100,7 +103,8 @@ def convert(cat, sprites=""):
             "habitats": habitats, "rep": habitats if x.get("representative") else [], "depth": [x["depth_min_m"], x["depth_max_m"]], "depthEstimated": x["depth_estimated"],
             "depthBand": x["depth_band_main"], "habitatType": ht, "water": x["water"],
             "lengthCm": size or 30, "school": school, "body": body, "colors": colors, "pattern": pattern,
-            "speed": speed, **({"bottom": True} if bottom else {}), "notes": notes,
+            "speed": speed, **({"bottom": True} if bottom or views.get(x["id"]) == "top" else {}), "notes": notes,
+            **({"view": "top"} if views.get(x["id"]) == "top" else {}),
             **({"sheet": f"assets/fish/{x['id']}.webp"} if sprites and os.path.exists(os.path.join(sprites, x["id"] + ".webp")) else {}),
             **({"hasSheet": True} if x.get("sheet_3d") else {}),
             **({"model": f"assets/models/{x['id']}.glb"} if sprites and os.path.exists(os.path.join(os.path.dirname(sprites), "models", x["id"] + ".glb")) else {}),

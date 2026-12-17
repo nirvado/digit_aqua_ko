@@ -44,3 +44,6 @@ label.check input { width: auto; }
 body.capture #aquaView { grid-template-columns: 1fr; }
 body.capture #tabs, body.capture #panel, body.capture #hud, body.capture #card { display: none; }
 #projectName { flex: 1; min-width: 0; }
+
+.zoom { align-items: center; gap: 8px; font-size: 13px; }
+.zoom input { flex: 1; }

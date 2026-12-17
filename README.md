@@ -19,6 +19,15 @@ npm test           # 도감·장면 명세 검사
 
 빌드 단계가 없습니다(브라우저 ES 모듈 + 2D 캔버스, 3D 보기는 three.js). 영상 작업에는 Python 3 와 ffmpeg, 앱 화면 영상 뽑기에는 크롬이 필요합니다.
 
+## 수족관 화면의 기준
+
+- 배경은 해역별 실제 배경 그림(`assets/backgrounds/<east|west|south|jeju>.jpg`)입니다.
+- 수족관에는 3D 모델이 만들어진 종만 나옵니다(지금은 제주 143종. 다른 해역은 그중 그 해역에도 사는 종).
+- 물고기 그림은 3D 모델을 옆에서 그린 것이고(`tools/render_sprites.mjs`, 머리는 항상 오른쪽), 넙치·가자미·홍어·아귀처럼 납작하게 누운 모델은 위에서 본 그림으로 바닥에 붙어 지냅니다.
+- 크기는 실제 몸길이 비율 그대로입니다. 도감의 최대 몸길이에 0.6을 곱한 값을 쓰고(`aquarium.js` 의 `ADULT`), 「화면 폭」(화면 가로에 담기는 바다 폭, m)으로 당겨 찍거나 넓게 찍습니다. `?view=8`.
+
+모델이 바뀌면 `npm start` 를 띄운 채 `node tools/render_sprites.mjs` 뒤 `python3 tools/import_catalog.py <fish_catalog.json>` 을 다시 돌립니다.
+
 ## 제작 화면 (위쪽 「제작」 탭)
 
 Halo Studio 처럼 단계별로 진행 상태를 보고 작업을 돌립니다. 왼쪽에서 해역(제주부터)과 단계를 고릅니다.
