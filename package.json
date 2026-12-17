@@ -1,6 +1,6 @@
 {
   "name": "digit-aqua-ko",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "한국 연근해 디지털 수족관 — 도감 물고기를 풀어놓거나 골라 수족관을 만들고, 영상 장면 명세를 내보내는 앱",
   "type": "module",
   "private": true,
@@ -8,17 +8,18 @@
     "start": "node server.mjs",
     "test": "node --test test/*.test.js",
     "app": "electron .",
-    "dist:mac": "electron-builder --mac --arm64"
+    "dist:mac": "electron-builder --mac --arm64",
+    "vendor": "node tools/vendor_three.mjs"
   },
   "dependencies": {
-    "puppeteer-core": "^26.2.0",
-    "three": "^0.187.0"
+    "puppeteer-core": "^26.2.0"
   },
   "productName": "DigitAqua",
   "main": "electron/main.mjs",
   "devDependencies": {
     "electron": "^45.0.0",
-    "electron-builder": "^26.0.0"
+    "electron-builder": "^26.0.0",
+    "three": "^0.187.0"
   },
   "build": {
     "appId": "kr.digitaqua.app",
@@ -32,6 +33,7 @@
       "server.mjs",
       "src/**",
       "assets/**",
+      "vendor/**",
       "tools/**",
       "video/**",
       "electron/**",

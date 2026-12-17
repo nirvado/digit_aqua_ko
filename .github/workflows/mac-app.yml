@@ -21,15 +21,23 @@ jobs:
       - run: npm run dist:mac -- --publish never
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
-      - name: 실행 시험(8초 동안 꺼지지 않는지)
+      - name: 실행 시험(앱을 띄워 화면·3D 보기 부품·모델이 다 나오는지)
         run: |
           APP="dist/mac-arm64/DigitAqua.app"
           codesign -dv --verbose=2 "$APP" 2>&1 | grep -E "flags|Signature" || true
-          try() { "$@" > run.log 2>&1 & PID=$!; sleep 8; if kill -0 $PID 2>/dev/null; then kill $PID; echo "유지됨: $1"; return 0; else echo "꺼짐: $1"; cat run.log; return 1; fi; }
-          export ELECTRON_ENABLE_LOGGING=1
-          try "$APP/Contents/MacOS/DigitAqua" || { try npx electron . || true; ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | tail -3; exit 1; }
-          cp -R "$APP" "/tmp/디지털 수족관.app"
-          try "/tmp/디지털 수족관.app/Contents/MacOS/DigitAqua" || echo "::warning::한글 이름 폴더에서는 꺼짐"
+          AQUA_PORT=5199 ELECTRON_ENABLE_LOGGING=1 "$APP/Contents/MacOS/DigitAqua" > run.log 2>&1 &
+          PID=$!
+          sleep 8
+          kill -0 $PID 2>/dev/null || { echo "꺼짐"; cat run.log; exit 1; }
+          for f in "" src/main.js src/studio.js src/viewer3d.js vendor/three/build/three.module.js vendor/three/build/three.core.js \
+                   vendor/three/addons/loaders/GLTFLoader.js vendor/three/addons/controls/OrbitControls.js vendor/three/addons/utils/BufferGeometryUtils.js \
+                   vendor/three/addons/utils/SkeletonUtils.js assets/models/F158.glb assets/fish/F158.webp assets/backgrounds/jeju.jpg api/status; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "http://127.0.0.1:5199/$f")
+            echo "$code /$f"
+            [ "$code" = "200" ] || FAIL=1
+          done
+          kill $PID
+          [ -z "$FAIL" ]
       - uses: actions/upload-artifact@v4
         with:
           name: DigitAqua-mac-arm64

@@ -47,7 +47,7 @@ const menu = () => Menu.buildFromTemplate([
 
 app.whenReady().then(async () => {
   try {
-    port = await freePort();
+    port = Number(process.env.AQUA_PORT) || await freePort();
     process.env.PORT = String(port);
     await import('../server.mjs');
   } catch (e) {
