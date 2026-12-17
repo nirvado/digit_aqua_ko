@@ -127,6 +127,13 @@ function swimStyle(sp, aspect) {
   return [0.75, 0.022, 0.75, 1.9];                                            // 보통: 뒤쪽 절반과 꼬리
 }
 
+// 여행(해안을 따라 이동)에서 오가는 구간. deep: 0 = 수면이 보이는 얕은 곳, 1 = 어두운 깊은 곳. depth = 이 구간에 나오는 종의 서식 수심(m, 임시값)
+export const TRAVEL_ZONES = [
+  { id: 'shore', ko: '연안 얕은 곳', depth: [0, 12], deep: 0 },
+  { id: 'reef', ko: '암반·연산호 지대', depth: [10, 45], deep: 0.45 },
+  { id: 'deep', ko: '깊은 바다', depth: [40, 500], deep: 1 },
+];
+
 class Fish {
   constructor(sp, aq, group) {
     this.sp = sp;
@@ -176,15 +183,30 @@ class Fish {
     if (this.x > aq.w + m) this.x = -m;
   }
 
+  // 여행 중: 지금 구간의 수심에 사는 종만 보여요. 새로 나올 물고기는 진행 방향(오른쪽) 화면 밖에서 들어오고, 빠질 물고기는 서서히 사라져요
+  travelStep(dt, aq) {
+    const tv = aq.travel, zd = tv.zone.depth, d = this.sp.depth;
+    const on = d[0] <= zd[1] && d[1] >= zd[0];
+    if (this.vis == null) this.vis = on ? 1 : 0;
+    if (on && this.vis <= 0) {
+      this.x = aq.w + this.len + rand(0, aq.w * 0.9);
+      if (!this.flat) this.y = aq.homeY(this.sp);
+      this.vis = 1;
+    } else if (on) this.vis = Math.min(1, this.vis + dt / 2);
+    else this.vis = Math.max(0, this.vis - dt / 3);
+    this.x -= tv.speed * dt * (this.flat ? lerp(0.75, 1.1, this.u) : this.z); // 가까운 것일수록 빨리 흘러감
+  }
+
   update(dt, aq, mates) {
     const sp = this.sp;
     this.len = this.size(aq);
+    if (aq.travel) this.travelStep(dt, aq); else this.vis = 1;
     if (this.flat) return this.updateFlat(dt, aq);
     // 목표 수심대 안에 머물기 (섞어 풀기면 바다 전체가 범위)
     const [d0, d1] = aq.rangeOf(sp);
     const top = aq.depthToY(d0);
     const bot = aq.depthToY(d1);
-    const bottomFish = sp.bottom ? aq.depthToY(aq.mixDepth ? aq.seaDepth : d1) - 10 : null;
+    const bottomFish = sp.bottom ? aq.depthToY(aq.mixDepth || aq.travel ? aq.seaDepth : d1) - 10 : null;
     let ay = 0;
     if (bottomFish != null) ay += (bottomFish - this.y) * 0.8;
     else if (this.y < top) ay += (top - this.y) * 0.6;
@@ -236,6 +258,8 @@ class Fish {
   draw(g, aq) {
     const sp = this.sp;
     const dir = this.dir;
+    const vis = this.vis ?? 1;
+    if (vis <= 0.01) return;
     const fog = clamp((1.15 - this.z) * 0.9 + aq.darkness * 0.5, 0, 0.75);
     const sheet = sprites.get(sp.id);
     const img = sheet || shapeSprite(sp);
@@ -282,7 +306,7 @@ class Fish {
       g.scale(dir, 1);
       g.rotate(clamp(this.vy / 60, -0.2, 0.2));             // 오르내릴 때 몸을 살짝 기울임
     }
-    g.globalAlpha = 1 - fog * 0.3;
+    g.globalAlpha = (1 - fog * 0.3) * vis;
     g.drawImage(sc, 0, 0, bw * k, bh * k, -bw / 2, -bh / 2, bw, bh);
     g.restore();
   }
@@ -306,6 +330,7 @@ export class Aquarium {
       return { c, g: c.getContext('2d') };
     });
     this.dpr = 1;
+    this.travel = null; // 여행 중이면 { x, speed, zone, deep, hold }
     this.mixDepth = false; // true = 서식 수심과 상관없이 섞어서 헤엄침
     this.habitat = null;
     this.camera = { depth: 0, span: 120, target: null }; // depth = 화면 맨 위의 수심(m), span = 화면에 보이는 수심 폭
@@ -339,13 +364,13 @@ export class Aquarium {
 
   /** 단면 화면에서 바닥(모래)의 y. u: 0 = 먼 쪽, 1 = 가까운 쪽 */
   floorY(u = 0.5) {
-    const top = (this.meta.floor || 0.66) + 0.05;
+    const top = this.travel?.floorTop ?? (this.meta.floor || 0.66) + 0.05;
     return this.h * lerp(top, 0.95, u * u);
   }
 
   /** 이 종이 머무는 수심 범위 [m, m] */
   rangeOf(sp) {
-    if (this.mixDepth) return [2, this.seaDepth * 0.97];
+    if (this.mixDepth || this.travel) return [2, this.seaDepth * 0.97];
     const d1 = Math.min(sp.depth[1], this.seaDepth);
     return [Math.min(sp.depth[0], d1), d1];
   }
@@ -381,6 +406,7 @@ export class Aquarium {
   }
 
   get darkness() {
+    if (this.travel) return this.travel.deep * 0.55;
     const mid = this.mode === 'section' ? this.seaDepth * 0.3 : this.camera.depth + this.camera.span / 2;
     return clamp(mid / 400, 0, 0.9) * (1.1 - this.meta.light * 0.3);
   }
@@ -428,6 +454,7 @@ export class Aquarium {
 
   // 카메라를 수심 from → to 로 sec 초 동안 내리기
   descend(from, to, sec, span = 60) {
+    this.travel = null;
     this.mode = 'camera';
     this.camera = { depth: from - span / 2, span, target: { from, to, sec, t: 0 } };
     // 물고기를 새 좌표계에 다시 놓기
@@ -440,8 +467,36 @@ export class Aquarium {
     for (const f of this.fish) f.y = this.homeY(f.sp);
   }
 
+  /** 여행 시작: 해안을 따라 옆으로 흘러가며 얕은 곳·암반·깊은 곳을 무작위로 오가요. speed = 화면이 흐르는 빠르기(px/초) */
+  startTravel(speed = 45) {
+    this.section();
+    const zone = TRAVEL_ZONES[0];
+    this.travel = { x: 0, speed, zone, deep: zone.deep, hold: rand(14, 22), floorTop: null };
+    for (const f of this.fish) { f.vis = null; if (!f.flat) f.y = this.homeY(f.sp); }
+  }
+
+  stopTravel() {
+    this.travel = null;
+    for (const f of this.fish) { f.vis = 1; f.y = f.flat ? this.floorY(f.u) : this.homeY(f.sp); }
+  }
+
+  /** 여행 중 다른 구간으로 옮기기(id 를 안 주면 지금과 다른 구간을 무작위로) */
+  travelTo(id) {
+    const tv = this.travel;
+    if (!tv) return;
+    const others = TRAVEL_ZONES.filter((z) => z !== tv.zone);
+    tv.zone = TRAVEL_ZONES.find((z) => z.id === id) || others[Math.floor(Math.random() * others.length)];
+    tv.hold = rand(16, 30);
+  }
+
   step(dt) {
     this.time += dt;
+    const tv = this.travel;
+    if (tv) {
+      tv.x += tv.speed * dt;
+      if ((tv.hold -= dt) <= 0) this.travelTo();
+      tv.deep += clamp(tv.zone.deep - tv.deep, -dt / 9, dt / 9); // 구간 사이는 몇 초에 걸쳐 천천히 오르내림
+    }
     const c = this.camera;
     if (this.mode === 'camera' && c.target) {
       const tg = c.target;
@@ -464,6 +519,7 @@ export class Aquarium {
   drawBackground() {
     const g = this.g, w = this.w, h = this.h;
     const img = background(this.habitat);
+    if (img && this.travel) return this.drawTravel(img);
     if (img) {
       // 배경 그림을 화면에 꽉 차게. 카메라가 수심을 따라갈 땐 그림을 조금 키워 수심만큼 위아래로 옮기고 깊을수록 어둡게
       const cam = this.mode === 'camera';
@@ -520,6 +576,43 @@ export class Aquarium {
         for (let k = 1; k <= 6; k++) g.lineTo(x + Math.sin(this.time * 0.8 + i + k * 0.6) * 6, floorY - k * 14 - (i % 3) * 6);
         g.stroke();
       }
+    }
+  }
+
+  // 여행 배경: 배경 그림을 좌우로 뒤집어 가며 이어 붙여 끝없이 흘려보내요. 깊은 구간일수록 그림을 키워 수면을 화면 밖으로 밀고 어둡게 해요
+  drawTravel(img) {
+    const g = this.g, w = this.w, h = this.h, tv = this.travel;
+    const d = tv.deep * tv.deep * (3 - 2 * tv.deep);
+    const k = Math.max(w / img.naturalWidth, h / img.naturalHeight) * lerp(1, 1.5, d);
+    const dw = Math.round(img.naturalWidth * k), dh = img.naturalHeight * k;
+    const y = (h - dh) * d;
+    tv.floorTop = (y + dh * ((this.meta.floor || 0.66) + 0.05)) / h;
+    const cut = Math.round(img.naturalWidth * 0.008), sw = img.naturalWidth - cut * 2;
+    const off = tv.x % (dw * 2);
+    for (let x = -off, n = 0; x < w; x += dw, n++) {
+      if (x + dw < 0) continue;
+      // 그림 양끝의 어두운 테두리는 잘라내고 이어요
+      if (n % 2) { g.save(); g.translate(x + dw, 0); g.scale(-1, 1); g.drawImage(img, cut, 0, sw, img.naturalHeight, -1, y, dw + 2, dh); g.restore(); }
+      else g.drawImage(img, cut, 0, sw, img.naturalHeight, x - 1, y, dw + 2, dh);
+    }
+    if (d > 0.01) { g.fillStyle = `rgba(2,16,40,${0.62 * d})`; g.fillRect(0, 0, w, h); }
+    // 얕은 곳에서 일렁이는 빛줄기
+    const ray = (1 - d) * this.meta.light;
+    if (ray > 0.05) {
+      g.save();
+      g.globalCompositeOperation = 'lighter';
+      for (let i = 0; i < 9; i++) {
+        const x = ((((i + 0.5) / 9) * w * 1.4 - tv.x * 0.25) % (w * 1.4) + w * 1.4) % (w * 1.4) - w * 0.2 + Math.sin(this.time * 0.25 + i * 1.7) * 30;
+        const a = 0.07 * ray * (0.6 + 0.4 * Math.sin(this.time * 0.6 + i * 2.3));
+        const gr = g.createLinearGradient(0, 0, 0, h * 0.85);
+        gr.addColorStop(0, `rgba(210,245,255,${a})`);
+        gr.addColorStop(1, 'rgba(210,245,255,0)');
+        g.fillStyle = gr;
+        g.beginPath();
+        g.moveTo(x - 18, 0); g.lineTo(x + 22, 0); g.lineTo(x + 170, h * 0.85); g.lineTo(x - 30, h * 0.85);
+        g.fill();
+      }
+      g.restore();
     }
   }
 
