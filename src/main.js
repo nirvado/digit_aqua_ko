@@ -96,6 +96,7 @@ function refresh() {
 }
 
 function hud() {
+  if (aq.travel) { $('hud').textContent = `${habitatMeta(aq.habitat).ko} 해안 따라 이동 · ${aq.travel.zone.ko}`; return; }
   $('hud').textContent = `${habitatMeta(aq.habitat).ko} · ${aq.groups.size}종 ${aq.fish.length}마리 · ${aq.mixDepth ? '섞어서' : '수심대로'}${aq.mode === 'camera' ? ` · 수심 ${Math.round(aq.camera.depth + aq.camera.span / 2)}m` : ''}`;
 }
 
@@ -111,6 +112,16 @@ function showCard(s) {
   clearTimeout(showCard.t);
   showCard.t = setTimeout(() => (c.hidden = true), 8000);
 }
+
+// 해안 따라 여행: 배경이 옆으로 흐르며 얕은 곳·암반·깊은 곳을 무작위로 오가요
+const setTravel = (on) => {
+  player.stop();
+  if (on) aq.startTravel(); else aq.stopTravel();
+  $('travel').className = on ? 'on' : 'ghost';
+  $('travel').textContent = on ? '여행 멈추기' : '해안 따라 여행';
+  hud();
+};
+$('travel').onclick = () => setTravel(!aq.travel);
 
 const setView = (m) => { aq.setView(m); $('viewM').value = aq.viewM; $('viewMv').textContent = `${aq.viewM}m`; };
 $('viewM').oninput = (e) => setView(e.target.value);
@@ -190,7 +201,7 @@ $('saveProject').onclick = async () => {
   }
 };
 
-// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all, ?view=화면 폭(m), ?capture=1 로 바꿔 열 수 있어요)
+// 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all, ?view=화면 폭(m), ?travel=1, ?capture=1 로 바꿔 열 수 있어요)
 const q = new URLSearchParams(location.search);
 const sea0 = q.get('sea') || 'jeju';
 aq.setHabitat(HABITATS[sea0] ? sea0 : null);
@@ -201,6 +212,7 @@ seaButtons();
 zoneFilter();
 mixButtons();
 releaseMany(pool(q.get('fill') !== 'all'));
+if (q.get('travel') === '1') setTravel(true);
 if (q.get('tab') === 'studio') showTab('studio');
 let hudT = 0;
 if (q.get('capture') === '1') {
