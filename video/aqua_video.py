@@ -180,7 +180,7 @@ def cmd_make(out, halo, fake, only=None):
             if reg.get(sh["id"], {}).get("clip") != tag or not os.path.exists(clip):
                 mk.clip(sh["clipPrompt"], key, sh["sec"], clip)
                 log(f"✓ {sh['id']} ({sh['sec']}초)")
-            reg[sh["id"]] = {"key": tag, "clip": tag}
+            reg[sh["id"]] = {"key": tag, "clip": tag, "engine": "fake" if mk.fake else "halo"}
             save_json(os.path.join(out, "made.json"), reg)
         except Exception as e:  # 하나가 실패해도 계속
             fails[sh["id"]] = str(e)[:300]

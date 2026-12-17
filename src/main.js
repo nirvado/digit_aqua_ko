@@ -159,6 +159,35 @@ $('record').onclick = async () => {
   else { recorder.start(30); b.textContent = '■ 녹화 멈추고 저장'; b.className = 'rec'; }
 };
 
+// ── 탭(수족관 / 제작)과 작품 저장 ──
+let studio = null;
+async function showTab(tab) {
+  for (const b of document.querySelectorAll('#tabs button')) b.className = b.dataset.tab === tab ? 'on' : '';
+  $('aquaView').hidden = tab !== 'aqua';
+  $('studioView').hidden = tab !== 'studio';
+  if (tab === 'aqua') aq.resize();
+  if (tab === 'studio') {
+    studio ||= await import('./studio.js');
+    studio.open($('studioView'), { species, goAquarium: () => showTab('aqua') });
+  }
+}
+for (const b of document.querySelectorAll('#tabs button')) b.onclick = () => showTab(b.dataset.tab);
+
+$('saveProject').onclick = async () => {
+  const name = $('projectName').value.trim();
+  if (!name) { $('saveInfo').textContent = '작품 이름을 적어 주세요.'; return; }
+  try {
+    const r = await fetch('api/projects', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name, scene: currentScene() }) });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error);
+    $('saveInfo').textContent = '';
+    await showTab('studio');
+    studio.select(j.name, 4);
+  } catch (e) {
+    $('saveInfo').textContent = `저장하지 못했어요: ${e.message || e}. 앱을 npm start 로 띄웠는지 확인해 주세요.`;
+  }
+};
+
 // 처음 화면: 제주 바다에 제주 대표 어종 (?sea=east|west|south|jeju|all, ?mix=1, ?fill=all, ?capture=1 로 바꿔 열 수 있어요)
 const q = new URLSearchParams(location.search);
 const sea0 = q.get('sea') || 'jeju';
@@ -169,11 +198,17 @@ seaButtons();
 zoneFilter();
 mixButtons();
 releaseMany(pool(q.get('fill') !== 'all'));
+if (q.get('tab') === 'studio') showTab('studio');
 let hudT = 0;
 if (q.get('capture') === '1') {
   // 프레임 단위로 그리기(영상으로 뽑을 때): 밖에서 window.aquaStep(1/30) 을 부를 때마다 한 프레임 — tools/capture.mjs
   window.aquaStep = (dt) => { player.tick(dt); aq.step(dt); aq.render(); hud(); };
-  window.aquaPlay = () => player.play(currentScene());
+  // ?project=이름 이면 그 작품의 장면 명세를 재생(제작 화면의 「앱 화면으로 영상 뽑기」)
+  window.aquaPlay = async () => {
+    const name = q.get('project');
+    const scene = name ? await fetch(`projects/${encodeURIComponent(name)}/scene.json`).then((r) => r.json()) : currentScene();
+    player.play(scene);
+  };
   document.body.classList.add('capture');
   aq.resize();
 } else {

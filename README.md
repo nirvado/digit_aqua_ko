@@ -12,11 +12,38 @@
 ## 실행
 
 ```bash
-npm start          # http://localhost:5173  (또는 python3 -m http.server 5173)
+npm install        # three(3D 보기) · puppeteer-core(앱 화면 영상 뽑기)
+npm start          # http://localhost:5173  — 앱 서버(server.mjs)
 npm test           # 도감·장면 명세 검사
 ```
 
-빌드 단계와 외부 라이브러리가 없습니다(브라우저 ES 모듈 + 2D 캔버스).
+빌드 단계가 없습니다(브라우저 ES 모듈 + 2D 캔버스, 3D 보기는 three.js). 영상 작업에는 Python 3 와 ffmpeg, 앱 화면 영상 뽑기에는 크롬이 필요합니다.
+
+## 제작 화면 (위쪽 「제작」 탭)
+
+Halo Studio 처럼 단계별로 진행 상태를 보고 작업을 돌립니다. 왼쪽에서 해역(제주부터)과 단계를 고릅니다.
+
+| 단계 | 화면에서 하는 일 | 데이터가 오는 곳 |
+|---|---|---|
+| ① 도감 분류 | 해역별 종 수·대표 어종·시트·옆모습·3D 모델 진행 막대 | `src/data/fish.json` |
+| ② 3D 시트 | 종마다 옆모습 그림이 있는지 격자로 확인 | `assets/fish/F###.webp` |
+| ③ 블렌더 3D 모델 | 종을 눌러 3D 모델을 돌려 보고 헤엄 동작(Swim_Loop) 확인 | `assets/models/F###.glb` |
+| ④ 수족관 장면 | 「수족관」 탭에서 만든 구성을 작품으로 저장, 구간 표 확인 | `projects/<작품>/scene.json` |
+| ⑤ 영상 컷 | 컷 계획 → 컷 만들기(자리 채움으로 무료 확인 또는 Halo 엔진으로 AI 생성), 컷마다 상태 | `projects/<작품>/{shots.json,keys/,clips/}` |
+| ⑥ 합성 | 컷을 이어 붙이고 롱폼 길이로 되풀이, 음악 파일 깔기. 또는 AI 없이 앱 화면으로 영상 뽑기 | `projects/<작품>/<모드>.mp4` · `app.mp4` |
+
+- 작품 폴더 `projects/` 는 이 컴퓨터에만 두고 저장소에는 올리지 않습니다.
+- Halo 엔진을 쓰려면 ⑤에서 Halo 폴더 경로를 저장합니다(`projects/config.json`). 그림·영상 모델은 Halo 의 `config/anime.json` engine 설정 그대로입니다.
+- 서버는 이 컴퓨터에서만 접속됩니다(127.0.0.1). 한 번에 한 작업만 돌고, 돌아가는 작업은 「멈추기」로 멈춥니다.
+- 3D 모델은 지금 ③에서 보기만 합니다. 수족관 화면과 영상은 아직 2D 옆모습 그림으로 헤엄칩니다.
+
+블렌더에서 새 모델이 나오면:
+
+```bash
+npm i --no-save @gltf-transform/cli
+node tools/import_models.mjs <GLB 폴더>      # 종당 2~3MB → 약 0.3MB 로 줄여 assets/models/ 에
+python3 tools/import_catalog.py <fish_catalog.json>
+```
 
 ## 앱에서 할 수 있는 것
 
@@ -54,7 +81,7 @@ python3 tools/import_catalog.py <1단계 fish_catalog.json>   # → src/data/fis
 ### 앱 화면을 영상으로 뽑기
 
 ```bash
-npm i --no-save puppeteer-core && npm start &
+npm start &
 node tools/capture.mjs out.mp4 --sec 60 --query "sea=jeju" [--scene] [--size 1920x1080]
 ```
 
@@ -78,6 +105,6 @@ python3 video/aqua_video.py assemble out/longform --music bgm.mp3      # 이어 
 ## 폴더
 
 ```
-index.html  src/{main,aquarium,catalog,scene,player,recorder}.js  src/data/fish.json
-tools/{import_catalog.py,cut_sprites.py,capture.mjs}   video/aqua_video.py   test/scene.test.js   assets/{fish,concepts}/
+index.html  server.mjs  src/{main,aquarium,catalog,scene,player,recorder,studio,viewer3d}.js  src/data/fish.json
+tools/{import_catalog.py,cut_sprites.py,import_models.mjs,capture.mjs}   video/aqua_video.py   test/scene.test.js   assets/{fish,models,concepts}/   projects/(작품, 저장소 제외)
 ```

@@ -4,11 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>한국 연근해 디지털 수족관</title>
+  <link rel="icon" href="data:," />
   <link rel="stylesheet" href="src/style.css" />
+  <link rel="stylesheet" href="src/studio.css" />
+  <script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
 </head>
 <body>
+  <nav id="tabs">
+    <strong>한국 연근해 디지털 수족관</strong>
+    <button data-tab="aqua" class="on">수족관</button>
+    <button data-tab="studio">제작</button>
+  </nav>
+  <div id="aquaView" class="view">
   <aside id="panel">
-    <h1>한국 연근해 디지털 수족관</h1>
 
     <section>
       <h2>바다</h2>
@@ -56,6 +64,11 @@
         <button id="record" class="ghost">● 녹화</button>
       </div>
       <p id="sceneInfo" class="muted"></p>
+      <div class="row">
+        <input id="projectName" placeholder="작품 이름 (예: 제주_물멍)" />
+        <button id="saveProject">작품으로 저장 → 제작</button>
+      </div>
+      <p id="saveInfo" class="muted"></p>
     </section>
   </aside>
 
@@ -64,6 +77,8 @@
     <div id="hud"></div>
     <div id="card" hidden></div>
   </main>
+  </div>
+  <div id="studioView" class="view" hidden></div>
 
   <script type="module" src="src/main.js"></script>
 </body>

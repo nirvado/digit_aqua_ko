@@ -102,6 +102,8 @@ def convert(cat, sprites=""):
             "lengthCm": size or 30, "school": school, "body": body, "colors": colors, "pattern": pattern,
             "speed": speed, **({"bottom": True} if bottom else {}), "notes": notes,
             **({"sheet": f"assets/fish/{x['id']}.webp"} if sprites and os.path.exists(os.path.join(sprites, x["id"] + ".webp")) else {}),
+            **({"hasSheet": True} if x.get("sheet_3d") else {}),
+            **({"model": f"assets/models/{x['id']}.glb"} if sprites and os.path.exists(os.path.join(os.path.dirname(sprites), "models", x["id"] + ".glb")) else {}),
         })
     return {"_note": f"도감 분류({cat.get('version')})에서 tools/import_catalog.py 로 만든 파일. 몸 모양·색·무리·빠르기는 어림값.",
             "version": 1, "source": cat.get("source"), "species": out}, warn

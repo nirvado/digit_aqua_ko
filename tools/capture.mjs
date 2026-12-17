@@ -17,7 +17,7 @@ const url = `${opt('url', 'http://localhost:5173/')}?capture=1&${opt('query', ''
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', args: ['--no-sandbox', '--disable-gpu', '--hide-scrollbars'] });
 const page = await browser.newPage();
 await page.setViewport({ width: w, height: h, deviceScaleFactor: 1 });
-await page.goto(url, { waitUntil: 'networkidle0' });
+await page.goto(url, { waitUntil: 'load' });
 await page.waitForFunction('window.aquaStep');
 if (args.includes('--scene')) await page.evaluate('window.aquaPlay()');
 for (let i = 0; i < fps * 2; i++) await page.evaluate(`window.aquaStep(${1 / fps})`); // 2초 미리 돌려 자리 잡기
