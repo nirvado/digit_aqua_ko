@@ -281,7 +281,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "까치상어과 · 저서(바닥) · 조간대~모래·뻘 바닥, 동해는 남부"
+   "notes": "까치상어과 · 저서(바닥) · 조간대~모래·뻘 바닥, 동해는 남부",
+   "hasSheet": true
   },
   {
    "id": "triakis_scyllium",
@@ -476,7 +477,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "돔발상어과 · 저서(바닥) · 바닥, 남동 연안"
+   "notes": "돔발상어과 · 저서(바닥) · 바닥, 남동 연안",
+   "hasSheet": true
   },
   {
    "id": "beringraja_pulchra",
@@ -557,7 +559,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "홍어과 · 저서(바닥) · 모래 진흙 바닥, 서해는 중부 이남"
+   "notes": "홍어과 · 저서(바닥) · 모래 진흙 바닥, 서해는 중부 이남",
+   "hasSheet": true
   },
   {
    "id": "hongeo_koreanus",
@@ -716,7 +719,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "흰가오리과 · 저서(바닥) · 대륙붕 위(90m 이상)"
+   "notes": "흰가오리과 · 저서(바닥) · 대륙붕 위(90m 이상)",
+   "hasSheet": true
   },
   {
    "id": "bathytoshia_brevicaudata",
@@ -751,7 +755,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "색가오리과 · 저서(바닥) · 근해, 얕은 연안·항구·만의 모래 바닥"
+   "notes": "색가오리과 · 저서(바닥) · 근해, 얕은 연안·항구·만의 모래 바닥",
+   "hasSheet": true
   },
   {
    "id": "hemitrygon_akajei",
@@ -789,7 +794,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "색가오리과 · 저서(바닥) · 연안·내만 얕은 바다 모래 바닥"
+   "notes": "색가오리과 · 저서(바닥) · 연안·내만 얕은 바다 모래 바닥",
+   "hasSheet": true
   },
   {
    "id": "anguilla_japonica",
@@ -987,7 +993,8 @@
    ],
    "pattern": "plain",
    "speed": 0.6,
-   "notes": "붕장어과 · 암초 · 연안 암반 지대"
+   "notes": "붕장어과 · 암초 · 연안 암반 지대",
+   "hasSheet": true
   },
   {
    "id": "conger_myriaster",
@@ -1106,7 +1113,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "준치과 · 중층·기타 · 연안·내만"
+   "notes": "준치과 · 중층·기타 · 연안·내만",
+   "hasSheet": true
   },
   {
    "id": "coilia_mystus",
@@ -1140,7 +1148,8 @@
    ],
    "pattern": "stripe",
    "speed": 1.3,
-   "notes": "멸치과 · 표층·회유 · 반폐쇄 만·하구역, 남해는 서부"
+   "notes": "멸치과 · 표층·회유 · 반폐쇄 만·하구역, 남해는 서부",
+   "hasSheet": true
   },
   {
    "id": "coilia_nasus",
@@ -1177,7 +1186,8 @@
    ],
    "pattern": "stripe",
    "speed": 1.3,
-   "notes": "멸치과 · 표층·회유 · 담수 영향 받는 내만·하구역"
+   "notes": "멸치과 · 표층·회유 · 담수 영향 받는 내만·하구역",
+   "hasSheet": true
   },
   {
    "id": "engraulis_japonicus",
@@ -1255,7 +1265,8 @@
    ],
    "pattern": "stripe",
    "speed": 0.9,
-   "notes": "멸치과 · 중층·기타 · 연안"
+   "notes": "멸치과 · 중층·기타 · 연안",
+   "hasSheet": true
   },
   {
    "id": "thryssa_adelae",
@@ -1289,7 +1300,8 @@
    ],
    "pattern": "stripe",
    "speed": 0.9,
-   "notes": "멸치과 · 중층·기타 · 연안, 무리 생활"
+   "notes": "멸치과 · 중층·기타 · 연안, 무리 생활",
+   "hasSheet": true
   },
   {
    "id": "thryssa_kammalensis",
@@ -1323,7 +1335,8 @@
    ],
    "pattern": "stripe",
    "speed": 1.3,
-   "notes": "멸치과 · 표층·회유 · 연안 표층, 무리 생활"
+   "notes": "멸치과 · 표층·회유 · 연안 표층, 무리 생활",
+   "hasSheet": true
   },
   {
    "id": "clupea_pallasii",
@@ -1360,7 +1373,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "청어과 · 중층·기타 · 산란기 10m 이내 해조장, 남해는 동부"
+   "notes": "청어과 · 중층·기타 · 산란기 10m 이내 해조장, 남해는 동부",
+   "hasSheet": true
   },
   {
    "id": "etrumeus_micropus",
@@ -1480,7 +1494,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "청어과 · 저서(바닥) · 가까운 연안·내만 모랫바닥, 강 하구"
+   "notes": "청어과 · 저서(바닥) · 가까운 연안·내만 모랫바닥, 강 하구",
+   "hasSheet": true
   },
   {
    "id": "sardinops_melanostictus",
@@ -1517,7 +1532,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "청어과 · 저서(바닥) · 연안성, 대륙붕"
+   "notes": "청어과 · 저서(바닥) · 연안성, 대륙붕",
+   "hasSheet": true
   },
   {
    "id": "spratelloides_gracilis",
@@ -1589,7 +1605,8 @@
    ],
    "pattern": "plain",
    "speed": 1.3,
-   "notes": "잉어과 · 표층·회유 · 하천과 바다(회유), 동해·남해로 흐르는 하천"
+   "notes": "잉어과 · 표층·회유 · 하천과 바다(회유), 동해·남해로 흐르는 하천",
+   "hasSheet": true
   },
   {
    "id": "glossanodon_semifasciatus",
@@ -1623,7 +1640,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "샛멸과 · 저서(바닥) · 모래·진흙 대륙붕 가장자리, 동해는 남부"
+   "notes": "샛멸과 · 저서(바닥) · 모래·진흙 대륙붕 가장자리, 동해는 남부",
+   "hasSheet": true
   },
   {
    "id": "hypomesus_nipponensis",
@@ -1656,7 +1674,8 @@
    ],
    "pattern": "plain",
    "speed": 1.3,
-   "notes": "바다빙어과 · 표층·회유 · 저수지 등(담수), 동해 북부 하천"
+   "notes": "바다빙어과 · 표층·회유 · 저수지 등(담수), 동해 북부 하천",
+   "hasSheet": true
   },
   {
    "id": "plecoglossus_altivelis",
@@ -1735,7 +1754,8 @@
    ],
    "pattern": "spots",
    "speed": 0.9,
-   "notes": "연어과 · 중층·기타 · 바다에서 성장 후 강 상류로 소상(회유)"
+   "notes": "연어과 · 중층·기타 · 바다에서 성장 후 강 상류로 소상(회유)",
+   "hasSheet": true
   },
   {
    "id": "oncorhynchus_masou",
@@ -1768,7 +1788,8 @@
    ],
    "pattern": "spots",
    "speed": 0.9,
-   "notes": "연어과 · 중층·기타 · 강해형(송어)은 바다, 육봉형(산천어)은 상류"
+   "notes": "연어과 · 중층·기타 · 강해형(송어)은 바다, 육봉형(산천어)은 상류",
+   "hasSheet": true
   },
   {
    "id": "saurida_microlepis",
@@ -1802,7 +1823,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "매퉁이과 · 저서(바닥) · 천해~심해 모래·진흙 바닥"
+   "notes": "매퉁이과 · 저서(바닥) · 천해~심해 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "saurida_wanieso",
@@ -1836,7 +1858,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "매퉁이과 · 저서(바닥) · 얕은 수심 모랫바닥"
+   "notes": "매퉁이과 · 저서(바닥) · 얕은 수심 모랫바닥",
+   "hasSheet": true
   },
   {
    "id": "gadus_chalcogrammus",
@@ -1871,7 +1894,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "대구과 · 중층·기타 · 냉수성, 서식수온 2~10℃, 산란장 수심 30~60m"
+   "notes": "대구과 · 중층·기타 · 냉수성, 서식수온 2~10℃, 산란장 수심 30~60m",
+   "hasSheet": true
   },
   {
    "id": "gadus_macrocephalus",
@@ -2029,7 +2053,8 @@
    "pattern": "mottled",
    "speed": 0.4,
    "bottom": true,
-   "notes": "아귀과 · 저서(바닥) · 모래·진흙 바닥(수심 수치는 재확인 필요)"
+   "notes": "아귀과 · 저서(바닥) · 모래·진흙 바닥(수심 수치는 재확인 필요)",
+   "hasSheet": true
   },
   {
    "id": "lophius_litulon",
@@ -2230,7 +2255,8 @@
    ],
    "pattern": "stripe",
    "speed": 1.3,
-   "notes": "날치과 · 표층·회유 · 표층"
+   "notes": "날치과 · 표층·회유 · 표층",
+   "hasSheet": true
   },
   {
    "id": "hyporhamphus_sajori",
@@ -2350,7 +2376,8 @@
    ],
    "pattern": "stripe",
    "speed": 1.3,
-   "notes": "꽁치과 · 표층·회유 · 서식수온 7~24℃"
+   "notes": "꽁치과 · 표층·회유 · 서식수온 7~24℃",
+   "hasSheet": true
   },
   {
    "id": "beryx_decadactylus",
@@ -2460,7 +2487,8 @@
    ],
    "pattern": "spots",
    "speed": 0.9,
-   "notes": "달고기과 · 중층·기타 · 주로 50~600m, 서해는 남부"
+   "notes": "달고기과 · 중층·기타 · 주로 50~600m, 서해는 남부",
+   "hasSheet": true
   },
   {
    "id": "zeus_faber",
@@ -2535,7 +2563,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "양미리과 · 중층·기타 · 연안에서 떨어진 약간 깊은 곳"
+   "notes": "양미리과 · 중층·기타 · 연안에서 떨어진 약간 깊은 곳",
+   "hasSheet": true
   },
   {
    "id": "fistularia_petimba",
@@ -2568,7 +2597,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "대치과 · 저서(바닥) · 주로 18~57m, 연안·기수역 진흙 바닥"
+   "notes": "대치과 · 저서(바닥) · 주로 18~57m, 연안·기수역 진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "helicolenus_hilgendorfii",
@@ -2603,7 +2633,8 @@
    "pattern": "mottled",
    "speed": 0.4,
    "bottom": true,
-   "notes": "볼락과 · 저서(바닥) · 저서성, 모래·진흙 바닥, 동해는 남부"
+   "notes": "볼락과 · 저서(바닥) · 저서성, 모래·진흙 바닥, 동해는 남부",
+   "hasSheet": true
   },
   {
    "id": "sebastes_hubbsi",
@@ -2637,7 +2668,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 얕은 연안 암초"
+   "notes": "볼락과 · 암초 · 얕은 연안 암초",
+   "hasSheet": true
   },
   {
    "id": "sebastes_inermis",
@@ -2751,7 +2783,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 얕은 연안 암초, 남해는 서부(여수)"
+   "notes": "볼락과 · 암초 · 얕은 연안 암초, 남해는 서부(여수)",
+   "hasSheet": true
   },
   {
    "id": "sebastes_longispinis",
@@ -2785,7 +2818,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 얕은 연안 암초, 동해는 남부"
+   "notes": "볼락과 · 암초 · 얕은 연안 암초, 동해는 남부",
+   "hasSheet": true
   },
   {
    "id": "sebastes_minor",
@@ -2818,7 +2852,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 수심 100m 내외 암초, 동해 중부 이북"
+   "notes": "볼락과 · 암초 · 수심 100m 내외 암초, 동해 중부 이북",
+   "hasSheet": true
   },
   {
    "id": "sebastes_nudus",
@@ -2891,7 +2926,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 얕은 연안 암초, 동해는 남부"
+   "notes": "볼락과 · 암초 · 얕은 연안 암초, 동해는 남부",
+   "hasSheet": true
   },
   {
    "id": "sebastes_owstoni",
@@ -2924,7 +2960,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 비교적 깊은 암초"
+   "notes": "볼락과 · 암초 · 비교적 깊은 암초",
+   "hasSheet": true
   },
   {
    "id": "sebastes_pachycephalus",
@@ -3040,7 +3077,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 비교적 깊은 암초(300m 미만)"
+   "notes": "볼락과 · 암초 · 비교적 깊은 암초(300m 미만)",
+   "hasSheet": true
   },
   {
    "id": "sebastes_taczanowskii",
@@ -3073,7 +3111,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 연안 암초"
+   "notes": "볼락과 · 암초 · 연안 암초",
+   "hasSheet": true
   },
   {
    "id": "sebastes_thompsoni",
@@ -3145,7 +3184,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 암초 지역"
+   "notes": "볼락과 · 암초 · 암초 지역",
+   "hasSheet": true
   },
   {
    "id": "sebastes_vulpes",
@@ -3179,7 +3219,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 암초 지역"
+   "notes": "볼락과 · 암초 · 암초 지역",
+   "hasSheet": true
   },
   {
    "id": "sebastes_zonatus",
@@ -3212,7 +3253,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "볼락과 · 암초 · 암초 지역"
+   "notes": "볼락과 · 암초 · 암초 지역",
+   "hasSheet": true
   },
   {
    "id": "sebastiscus_albofasciatus",
@@ -3650,7 +3692,8 @@
    "pattern": "mottled",
    "speed": 0.4,
    "bottom": true,
-   "notes": "양태과 · 저서(바닥) · 연안 모래·진흙 바닥"
+   "notes": "양태과 · 저서(바닥) · 연안 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "platycephalus_indicus",
@@ -3818,7 +3861,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "쥐노래미과 · 암초 · 암초 지역"
+   "notes": "쥐노래미과 · 암초 · 암초 지역",
+   "hasSheet": true
   },
   {
    "id": "alcichthys_elongatus",
@@ -3851,7 +3895,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "둑중개과 · 암초 · 수심 50m 내외 암초, 여름엔 200m 이상 깊은 곳으로 이동"
+   "notes": "둑중개과 · 암초 · 수심 50m 내외 암초, 여름엔 200m 이상 깊은 곳으로 이동",
+   "hasSheet": true
   },
   {
    "id": "gymnocanthus_herzensteini",
@@ -3884,7 +3929,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "둑중개과 · 암초 · 모래와 바위 지역"
+   "notes": "둑중개과 · 암초 · 모래와 바위 지역",
+   "hasSheet": true
   },
   {
    "id": "gymnocanthus_intermedius",
@@ -3917,7 +3963,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "둑중개과 · 암초 · 암초 지역"
+   "notes": "둑중개과 · 암초 · 암초 지역",
+   "hasSheet": true
   },
   {
    "id": "myoxocephalus_polyacanthocephalus",
@@ -3950,7 +3997,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "둑중개과 · 암초 · 수심 240m 내외 바위·모랫바닥"
+   "notes": "둑중개과 · 암초 · 수심 240m 내외 바위·모랫바닥",
+   "hasSheet": true
   },
   {
    "id": "myoxocephalus_stelleri",
@@ -3983,7 +4031,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "둑중개과 · 암초 · 연안 해조류 있는 암초"
+   "notes": "둑중개과 · 암초 · 연안 해조류 있는 암초",
+   "hasSheet": true
   },
   {
    "id": "blepsias_cirrhosus",
@@ -4016,7 +4065,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "삼세기과 · 암초 · 연안 해조류 있는 암초"
+   "notes": "삼세기과 · 암초 · 연안 해조류 있는 암초",
+   "hasSheet": true
   },
   {
    "id": "hemitripterus_villosus",
@@ -4094,7 +4144,8 @@
    "pattern": "mottled",
    "speed": 0.4,
    "bottom": true,
-   "notes": "물수배기과 · 저서(바닥) · 냉수성, 바닥"
+   "notes": "물수배기과 · 저서(바닥) · 냉수성, 바닥",
+   "hasSheet": true
   },
   {
    "id": "malacocottus_gibber",
@@ -4127,7 +4178,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "물수배기과 · 중층·기타 · 서식수온 0.1~2.6℃"
+   "notes": "물수배기과 · 중층·기타 · 서식수온 0.1~2.6℃",
+   "hasSheet": true
   },
   {
    "id": "aptocyclus_ventricosus",
@@ -4162,7 +4214,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "도치과 · 암초 · 한류성, 주로 400~800m, 산란기 수심 10m 이내 암반"
+   "notes": "도치과 · 암초 · 한류성, 주로 400~800m, 산란기 수심 10m 이내 암반",
+   "hasSheet": true
   },
   {
    "id": "liparis_agassizii",
@@ -4195,7 +4248,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "꼼치과 · 중층·기타"
+   "notes": "꼼치과 · 중층·기타",
+   "hasSheet": true
   },
   {
    "id": "liparis_ochotensis",
@@ -4228,7 +4282,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "꼼치과 · 중층·기타 · 주로 50~200m"
+   "notes": "꼼치과 · 중층·기타 · 주로 50~200m",
+   "hasSheet": true
   },
   {
    "id": "liparis_tanakae",
@@ -4268,7 +4323,8 @@
    "pattern": "mottled",
    "speed": 0.4,
    "bottom": true,
-   "notes": "꼼치과 · 저서(바닥) · 진흙 바닥"
+   "notes": "꼼치과 · 저서(바닥) · 진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "lateolabrax_japonicus",
@@ -4424,7 +4480,8 @@
    ],
    "pattern": "plain",
    "speed": 0.6,
-   "notes": "암초 · 암반 지대"
+   "notes": "암초 · 암반 지대",
+   "hasSheet": true
   },
   {
    "id": "caprodon_schlegelii",
@@ -4498,7 +4555,8 @@
    ],
    "pattern": "spots",
    "speed": 0.6,
-   "notes": "바리과 · 암초 · 바위 구멍·바위틈"
+   "notes": "바리과 · 암초 · 바위 구멍·바위틈",
+   "hasSheet": true
   },
   {
    "id": "epinephelus_awoara",
@@ -4531,7 +4589,8 @@
    ],
    "pattern": "spots",
    "speed": 0.6,
-   "notes": "바리과 · 암초 · 대륙붕 암반 또는 모래·진흙 바닥"
+   "notes": "바리과 · 암초 · 대륙붕 암반 또는 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "epinephelus_bruneus",
@@ -4568,7 +4627,8 @@
    ],
    "pattern": "spots",
    "speed": 0.6,
-   "notes": "바리과 · 암초 · 바위 발달한 곳 또는 진흙, 제주에서 다금바리로 부름"
+   "notes": "바리과 · 암초 · 바위 발달한 곳 또는 진흙, 제주에서 다금바리로 부름",
+   "hasSheet": true
   },
   {
    "id": "hyporthodus_septemfasciatus",
@@ -4643,7 +4703,8 @@
    ],
    "pattern": "spots",
    "speed": 0.6,
-   "notes": "바리과 · 암초 · 대륙붕, 패각·모래 섞인 암초 지대"
+   "notes": "바리과 · 암초 · 대륙붕, 패각·모래 섞인 암초 지대",
+   "hasSheet": true
   },
   {
    "id": "callanthias_japonicus",
@@ -4713,7 +4774,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "독돔과 · 저서(바닥) · 모래·진흙 바닥, 도감 표기 '우리나라 남부'"
+   "notes": "독돔과 · 저서(바닥) · 모래·진흙 바닥, 도감 표기 '우리나라 남부'",
+   "hasSheet": true
   },
   {
    "id": "cookeolus_japonicus",
@@ -4747,7 +4809,8 @@
    ],
    "pattern": "plain",
    "speed": 0.6,
-   "notes": "뿔돔과 · 암초 · 해면·연산호 자라는 곳, 동해는 남부"
+   "notes": "뿔돔과 · 암초 · 해면·연산호 자라는 곳, 동해는 남부",
+   "hasSheet": true
   },
   {
    "id": "priacanthus_macracanthus",
@@ -4780,7 +4843,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "뿔돔과 · 중층·기타"
+   "notes": "뿔돔과 · 중층·기타",
+   "hasSheet": true
   },
   {
    "id": "sillago_japonica",
@@ -5049,7 +5113,8 @@
    ],
    "pattern": "plain",
    "speed": 0.6,
-   "notes": "날쌔기과 · 암초 · 연안~1,200m(암반·진흙·모래·자갈·산호초), 서식수온 17~32℃"
+   "notes": "날쌔기과 · 암초 · 연안~1,200m(암반·진흙·모래·자갈·산호초), 서식수온 17~32℃",
+   "hasSheet": true
   },
   {
    "id": "alectis_ciliaris",
@@ -5160,7 +5225,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "전갱이과 · 중층·기타 · 도감에 서식 수심 기재 없음(산란장 수심 10~30m)"
+   "notes": "전갱이과 · 중층·기타 · 도감에 서식 수심 기재 없음(산란장 수심 10~30m)",
+   "hasSheet": true
   },
   {
    "id": "parastromateus_niger",
@@ -5193,7 +5259,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "전갱이과 · 중층·기타 · 주로 15~40m"
+   "notes": "전갱이과 · 중층·기타 · 주로 15~40m",
+   "hasSheet": true
   },
   {
    "id": "pseudocaranx_dentex",
@@ -5354,7 +5421,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "전갱이과 · 중층·기타 · 서식수온 10~30℃"
+   "notes": "전갱이과 · 중층·기타 · 서식수온 10~30℃",
+   "hasSheet": true
   },
   {
    "id": "trachurus_japonicus",
@@ -5431,7 +5499,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "전갱이과 · 저서(바닥) · 대륙붕 가장자리"
+   "notes": "전갱이과 · 저서(바닥) · 대륙붕 가장자리",
+   "hasSheet": true
   },
   {
    "id": "nuchequula_nuchalis",
@@ -5502,7 +5571,8 @@
    ],
    "pattern": "plain",
    "speed": 1.3,
-   "notes": "백미돔과 · 표층·회유 · 유어는 모자반·부유물 아래, 성어는 얕은 연안·내만"
+   "notes": "백미돔과 · 표층·회유 · 유어는 모자반·부유물 아래, 성어는 얕은 연안·내만",
+   "hasSheet": true
   },
   {
    "id": "hapalogenys_analis",
@@ -5574,7 +5644,8 @@
    ],
    "pattern": "stripe",
    "speed": 0.9,
-   "notes": "하스돔과 · 저서(바닥) · 진흙·모랫바닥, 민물 내려오는 얕은 연안"
+   "notes": "하스돔과 · 저서(바닥) · 진흙·모랫바닥, 민물 내려오는 얕은 연안",
+   "hasSheet": true
   },
   {
    "id": "parapristipoma_trilineatum",
@@ -5648,7 +5719,8 @@
    ],
    "pattern": "stripe",
    "speed": 0.6,
-   "notes": "하스돔과 · 암초 · 연안 암초 지대"
+   "notes": "하스돔과 · 암초 · 연안 암초 지대",
+   "hasSheet": true
   },
   {
    "id": "nemipterus_virgatus",
@@ -5681,7 +5753,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "실꼬리돔과 · 중층·기타 · 주로 18~33m"
+   "notes": "실꼬리돔과 · 중층·기타 · 주로 18~33m",
+   "hasSheet": true
   },
   {
    "id": "lethrinus_genivittatus",
@@ -5831,7 +5904,8 @@
    ],
    "pattern": "spots",
    "speed": 0.6,
-   "notes": "도미과 · 암초 · 산호·모래질·암초 지대"
+   "notes": "도미과 · 암초 · 산호·모래질·암초 지대",
+   "hasSheet": true
   },
   {
    "id": "dentex_hypselosomus",
@@ -5985,7 +6059,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥"
+   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "collichthys_niveatus",
@@ -6019,7 +6094,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥"
+   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "larimichthys_crocea",
@@ -6054,7 +6130,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "민어과 · 중층·기타 · 연안과 강어귀"
+   "notes": "민어과 · 중층·기타 · 연안과 강어귀",
+   "hasSheet": true
   },
   {
    "id": "larimichthys_polyactis",
@@ -6133,7 +6210,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "민어과 · 저서(바닥) · 진흙, 모래·진흙 바닥"
+   "notes": "민어과 · 저서(바닥) · 진흙, 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "nibea_albiflora",
@@ -6170,7 +6248,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "민어과 · 저서(바닥) · 진흙·모래 저층부"
+   "notes": "민어과 · 저서(바닥) · 진흙·모래 저층부",
+   "hasSheet": true
   },
   {
    "id": "pennahia_argentata",
@@ -6207,7 +6286,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥 저층부, 동해는 드묾"
+   "notes": "민어과 · 저서(바닥) · 모래·진흙 바닥 저층부, 동해는 드묾",
+   "hasSheet": true
   },
   {
    "id": "parupeneus_chrysopleuron",
@@ -6278,7 +6358,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "촉수과 · 중층·기타 · 주로 2~40m"
+   "notes": "촉수과 · 중층·기타 · 주로 2~40m",
+   "hasSheet": true
   },
   {
    "id": "girella_leonina",
@@ -6435,7 +6516,8 @@
    ],
    "pattern": "plain",
    "speed": 0.6,
-   "notes": "황줄돔과 · 암초 · 암초 주변"
+   "notes": "황줄돔과 · 암초 · 암초 주변",
+   "hasSheet": true
   },
   {
    "id": "oplegnathus_fasciatus",
@@ -7030,7 +7112,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "등가시치과 · 중층·기타 · 200~700m 선호"
+   "notes": "등가시치과 · 중층·기타 · 200~700m 선호",
+   "hasSheet": true
   },
   {
    "id": "lycodes_tanakae",
@@ -7063,7 +7146,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "등가시치과 · 중층·기타 · 한대성"
+   "notes": "등가시치과 · 중층·기타 · 한대성",
+   "hasSheet": true
   },
   {
    "id": "lycodes_toyamensis",
@@ -7097,7 +7181,8 @@
    "pattern": "mottled",
    "speed": 0.4,
    "bottom": true,
-   "notes": "등가시치과 · 저서(바닥) · 대륙사면"
+   "notes": "등가시치과 · 저서(바닥) · 대륙사면",
+   "hasSheet": true
   },
   {
    "id": "zoarces_gillii",
@@ -7170,7 +7255,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "장갱이과 · 중층·기타 · 동해 중부 이북"
+   "notes": "장갱이과 · 중층·기타 · 동해 중부 이북",
+   "hasSheet": true
   },
   {
    "id": "chirolophis_japonicus",
@@ -7203,7 +7289,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "장갱이과 · 암초 · 암반 지역, 동해 중부 이북"
+   "notes": "장갱이과 · 암초 · 암반 지역, 동해 중부 이북",
+   "hasSheet": true
   },
   {
    "id": "chirolophis_snyderi",
@@ -7236,7 +7323,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "장갱이과 · 중층·기타 · 동해 중부 이북"
+   "notes": "장갱이과 · 중층·기타 · 동해 중부 이북",
+   "hasSheet": true
   },
   {
    "id": "chirolophis_wui",
@@ -7270,7 +7358,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "장갱이과 · 암초 · 연안 암반"
+   "notes": "장갱이과 · 암초 · 연안 암반",
+   "hasSheet": true
   },
   {
    "id": "dictyosoma_burgeri_van",
@@ -7304,7 +7393,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.6,
-   "notes": "장갱이과 · 암초 · 정착성, 조수웅덩이·바위 아래·굴 등지"
+   "notes": "장갱이과 · 암초 · 정착성, 조수웅덩이·바위 아래·굴 등지",
+   "hasSheet": true
   },
   {
    "id": "stichaeus_grigorjewi",
@@ -7338,7 +7428,8 @@
    "pattern": "mottled",
    "speed": 0.4,
    "bottom": true,
-   "notes": "장갱이과 · 저서(바닥) · 냉수성, 바닥(300m 이하)"
+   "notes": "장갱이과 · 저서(바닥) · 냉수성, 바닥(300m 이하)",
+   "hasSheet": true
   },
   {
    "id": "pholis_fangi",
@@ -7372,7 +7463,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "황줄베도라치과 · 저서(바닥) · 얕은 연안·만의 진흙·모래 바닥"
+   "notes": "황줄베도라치과 · 저서(바닥) · 얕은 연안·만의 진흙·모래 바닥",
+   "hasSheet": true
   },
   {
    "id": "pholis_nebulosa",
@@ -7446,7 +7538,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "도루묵과 · 저서(바닥) · 모래·진흙 바닥, 산란기엔 수심 2~10m 해조류 연안"
+   "notes": "도루묵과 · 저서(바닥) · 모래·진흙 바닥, 산란기엔 수심 2~10m 해조류 연안",
+   "hasSheet": true
   },
   {
    "id": "parapercis_multifasciata",
@@ -7517,7 +7610,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "양동미리과 · 저서(바닥) · 조개껍질 섞인 진흙·모랫바닥"
+   "notes": "양동미리과 · 저서(바닥) · 조개껍질 섞인 진흙·모랫바닥",
+   "hasSheet": true
   },
   {
    "id": "ammodytes_personatus",
@@ -7594,7 +7688,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "까나리과 · 중층·기타 · 서·남해안 까나리보다 대형, 동해안에만 분포(방언 양미리)"
+   "notes": "까나리과 · 중층·기타 · 서·남해안 까나리보다 대형, 동해안에만 분포(방언 양미리)",
+   "hasSheet": true
   },
   {
    "id": "uranoscopus_japonicus",
@@ -7628,7 +7723,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "통구멍과 · 저서(바닥) · 대륙붕 주변 모래·진흙 바닥"
+   "notes": "통구멍과 · 저서(바닥) · 대륙붕 주변 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "xenocephalus_elongatus",
@@ -7662,7 +7758,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "통구멍과 · 저서(바닥) · 제주 남부~중국 연안 진흙·모래 바닥"
+   "notes": "통구멍과 · 저서(바닥) · 제주 남부~중국 연안 진흙·모래 바닥",
+   "hasSheet": true
   },
   {
    "id": "acanthogobius_flavimanus",
@@ -7777,7 +7874,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "망둑어과 · 갯벌 · 하구·연안 갯벌 구멍, 남해는 서부"
+   "notes": "망둑어과 · 갯벌 · 하구·연안 갯벌 구멍, 남해는 서부",
+   "hasSheet": true
   },
   {
    "id": "leucopsarion_petersii",
@@ -7811,7 +7909,8 @@
    ],
    "pattern": "mottled",
    "speed": 1.3,
-   "notes": "망둑어과 · 표층·회유 · 파도 없는 깨끗한 연안·강 하구"
+   "notes": "망둑어과 · 표층·회유 · 파도 없는 깨끗한 연안·강 하구",
+   "hasSheet": true
   },
   {
    "id": "odontamblyopus_lacepedii",
@@ -7845,7 +7944,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "망둑어과 · 갯벌 · 연안 갯벌 굴"
+   "notes": "망둑어과 · 갯벌 · 연안 갯벌 굴",
+   "hasSheet": true
   },
   {
    "id": "periophthalmus_modestus",
@@ -7882,7 +7982,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "망둑어과 · 갯벌 · 강 하구·습지·연안 갯벌"
+   "notes": "망둑어과 · 갯벌 · 강 하구·습지·연안 갯벌",
+   "hasSheet": true
   },
   {
    "id": "scartelaos_gigas",
@@ -7916,7 +8017,8 @@
    ],
    "pattern": "mottled",
    "speed": 0.9,
-   "notes": "망둑어과 · 갯벌 · 하구·연안 갯벌 구멍"
+   "notes": "망둑어과 · 갯벌 · 하구·연안 갯벌 구멍",
+   "hasSheet": true
   },
   {
    "id": "tridentiger_brevispinis",
@@ -8111,7 +8213,8 @@
    ],
    "pattern": "plain",
    "speed": 0.6,
-   "notes": "꼬치고기과 · 암초 · 모래·진흙·산호초 주변"
+   "notes": "꼬치고기과 · 암초 · 모래·진흙·산호초 주변",
+   "hasSheet": true
   },
   {
    "id": "sphyraena_pinguis",
@@ -8227,7 +8330,8 @@
    ],
    "pattern": "bars",
    "speed": 1.3,
-   "notes": "고등어과 · 표층·회유 · 주로 연안 0~12m"
+   "notes": "고등어과 · 표층·회유 · 주로 연안 0~12m",
+   "hasSheet": true
   },
   {
    "id": "auxis_rochei",
@@ -8579,7 +8683,8 @@
    ],
    "pattern": "bars",
    "speed": 0.9,
-   "notes": "고등어과 · 중층·기타"
+   "notes": "고등어과 · 중층·기타",
+   "hasSheet": true
   },
   {
    "id": "thunnus_tonggol",
@@ -8613,7 +8718,8 @@
    ],
    "pattern": "bars",
    "speed": 1.3,
-   "notes": "고등어과 · 표층·회유 · 연안 표층"
+   "notes": "고등어과 · 표층·회유 · 연안 표층",
+   "hasSheet": true
   },
   {
    "id": "hyperoglyphe_japonica",
@@ -8646,7 +8752,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "샛돔과 · 중층·기타"
+   "notes": "샛돔과 · 중층·기타",
+   "hasSheet": true
   },
   {
    "id": "psenopsis_anomala",
@@ -8680,7 +8787,8 @@
    ],
    "pattern": "plain",
    "speed": 1.3,
-   "notes": "샛돔과 · 표층·회유 · 유어는 표층 해조류·해파리 밑에 부유"
+   "notes": "샛돔과 · 표층·회유 · 유어는 표층 해조류·해파리 밑에 부유",
+   "hasSheet": true
   },
   {
    "id": "pampus_argenteus",
@@ -8719,7 +8827,8 @@
    ],
    "pattern": "plain",
    "speed": 0.9,
-   "notes": "병어과 · 중층·기타 · 서식수온 9~25℃"
+   "notes": "병어과 · 중층·기타 · 서식수온 9~25℃",
+   "hasSheet": true
   },
   {
    "id": "pampus_punctatissimus",
@@ -8881,7 +8990,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "넙치과 · 저서(바닥) · 진흙·모래 바닥"
+   "notes": "넙치과 · 저서(바닥) · 진흙·모래 바닥",
+   "hasSheet": true
   },
   {
    "id": "pseudorhombus_pentophthalmus",
@@ -8956,7 +9066,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 저서(바닥) · 진흙·모래 바닥"
+   "notes": "가자미과 · 저서(바닥) · 진흙·모래 바닥",
+   "hasSheet": true
   },
   {
    "id": "clidoderma_asperrimum",
@@ -9031,7 +9142,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 저서(바닥) · 진흙·모래 바닥"
+   "notes": "가자미과 · 저서(바닥) · 진흙·모래 바닥",
+   "hasSheet": true
   },
   {
    "id": "eopsetta_grigorjewi",
@@ -9107,7 +9219,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥"
+   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "glyptocephalus_stelleri",
@@ -9141,7 +9254,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 저서(바닥) · 최대 800~1,600m, 진흙·모래 바닥"
+   "notes": "가자미과 · 저서(바닥) · 최대 800~1,600m, 진흙·모래 바닥",
+   "hasSheet": true
   },
   {
    "id": "hippoglossoides_dubius",
@@ -9175,7 +9289,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 저서(바닥) · 대륙붕 진흙·모래 바닥, 동해 중부~북부"
+   "notes": "가자미과 · 저서(바닥) · 대륙붕 진흙·모래 바닥, 동해 중부~북부",
+   "hasSheet": true
   },
   {
    "id": "myzopsetta_punctatissima",
@@ -9209,7 +9324,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥, 동해 북부"
+   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥, 동해 북부",
+   "hasSheet": true
   },
   {
    "id": "microstomus_achne",
@@ -9332,7 +9448,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 중층·기타 · 연안 근처, 담수역·기수역에서도 관찰"
+   "notes": "가자미과 · 중층·기타 · 연안 근처, 담수역·기수역에서도 관찰",
+   "hasSheet": true
   },
   {
    "id": "pleuronichthys_cornutus",
@@ -9414,7 +9531,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 저서(바닥) · 바닥"
+   "notes": "가자미과 · 저서(바닥) · 바닥",
+   "hasSheet": true
   },
   {
    "id": "pseudopleuronectes_yokohamae",
@@ -9495,7 +9613,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥, 도감 표기 '서남부 연근해'"
+   "notes": "가자미과 · 저서(바닥) · 모래·진흙 바닥, 도감 표기 '서남부 연근해'",
+   "hasSheet": true
   },
   {
    "id": "zebrias_fasciatus",
@@ -9530,7 +9649,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "납서대과 · 저서(바닥) · 대륙붕 위"
+   "notes": "납서대과 · 저서(바닥) · 대륙붕 위",
+   "hasSheet": true
   },
   {
    "id": "cynoglossus_abbreviatus",
@@ -9565,7 +9685,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "참서대과 · 중층·기타 · 봄~여름 수심 40~50m 이내 연안, 가을~겨울 제주 서남방 깊은 곳 월동"
+   "notes": "참서대과 · 중층·기타 · 봄~여름 수심 40~50m 이내 연안, 가을~겨울 제주 서남방 깊은 곳 월동",
+   "hasSheet": true
   },
   {
    "id": "cynoglossus_joyneri",
@@ -9603,7 +9724,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "참서대과 · 저서(바닥) · 진흙·모래 내만 및 연안"
+   "notes": "참서대과 · 저서(바닥) · 진흙·모래 내만 및 연안",
+   "hasSheet": true
   },
   {
    "id": "cynoglossus_robustus",
@@ -9638,7 +9760,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "참서대과 · 저서(바닥) · 모래·진흙 바닥"
+   "notes": "참서대과 · 저서(바닥) · 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "cynoglossus_semilaevis",
@@ -9676,7 +9799,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "참서대과 · 갯벌 · 연안 모랫바닥·갯벌 바닥, 남해는 서부"
+   "notes": "참서대과 · 갯벌 · 연안 모랫바닥·갯벌 바닥, 남해는 서부",
+   "hasSheet": true
   },
   {
    "id": "paraplagusia_japonica",
@@ -9711,7 +9835,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "참서대과 · 저서(바닥) · 내만·연안 얕은 곳~깊은 곳 모래·진흙 바닥"
+   "notes": "참서대과 · 저서(바닥) · 내만·연안 얕은 곳~깊은 곳 모래·진흙 바닥",
+   "hasSheet": true
   },
   {
    "id": "aluterus_monoceros",
@@ -9745,7 +9870,8 @@
    ],
    "pattern": "spots",
    "speed": 0.9,
-   "notes": "쥐치과 · 중층·기타 · 수심 50m 이하"
+   "notes": "쥐치과 · 중층·기타 · 수심 50m 이하",
+   "hasSheet": true
   },
   {
    "id": "stephanolepis_cirrhifer",
@@ -9868,7 +9994,8 @@
    "pattern": "spots",
    "speed": 0.4,
    "bottom": true,
-   "notes": "참복과 · 저서(바닥) · 제주 남쪽~대만 북부 대륙붕"
+   "notes": "참복과 · 저서(바닥) · 제주 남쪽~대만 북부 대륙붕",
+   "hasSheet": true
   },
   {
    "id": "lagocephalus_wheeleri",
@@ -9902,7 +10029,8 @@
    ],
    "pattern": "spots",
    "speed": 1.3,
-   "notes": "참복과 · 표층·회유 · 다소 연안성, 주로 중층"
+   "notes": "참복과 · 표층·회유 · 다소 연안성, 주로 중층",
+   "hasSheet": true
   },
   {
    "id": "takifugu_chinensis",
@@ -10054,7 +10182,8 @@
    ],
    "pattern": "spots",
    "speed": 1.3,
-   "notes": "참복과 · 표층·회유 · 서해 연안과 강 중·하류(금강·한강·임진강)"
+   "notes": "참복과 · 표층·회유 · 서해 연안과 강 중·하류(금강·한강·임진강)",
+   "hasSheet": true
   },
   {
    "id": "takifugu_pardalis",
