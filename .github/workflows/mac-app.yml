@@ -29,7 +29,7 @@ jobs:
           PID=$!
           sleep 8
           kill -0 $PID 2>/dev/null || { echo "꺼짐"; cat run.log; exit 1; }
-          for f in "" src/main.js src/studio.js src/viewer3d.js src/settings.js api/update assets/models/DA001.glb assets/fish/DA001.webp vendor/three/build/three.module.js vendor/three/build/three.core.js \
+          for f in "" src/main.js src/studio.js src/viewer3d.js src/settings.js vendor/pretendard/Pretendard-Light.woff2 api/update assets/models/DA001.glb assets/fish/DA001.webp vendor/three/build/three.module.js vendor/three/build/three.core.js \
                    vendor/three/addons/loaders/GLTFLoader.js vendor/three/addons/controls/OrbitControls.js vendor/three/addons/utils/BufferGeometryUtils.js \
                    vendor/three/addons/utils/SkeletonUtils.js assets/models/F158.glb assets/fish/F158.webp assets/backgrounds/jeju.jpg api/status; do
             code=$(curl -s -o /dev/null -w "%{http_code}" "http://127.0.0.1:5199/$f")

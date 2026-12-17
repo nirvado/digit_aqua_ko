@@ -1,6 +1,6 @@
 {
   "name": "digit-aqua-ko",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "한국 연근해 디지털 수족관 — 도감 물고기를 풀어놓거나 골라 수족관을 만들고, 영상 장면 명세를 내보내는 앱",
   "type": "module",
   "private": true,
