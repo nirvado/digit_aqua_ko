@@ -96,7 +96,12 @@ function refresh() {
 }
 
 function hud() {
-  $('hud').textContent = `${habitatMeta(aq.habitat).ko} · ${aq.groups.size}종 ${aq.fish.length}마리 · ${aq.mixDepth ? '섞어서' : '수심대로'}${aq.mode === 'camera' ? ` · 수심 ${Math.round(aq.camera.depth + aq.camera.span / 2)}m` : ''}`;
+  const cam = aq.mode === 'camera';
+  $('hud').innerHTML = `
+    <div><small>물고기 종</small><b>${aq.groups.size}<i>종</i></b></div>
+    <div><small>헤엄치는 수</small><b>${aq.fish.length}<i>마리</i></b></div>
+    <div><small>${cam ? '카메라 수심' : '화면 폭'}</small><b>${cam ? Math.round(aq.camera.depth + aq.camera.span / 2) : aq.viewM}<i>m</i></b></div>
+    <div><small>${habitatMeta(aq.habitat).ko}</small><span class="chip">${aq.mixDepth ? '섞어서' : '수심대로'}</span></div>`;
 }
 
 function showCard(s) {
@@ -112,7 +117,7 @@ function showCard(s) {
   showCard.t = setTimeout(() => (c.hidden = true), 8000);
 }
 
-const setView = (m) => { aq.setView(m); $('viewM').value = aq.viewM; $('viewMv').textContent = `${aq.viewM}m`; };
+const setView = (m) => { aq.setView(m); $('viewM').value = aq.viewM; $('viewMv').textContent = `${aq.viewM}m`; hud(); };
 $('viewM').oninput = (e) => setView(e.target.value);
 $('search').oninput = (e) => { state.query = e.target.value; speciesList(); };
 $('repOnly').onchange = (e) => { state.repOnly = e.target.checked; speciesList(); };
@@ -164,7 +169,7 @@ $('record').onclick = async () => {
 // ── 탭(수족관 / 제작)과 작품 저장 ──
 let studio = null;
 async function showTab(tab) {
-  for (const b of document.querySelectorAll('#tabs button')) b.className = b.dataset.tab === tab ? 'on' : '';
+  for (const b of document.querySelectorAll('#tabs button[data-tab]')) b.className = b.dataset.tab === tab ? 'on' : '';
   $('aquaView').hidden = tab !== 'aqua';
   $('studioView').hidden = tab !== 'studio';
   if (tab === 'aqua') aq.resize();
@@ -173,7 +178,11 @@ async function showTab(tab) {
     studio.open($('studioView'), { species: data.species, goAquarium: () => showTab('aqua') });
   }
 }
-for (const b of document.querySelectorAll('#tabs button')) b.onclick = () => showTab(b.dataset.tab);
+for (const b of document.querySelectorAll('#tabs button[data-tab]')) b.onclick = () => showTab(b.dataset.tab);
+// 바다만 보기(물멍): 패널과 숫자 카드를 숨김. H 키로도 바꿔요
+const toggleBare = () => { const on = document.body.classList.toggle('bare'); $('hidePanel').textContent = on ? '패널 보기' : '바다만 보기'; };
+$('hidePanel').onclick = toggleBare;
+addEventListener('keydown', (e) => { if (e.key.toLowerCase() === 'h' && !/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) toggleBare(); });
 
 $('saveProject').onclick = async () => {
   const name = $('projectName').value.trim();

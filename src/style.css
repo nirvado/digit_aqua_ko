@@ -1,49 +1,93 @@
-:root { --bg: #06131d; --panel: #0c2130; --line: #1c3a4f; --text: #dbeaf2; --muted: #8aa7b8; --accent: #4cc3e0; }
+/* 화면 전체에 바다를 깔고, 그 위에 반투명 유리판(패널·카드)을 띄우는 구성. 색은 채도를 낮춘 청회색. */
+:root {
+  --bg: #17212b; --text: #eef3f7; --muted: #a3b3c1; --accent: #a9d8ee; --on: rgba(244, 248, 251, 0.94); --on-text: #1c2935;
+  --glass: rgba(30, 44, 58, 0.46); --glass-2: rgba(255, 255, 255, 0.07); --glass-3: rgba(255, 255, 255, 0.13);
+  --line: rgba(255, 255, 255, 0.11); --chip: rgba(140, 190, 220, 0.2); --panel: rgba(255, 255, 255, 0.06);
+  --blur: blur(26px) saturate(125%); --r: 22px; --shadow: 0 18px 50px rgba(5, 12, 20, 0.38);
+}
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 14px/1.45 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
-body { display: flex; flex-direction: column; }
-#tabs { display: flex; align-items: center; gap: 8px; padding: 8px 16px; background: #081a26; border-bottom: 1px solid var(--line); }
-#tabs strong { margin-right: 12px; }
-#tabs button { border-radius: 999px; padding: 5px 16px; background: transparent; }
-#tabs button.on { background: var(--accent); color: #032; border-color: var(--accent); }
-.view { flex: 1; min-height: 0; }
-#aquaView { display: grid; grid-template-columns: 320px 1fr; }
-#panel { overflow-y: auto; padding: 16px; background: var(--panel); border-right: 1px solid var(--line); }
-h2 { font-size: 13px; color: var(--muted); margin: 18px 0 8px; font-weight: 600; }
-.row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
-button, select, input { font: inherit; color: var(--text); background: #12324a; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
-button { cursor: pointer; }
-button:hover { border-color: var(--accent); }
-button.on { background: var(--accent); color: #032; border-color: var(--accent); }
-button.ghost { background: transparent; }
-button.rec { background: #c0392b; border-color: #c0392b; }
-label { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 6px 0; color: var(--muted); }
-label select, label input { width: 150px; }
-#search { width: 100%; margin: 6px 0; }
-#speciesList { list-style: none; padding: 0; margin: 0; max-height: 34vh; overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; }
-#speciesList li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 6px; padding: 6px 8px; border-bottom: 1px solid var(--line); }
-#speciesList li:last-child { border-bottom: 0; }
-#speciesList .name small { color: var(--muted); display: block; font-size: 11px; }
-#speciesList .count { min-width: 22px; text-align: right; color: var(--accent); }
-#speciesList button { padding: 2px 8px; }
-.muted { color: var(--muted); font-size: 12px; }
-main { position: relative; overflow: hidden; }
+html, body { margin: 0; height: 100%; color: var(--text); font: 300 14px/1.5 "Inter", -apple-system, "SF Pro Text", "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; letter-spacing: 0.01em; }
+body { position: relative; overflow: hidden; background: var(--bg) url(../assets/backgrounds/jeju.jpg) center / cover no-repeat; }
+body::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40, 56, 72, 0.62), rgba(18, 27, 37, 0.82)); }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.16); border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.glass, #tabs, #panel, #card, #hud > div { background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border: 1px solid var(--line); box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.08); }
+
+/* 위쪽 띠 */
+#tabs { position: absolute; z-index: 5; top: 14px; left: 16px; display: flex; align-items: center; gap: 6px; padding: 7px 8px 7px 18px; border-radius: 999px; }
+#tabs strong { margin-right: 14px; font-weight: 500; font-size: 14.5px; letter-spacing: 0.02em; }
+#tabs strong::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+#tabs button { border-radius: 999px; padding: 6px 18px; background: transparent; border-color: transparent; }
+#tabs button.on { background: var(--on); color: var(--on-text); }
+#tabs #hidePanel { margin-left: 6px; padding: 6px 12px; color: var(--muted); }
+
+.view { position: absolute; inset: 0; }
+main { position: absolute; inset: 0; overflow: hidden; }
 #tank { width: 100%; height: 100%; display: block; }
-#hud { position: absolute; left: 16px; top: 12px; font-size: 13px; color: #e8f6ff; text-shadow: 0 1px 3px #000; pointer-events: none; }
-#card { position: absolute; right: 16px; bottom: 16px; width: 280px; padding: 12px 14px; background: rgba(6, 19, 29, 0.85); border: 1px solid var(--line); border-radius: 12px; }
-#card h3 { margin: 0 0 4px; font-size: 16px; }
-#card dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 8px 0 0; font-size: 12px; }
-#card dt { color: var(--muted); }
-#card dd { margin: 0; }
-@media (max-width: 760px) { #aquaView { grid-template-columns: 1fr; grid-template-rows: 55vh auto; } main { grid-row: 1; } #panel { grid-row: 2; } }
-.seg button { flex: 1; }
+
+/* 왼쪽 패널 */
+#panel { position: absolute; z-index: 4; left: 16px; top: 74px; bottom: 16px; width: 332px; overflow-y: auto; padding: 6px 18px 18px; border-radius: var(--r); transition: transform 0.35s ease, opacity 0.35s ease; }
+h2 { font-size: 11.5px; color: var(--muted); margin: 20px 0 9px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; margin: 7px 0; }
+button, select, input { font: inherit; color: var(--text); background: var(--glass-2); border: 1px solid var(--line); border-radius: 12px; padding: 7px 12px; outline: none; transition: background 0.15s, border-color 0.15s; }
+button { cursor: pointer; }
+button:hover { background: var(--glass-3); border-color: rgba(255, 255, 255, 0.24); }
+input:focus, select:focus { border-color: var(--accent); }
+input::placeholder { color: rgba(163, 179, 193, 0.7); }
+button.on { background: var(--on); color: var(--on-text); border-color: transparent; font-weight: 400; }
+button.ghost { background: transparent; }
+button.rec { background: #b9524a; border-color: transparent; }
+button:disabled { opacity: 0.45; cursor: default; }
+select option { background: #22303d; color: var(--text); }
+label { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 7px 0; color: var(--muted); }
+label select, label input { width: 150px; }
+input[type=range] { padding: 0; height: 4px; border: 0; background: rgba(255, 255, 255, 0.18); accent-color: #e9f1f6; }
+input[type=checkbox] { accent-color: var(--accent); }
+#search { width: 100%; margin: 6px 0; }
+#speciesList { list-style: none; padding: 4px; margin: 0; max-height: 34vh; overflow-y: auto; border: 1px solid var(--line); border-radius: 16px; background: rgba(10, 18, 26, 0.18); }
+#speciesList li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 6px; padding: 7px 8px 7px 10px; border-radius: 12px; }
+#speciesList li:hover { background: var(--glass-2); }
+#speciesList .name { cursor: pointer; }
+#speciesList .name small { color: var(--muted); display: block; font-size: 11px; }
+#speciesList .count { min-width: 26px; text-align: center; color: var(--accent); background: var(--chip); border-radius: 999px; font-size: 12px; padding: 0 7px; }
+#speciesList .count:empty { visibility: hidden; }
+#speciesList button { padding: 1px 9px; border-radius: 999px; }
+#speciesList .rep { color: #f0d58a; margin-right: 5px; font-size: 11px; }
+.muted { color: var(--muted); font-size: 12px; }
+.seg { gap: 0; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: rgba(10, 18, 26, 0.2); }
+.seg button { flex: 1; border-radius: 999px; border-color: transparent; background: transparent; padding: 5px 10px; }
+.seg button.on { background: var(--on); }
 label.check { justify-content: flex-start; }
 label.check input { width: auto; }
-#speciesList .rep { color: #f2c84b; margin-right: 4px; }
-body.capture #aquaView { grid-template-columns: 1fr; }
-body.capture #tabs, body.capture #panel, body.capture #hud, body.capture #card { display: none; }
 #projectName { flex: 1; min-width: 0; }
-
-.zoom { align-items: center; gap: 8px; font-size: 13px; }
+.zoom { align-items: center; gap: 10px; font-size: 13px; }
 .zoom input { flex: 1; }
+.zoom span { color: var(--text); min-width: 34px; text-align: right; }
+
+/* 오른쪽 위 숫자 카드 */
+#hud { position: absolute; z-index: 3; right: 16px; top: 14px; display: grid; grid-template-columns: repeat(2, 132px); gap: 10px; pointer-events: none; transition: opacity 0.35s ease; }
+#hud > div { border-radius: 18px; padding: 11px 14px 12px; }
+#hud small { display: block; color: var(--muted); font-size: 11.5px; }
+#hud b { display: block; font-weight: 300; font-size: 25px; line-height: 1.2; }
+#hud b i { font-style: normal; font-size: 12.5px; color: var(--muted); margin-left: 3px; }
+#hud .chip { display: inline-block; margin-top: 2px; padding: 1px 10px; border-radius: 999px; background: var(--chip); color: var(--accent); font-size: 12px; }
+#hud .wide { grid-column: span 2; display: flex; align-items: center; justify-content: space-between; }
+#hud .wide b { font-size: 19px; }
+
+#card { position: absolute; z-index: 3; right: 16px; bottom: 16px; width: 300px; padding: 16px 18px; border-radius: var(--r); }
+#card h3 { margin: 0 0 4px; font-size: 20px; font-weight: 300; }
+#card dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 10px 0 0; font-size: 12.5px; }
+#card dt { color: var(--muted); }
+#card dd { margin: 0; }
+
+/* 패널 숨기기(물멍): 바다만 보이게 */
+body.bare #panel { transform: translateX(-380px); opacity: 0; pointer-events: none; }
+body.bare #hud, body.bare #card { opacity: 0; }
+body.bare #tabs { opacity: 0.35; }
+body.bare #tabs:hover { opacity: 1; }
+
+body.capture #tabs, body.capture #panel, body.capture #hud, body.capture #card { display: none; }
+@media (max-width: 900px) { #hud { display: none; } #panel { width: min(332px, calc(100vw - 32px)); } }
